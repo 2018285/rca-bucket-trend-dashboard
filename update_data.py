@@ -7,6 +7,7 @@ On any failure, sends an alert email via Gmail to selvakumar.s@scootsy.com.
 Scheduled via Windows Task Scheduler at 10:30 AM and 3:00 PM IST daily.
 """
 
+import csv
 import sys
 import shutil
 import smtplib
@@ -50,6 +51,12 @@ FILE_MAP = {
         'IGCC-RCA-Appsheet Summary - Store_L1_daily.csv',
     'IGCC_IGCC-RCA-Appsheet Summary_ Spoc_L2_daily':
         'IGCC-RCA-Appsheet Summary - Spoc_L2_daily.csv',
+}
+
+# Source sheet only exports a rolling window for these; keep older dates from the
+# previous copy so the dashboard's full-year trend survives. Value = date column.
+MERGE_HISTORY = {
+    'IGCC-RCA-Appsheet Summary - Spoc_L2_daily.csv': 'DT',
 }
 
 # ── Logging ───────────────────────────────────────────────────────────────────
@@ -158,10 +165,32 @@ def copy_latest(prefix, dest_path):
         raise FileNotFoundError(f'No file found in "{CSV_SOURCE_DIR}" with prefix: {prefix}')
     src = matches[0]
     log.info('  Source: %s', src.name)
-    shutil.copy2(src, dest_path)
+    date_col = MERGE_HISTORY.get(dest_path.name)
+    if date_col and dest_path.exists():
+        merge_history(src, dest_path, date_col)
+    else:
+        shutil.copy2(src, dest_path)
     if not dest_path.exists() or dest_path.stat().st_size == 0:
         raise RuntimeError('Copied file is empty')
     return src.name
+
+
+def merge_history(src, dest_path, date_col):
+    with open(src, encoding='utf-8-sig', newline='') as fh:
+        new_rows = list(csv.reader(fh))
+    with open(dest_path, encoding='utf-8-sig', newline='') as fh:
+        old_rows = list(csv.reader(fh))
+    header = new_rows[0]
+    if not old_rows or old_rows[0] != header:
+        log.warning('  Header changed — replacing without history merge')
+        shutil.copy2(src, dest_path)
+        return
+    i = header.index(date_col)
+    new_dates = {r[i] for r in new_rows[1:] if len(r) > i}
+    kept = [r for r in old_rows[1:] if len(r) > i and r[i] not in new_dates]
+    with open(dest_path, 'w', encoding='utf-8', newline='') as fh:
+        csv.writer(fh, lineterminator='\r\n').writerows([header] + kept + new_rows[1:])
+    log.info('  Merged: %d new rows + %d history rows kept', len(new_rows) - 1, len(kept))
 
 
 # ── Git push ──────────────────────────────────────────────────────────────────
