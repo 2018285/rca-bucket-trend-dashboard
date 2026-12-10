@@ -59,6 +59,9 @@ MERGE_HISTORY = {
     'IGCC-RCA-Appsheet Summary - Spoc_L2_daily.csv': 'DT',
 }
 
+SPOC_DAILY_DEST = 'IGCC-RCA-Appsheet Summary - Spoc_L2_daily.csv'
+ITEM_WEEKLY_DEST = 'IGCC-RCA-Appsheet Summary - Item_level_weekly.csv'
+
 # ── Logging ───────────────────────────────────────────────────────────────────
 logging.basicConfig(
     level=logging.INFO,
@@ -170,9 +173,61 @@ def copy_latest(prefix, dest_path):
         merge_history(src, dest_path, date_col)
     else:
         shutil.copy2(src, dest_path)
+    if dest_path.name == SPOC_DAILY_DEST:
+        reconcile_customer_perception(dest_path, SCRIPT_DIR / ITEM_WEEKLY_DEST)
     if not dest_path.exists() or dest_path.stat().st_size == 0:
         raise RuntimeError('Copied file is empty')
     return src.name
+
+
+RECON_DT = '__RECON__'  # marker on injected rows; stripped and recomputed each run
+
+def reconcile_customer_perception(spoc_path, item_path):
+    """The SPOC-based source view drops 'Customer perception' rows for recent
+    weeks (they only appear once attributed), but the item-level view — the
+    user's source of truth for IGCC counts — includes them. Inject the deficit
+    as marked rows so dashboard totals match the item-level counts. Marked rows
+    are stripped and recomputed every run, so if the source later attributes a
+    week itself, the injection adjusts instead of double-counting."""
+    def is_cp(b):
+        return 'customer perception' in (b or '').lower()
+
+    with open(spoc_path, encoding='utf-8-sig', newline='') as fh:
+        rows = list(csv.reader(fh))
+    header = rows[0]
+    i_week = header.index('WEEK')
+    i_city = header.index('CITY')
+    i_bucket = header.index('Basic Reason for IGCC')
+    i_spoc = header.index('SPOC')
+    i_dt = header.index('DT')
+    i_igcc = header.index('IGCC')
+
+    kept = [r for r in rows[1:] if r[i_dt] != RECON_DT]
+
+    truth = {}
+    with open(item_path, encoding='utf-8-sig', newline='') as fh:
+        for r in csv.DictReader(fh):
+            if is_cp(r.get('Basic Reason for IGCC')):
+                w = (r.get('WEEK') or '').strip()
+                c = (r.get('CITY') or '').strip()
+                if w and c:
+                    key = (w, c)
+                    truth[key] = truth.get(key, 0) + int(float(r.get('IGCC') or 0))
+
+    have = {}
+    for r in kept:
+        if is_cp(r[i_bucket]) and r[i_spoc].strip():
+            key = (r[i_week], r[i_city])
+            have[key] = have.get(key, 0) + int(float(r[i_igcc] or 0))
+
+    deficits = {k: v - have.get(k, 0) for k, v in truth.items() if v > have.get(k, 0)}
+    for (w, c), v in deficits.items():
+        kept.append(['', w, c, 'Customer perception', '', RECON_DT, v, ''])
+
+    with open(spoc_path, 'w', encoding='utf-8', newline='') as fh:
+        csv.writer(fh, lineterminator='\r\n').writerows([header] + kept)
+    log.info('  Customer perception reconciliation: injected %d city-weeks (%d IGCC)',
+             len(deficits), sum(deficits.values()))
 
 
 def merge_history(src, dest_path, date_col):
