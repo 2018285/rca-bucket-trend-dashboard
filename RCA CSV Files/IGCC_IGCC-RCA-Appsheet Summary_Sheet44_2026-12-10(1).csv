@@ -1,0 +1,1859 @@
+WEEK,CITY,ITEM_CODE_NEW,ITEM_NAME,Basic Reason for IGCC,SPOC,IGCC,ORDERS,inc_%
+47,Bangalore,772302,nectr Blueberry,Wrong Tagging,,2,950871,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,Raw,Sourcing,10,950871,0
+47,Noida 1,263333,nectr Ginger,Wrong Tagging,,1,96740,0
+47,Jaipur,1111,White Radish (Moolangi),Wrong Tagging,,1,68284,0
+47,Pune,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,303268,0
+47,Bangalore,408986,nectr Shevanti Mix,Underweight (packing issue),WH,1,950871,0
+47,Bangalore,190913,nectr Kiwi Golden,Wrong Tagging,,2,950871,0
+47,Central Goa,11551,Radish Red,External Damage/Bruises,Pod,1,77646,0
+47,Chennai,2613,Mahabaleshwar Strawberry,Raw,Sourcing,9,467338,0
+47,Bangalore,794731,nectr Red Tender Coconut,Wrong Tagging,,1,950871,0
+47,Bangalore,252106,nectr Bottle Gourd,Customer perception,,2,950871,0
+47,Mumbai,2613,Mahabaleshwar Strawberry,Customer perception / Wrong claim,CX,4,626480,0
+47,Kolkata,93670,Jasmine Loose,Customer perception / Wrong claim,CX,1,152233,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),Damage in transit,Pod,1,950871,0
+47,Bangalore,749522,nectr Sweet Corn,Customer perception / Wrong claim,CX,1,950871,0
+47,Faridabad,21215,Golden Delicious Apple Large,External Damage/Bruises,Pod,1,19202,0.0001
+47,Hyderabad,14820,Sugarcane Stem,Customer perception / Wrong claim,CX,1,541453,0
+47,Kolkata,93670,Jasmine Loose,Shrivelled / Dry,WH,1,152233,0
+47,Hyderabad,14820,Sugarcane Stem,Wrong Tagging,,1,541453,0
+47,Noida 1,772302,nectr Blueberry,Underweight (packing issue),WH,1,96740,0
+47,Chennai,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,2,467338,0
+47,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Shrivelled / Dry,WH,12,950871,0
+47,Bangalore,263333,nectr Ginger,External Rotten/ Fungal,Pod,3,950871,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,7,950871,0
+47,Gurgaon,210289,Thai Basil Leaves By Krishi Cress,Wrong Tagging,,1,184650,0
+47,Central Goa,12681,Imported Lemon,External Damage/Bruises,Pod,1,77646,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,Incorrect size (sourcing issue),Sourcing,1,950871,0
+47,Bangalore,21213,Five Fruits Puja Pack,External Damage/Bruises,Pod,2,950871,0
+47,Mysore,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,1,57845,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,External Rotten/ Fungal,Pod,1,950871,0
+47,Guwahati,218384,Guti Baby Potato,External Damage/Bruises,Pod,1,12112,0.0001
+47,Bangalore,824530,nectr fenugreek leaves without roots,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Raw,Sourcing,1,950871,0
+47,Bangalore,746008,nectr Coconut,Wrong Tagging,,1,950871,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,Internal Rotten,Sourcing,6,950871,0
+47,Delhi,680979,nectr Avocado,Internal Rotten,Sourcing,1,209536,0
+47,Tirunelveli,279630,The Flora Three Sweet Avalanche Rose Bouquet,Shrivelled / Dry,WH,1,15478,0.0001
+47,Hyderabad,11594,Golden Custard Apple,Customer perception,,1,541453,0
+47,Bangalore,228397,nectr Pomegranate,External Damage/Bruises,Pod,1,950871,0
+47,Noida 1,746008,nectr Coconut,Customer perception / Wrong claim,CX,1,96740,0
+47,Bangalore,513572,nectr Potato,Customer perception / Wrong claim,CX,2,950871,0
+47,Mumbai,6188,Potato (Batate),Internal Rotten,Sourcing,1,626480,0
+47,Kolkata,21213,Five Fruits Puja Pack,External Damage/Bruises,Pod,1,152233,0
+47,Vijayawada,975324,Freshcon Boiled Rajma (Kidney Beans),External Damage/Bruises,Pod,1,28625,0
+47,Delhi,899146,nectr Green Chilli,Wrong Tagging,,1,209536,0
+47,Bangalore,618280,nectr Lemon,Wrong Tagging,,1,950871,0
+47,Bangalore,772302,nectr Blueberry,External Damage/Bruises,Pod,7,950871,0
+47,Bangalore,605538,nectr Cherry Tomato,External Damage/Bruises,Pod,5,950871,0
+47,Mumbai,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,6,626480,0
+47,Kolkata,6188,Potato (Batate),Wrong Tagging,,2,152233,0
+47,Bangalore,785496,nectr Mint Leaves,Wrong Tagging,,2,950871,0
+47,Mumbai,509585,Pluckk Cold Pressed Extracted Aam Panna Juice (No Preservatives),Taste / water content,Sourcing,1,626480,0
+47,Noida 1,688009,NOICE 5 Seed Multigrain Bread (Zero Maida),Wrong Tagging,,1,96740,0
+47,Bangalore,899146,nectr Green Chilli,Customer perception / Wrong claim,CX,1,950871,0
+47,Kolkata,89025,Onion Sukh Sagar,Customer perception / Wrong claim,CX,1,152233,0
+47,Bangalore,180860,nectr Baby Spinach,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,963138,nectr Robusta Banana,External Damage/Bruises,Pod,128,950871,0.0001
+47,Bangalore,315426,nectr Green Cucumber,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,6188,Potato (Batate),External Damage/Bruises,Pod,3,950871,0
+47,Hyderabad,11594,Golden Custard Apple,Internal Rotten,Sourcing,1,541453,0
+47,Hyderabad,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,541453,0
+47,Faridabad,6188,Potato (Batate),External Damage/Bruises,Pod,1,19202,0.0001
+47,Kochi,11594,Golden Custard Apple,Raw,Sourcing,1,140227,0
+47,Chennai,21213,Five Fruits Puja Pack,Underweight (packing issue),WH,1,467338,0
+47,Noida,6188,Potato (Batate),Customer perception / Wrong claim,CX,1,33114,0
+47,Bangalore,963138,nectr Robusta Banana,Damage in transit,Pod,1,950871,0
+47,Hyderabad,5799,Sugarcane Plant (3 -5 ft),Shrivelled / Dry,WH,1,541453,0
+47,Pune,901988,Pluckk Diced Sugarcane,Shrivelled / Dry,WH,1,303268,0
+47,Hyderabad,85665,Rose Garland (1.5 - 1.7 ft),Shrivelled / Dry,WH,1,541453,0
+47,Bangalore,631243,nectr Unpeeled Garlic Cloves,Underweight (packing issue),WH,1,950871,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,102,950871,0.0001
+47,Bangalore,146399,nectr Cauliflower,External Damage/Bruises,Pod,7,950871,0
+47,Bangalore,963138,nectr Robusta Banana,Internal Rotten,Sourcing,20,950871,0
+47,Bangalore,794731,nectr Red Tender Coconut,Customer perception,,4,950871,0
+47,Hyderabad,11594,Golden Custard Apple,Wrong Tagging,,2,541453,0
+47,Noida 1,251428,Farmerr Single Bold Flower Dried Flowers Bouquet,External Damage/Bruises,Pod,1,96740,0
+47,Bangalore,11594,Golden Custard Apple,Wrong Tagging,,4,950871,0
+47,Bangalore,11594,Golden Custard Apple,Raw,Sourcing,1,950871,0
+47,Noida 1,93670,Jasmine Loose,Customer perception / Wrong claim,CX,1,96740,0
+47,Bangalore,95675,Coconut With Husk,Internal Rotten,Sourcing,1,950871,0
+47,Delhi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Internal Rotten,Sourcing,1,209536,0
+47,Chennai,73023,Mango Leaves Toran (3.3 - 3.5 ft),Customer perception / Wrong claim,CX,1,467338,0
+47,Delhi,6188,Potato (Batate),Shrivelled / Dry,WH,1,209536,0
+47,Lucknow,5799,Sugarcane Plant (3 -5 ft),External Damage/Bruises,Pod,1,37809,0
+47,Lucknow,636243,Whole Dry Coconut,External Damage/Bruises,Pod,1,37809,0
+47,Noida,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Taste / water content,Sourcing,1,33114,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Raw,Sourcing,6,541453,0
+47,Bangalore,227760,nectr Broad Beans (Flat),Wrong Tagging,,2,950871,0
+47,Hyderabad,11594,Golden Custard Apple,Raw,Sourcing,13,541453,0
+47,Bangalore,668703,nectr Purple Bharta Brinjal,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,749522,nectr Sweet Corn,External Damage/Bruises,Pod,10,950871,0
+47,Mumbai,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,626480,0
+47,Kolkata,11594,Golden Custard Apple,External Rotten/ Fungal,Pod,1,152233,0
+47,Gurgaon,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,3,184650,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),Wrong Tagging,,4,950871,0
+47,Bangalore,894137,nectr Green Grapes,External Damage/Bruises,Pod,1,950871,0
+47,Mumbai,2613,Mahabaleshwar Strawberry,Raw,Sourcing,6,626480,0
+47,Warangal,5799,Sugarcane Plant (3 -5 ft),Internal Rotten,Sourcing,1,20655,0
+47,Bangalore,874167,nectr Onion,Customer perception,,2,950871,0
+47,Mangaluru,368700,Mangalore Gongura Leaves,Wrong Tagging,,1,12444,0.0001
+47,Noida 1,772302,nectr Blueberry,Wrong Tagging,,1,96740,0
+47,Chennai,862713,Pluckk Cold Pressed Extracted Mixed Berries Juice (No Preservatives),Wrong Tagging,,1,467338,0
+47,Pune,2613,Mahabaleshwar Strawberry,External Rotten/ Fungal,Pod,1,303268,0
+47,Bangalore,901283,nectr Coriander Leaves,Shrivelled / Dry,WH,3,950871,0
+47,Chandigarh,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,3,39327,0.0001
+47,Bangalore,680979,nectr Avocado,Internal Rotten,Sourcing,8,950871,0
+47,Alappuzha,11594,Golden Custard Apple,External Damage/Bruises,Pod,1,5941,0.0002
+47,Mysore,2613,Mahabaleshwar Strawberry,Wrong Tagging,,3,57845,0.0001
+47,Bangalore,465837,nectr Baby Cabbage,Internal Rotten,Sourcing,1,950871,0
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Internal Rotten,Sourcing,3,950871,0
+47,Bangalore,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,2,950871,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Overripe,Pod,1,950871,0
+47,Faridabad,6188,Potato (Batate),Underweight (packing issue),WH,1,19202,0.0001
+47,Hyderabad,85665,Rose Garland (1.5 - 1.7 ft),Customer perception / Wrong claim,CX,1,541453,0
+47,Bangalore,484588,nectr Dill Leaves,Shrivelled / Dry,WH,1,950871,0
+47,Karimnagar,2613,Mahabaleshwar Strawberry,Wrong Tagging,,1,7778,0.0001
+47,Noida,938324,nectr Indian Tomato (Nati),Wrong Tagging,,1,33114,0
+47,Bangalore,670683,nectr Mandarin Orange,Shrivelled / Dry,WH,1,950871,0
+47,Kozhikode,279630,The Flora Three Sweet Avalanche Rose Bouquet,Shrivelled / Dry,WH,1,24755,0
+47,Bangalore,263333,nectr Ginger,External Damage/Bruises,Pod,2,950871,0
+47,Mysore,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,5,57845,0.0001
+47,Bangalore,903992,nectr Desi Coriander Leaves (Nati),External Damage/Bruises,Pod,22,950871,0
+47,Kozhikode,287580,The Flora Single Orange Rose Bouquet,Shrivelled / Dry,WH,1,24755,0
+47,Bangalore,859112,nectr Pomegranate Arils,External Damage/Bruises,Pod,2,950871,0
+47,Bangalore,869253,nectr English Cucumber,Wrong Tagging,,1,950871,0
+47,Bangalore,716369,nectr Sambar Onion,Wrong Tagging,,5,950871,0
+47,Bangalore,670683,nectr Mandarin Orange,External Damage/Bruises,Pod,2,950871,0
+47,Chennai,21213,Five Fruits Puja Pack,External Damage/Bruises,Pod,2,467338,0
+47,Bangalore,6188,Potato (Batate),Wrong Tagging,,1,950871,0
+47,Noida 1,668703,nectr Purple Bharta Brinjal,External Damage/Bruises,Pod,1,96740,0
+47,Karimnagar,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,7778,0.0001
+47,Bangalore,2613,Mahabaleshwar Strawberry,Wrong Tagging,,11,950871,0
+47,Bangalore,180860,nectr Baby Spinach,Shrivelled / Dry,WH,3,950871,0
+47,Delhi,824530,nectr fenugreek leaves without roots,Shrivelled / Dry,WH,1,209536,0
+47,Patna,30409,Small Raw Jackfruit,External Damage/Bruises,Pod,1,26629,0
+47,Bangalore,902508,nectr Royal Gala Apple,Wrong Tagging,,2,950871,0
+47,Delhi,772302,nectr Blueberry,Customer perception / Wrong claim,CX,1,209536,0
+47,Bangalore,143947,nectr Desi Potato,Customer perception / Wrong claim,CX,1,950871,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,Damage in transit,Pod,1,950871,0
+47,Kolkata,89025,Onion Sukh Sagar,Shrivelled / Dry,WH,1,152233,0
+47,Bangalore,143947,nectr Desi Potato,Customer perception,,1,950871,0
+47,Pune,370774,NOICE Sun-Dried Mango Slices Snack | Mango Chips (No Added Sugar),Customer perception / Wrong claim,CX,1,303268,0
+47,Bangalore,252106,nectr Bottle Gourd,Incorrect size (sourcing issue),Sourcing,1,950871,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,52,541453,0.0001
+47,Delhi,973193,nectr Green Lettuce,Shrivelled / Dry,WH,1,209536,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),External Rotten/ Fungal,Pod,1,950871,0
+47,Bangalore,869253,nectr English Cucumber,Shrivelled / Dry,WH,1,950871,0
+47,Bangalore,680979,nectr Avocado,Wrong Tagging,,1,950871,0
+47,Bangalore,26690,nectr gooseberry,External Damage/Bruises,Pod,2,950871,0
+47,Pune,2613,Mahabaleshwar Strawberry,Raw,Sourcing,3,303268,0
+47,Kolkata,85665,Rose Garland (1.5 - 1.7 ft),Shrivelled / Dry,WH,2,152233,0
+47,Bangalore,408986,nectr Shevanthi Mix,Shrivelled / Dry,WH,1,950871,0
+47,Anantapur,2613,Mahabaleshwar Strawberry,Damage in transit,Pod,1,,
+47,Delhi,96341,Pluckk Cold Pressed Extracted Sugarcane Juice (No Preservatives),Customer perception,,1,209536,0
+47,Bangalore,228397,nectr Pomegranate,Internal Rotten,Sourcing,1,950871,0
+47,Bangalore,252106,nectr Bottle Gourd,External Damage/Bruises,Pod,9,950871,0
+47,Bangalore,513572,nectr Potato,External Damage/Bruises,Pod,16,950871,0
+47,Pune,2613,Mahabaleshwar Strawberry,Wrong Tagging,,3,303268,0
+47,Coimbatore,4210,Drumstick Cut,Wrong Tagging,,1,66059,0
+47,Noida 1,963138,nectr Robusta Banana,External Damage/Bruises,Pod,1,96740,0
+47,Kottayam,11594,Golden Custard Apple,Internal Rotten,Sourcing,1,5836,0.0002
+47,Pune,243084,Pluckk Ooty Carrot,External Damage/Bruises,Pod,1,303268,0
+47,Mumbai,2613,Mahabaleshwar Strawberry,Customer perception,,1,626480,0
+47,Bangalore,602586,Andros Cane Juice Lime,Wrong Tagging,,1,950871,0
+47,Delhi,14820,Sugarcane Stem,Internal Rotten,Sourcing,2,209536,0
+47,Gurgaon,85665,Rose Garland (1.5 - 1.7 ft),Shrivelled / Dry,WH,1,184650,0
+47,Bangalore,883490,nectr Haricot Beans,Shrivelled / Dry,WH,2,950871,0
+47,Hyderabad,14820,Sugarcane Stem,External Damage/Bruises,Pod,1,541453,0
+47,Hyderabad,5799,Sugarcane Plant (3 -5 ft),External Damage/Bruises,Pod,1,541453,0
+47,Pune,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,1,303268,0
+47,Bangalore,795548,nectr Broccoli,External Damage/Bruises,Pod,4,950871,0
+47,Bangalore,228397,nectr Pomegranate,Wrong Tagging,,2,950871,0
+47,Bangalore,615915,nectr Spinach (Palak),Wrong Tagging,,1,950871,0
+47,Mumbai,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,3,626480,0
+47,Bangalore,390308,nectr Brown Button Mushroom,External Damage/Bruises,Pod,4,950871,0
+47,Hyderabad,11594,Golden Custard Apple,External Damage/Bruises,Pod,6,541453,0
+47,Bangalore,513572,nectr Potato,Customer perception,,3,950871,0
+47,Bangalore,869253,nectr English Cucumber,Internal Rotten,Sourcing,1,950871,0
+47,Bangalore,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,4,950871,0
+47,Bangalore,700200,nectr Hybrid Tomato,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,390308,nectr Brown Button Mushroom,Wrong Tagging,,4,950871,0
+47,Bangalore,680979,nectr Avocado,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,818386,nectr Kateri Brinjal,Underweight (packing issue),WH,1,950871,0
+47,Bangalore,746008,nectr Coconut,Customer perception / Wrong claim,CX,2,950871,0
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Overripe,Pod,2,950871,0
+47,Chennai,2613,Mahabaleshwar Strawberry,Internal Rotten,Sourcing,1,467338,0
+47,Bangalore,772302,nectr Blueberry,Internal Rotten,Sourcing,1,950871,0
+47,Kolkata,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,152233,0
+47,Bangalore,883490,nectr Haricot Beans,Underweight (packing issue),WH,2,950871,0
+47,Bhimavaram,140082,Farmerr Lilac Dried Flowers Bouquet,External Damage/Bruises,Pod,1,,
+47,Bangalore,899146,nectr Green Chilli,Wrong Tagging,,2,950871,0
+47,Noida 1,749522,nectr Sweet Corn,Wrong Tagging,,1,96740,0
+47,Bangalore,443670,nectr Green Capsicum,Wrong Tagging,,1,950871,0
+47,Bangalore,615915,nectr Spinach (Palak),Customer perception,,1,950871,0
+47,Mumbai,85665,Rose Garland (1.5 - 1.7 ft),Shrivelled / Dry,WH,4,626480,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,14,541453,0
+47,Bangalore,465837,nectr Baby Cabbage,External Damage/Bruises,Pod,3,950871,0
+47,Pune,998119,NOICE 5 Seed Multigrain Bread (Zero Maida),Wrong Tagging,,1,303268,0
+47,Chennai,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,6,467338,0
+47,Noida 1,973193,nectr Green Lettuce,Shrivelled / Dry,WH,2,96740,0
+47,Delhi,749522,nectr Sweet Corn,External Damage/Bruises,Pod,1,209536,0
+47,Delhi,780534,nectr Green Kiwi,External Damage/Bruises,Pod,1,209536,0
+47,Bangalore,666820,nectr Hill Garlic (Himachal),External Damage/Bruises,Pod,1,950871,0
+47,Nellore,2613,Mahabaleshwar Strawberry,Raw,Sourcing,1,,
+47,Mumbai,6749,Mango Leaves,Wrong Tagging,,1,626480,0
+47,Bangalore,6749,Mango Leaves,Shrivelled / Dry,WH,1,950871,0
+47,Amritsar,279630,The Flora Three Sweet Avalanche Rose Bouquet,Shrivelled / Dry,WH,1,1508,0.0007
+47,Mumbai,636243,Whole Dry Coconut,Customer perception,,1,626480,0
+47,Bangalore,21213,Five Fruits Puja Pack,Wrong Tagging,,1,950871,0
+47,Bangalore,146399,nectr Cauliflower,Underweight (packing issue),WH,1,950871,0
+47,Bangalore,680979,nectr Avocado,Raw,Sourcing,1,950871,0
+47,Bhubaneswar,8531,Spine Guard,Overripe,Pod,5,76703,0.0001
+47,Guwahati,89025,Onion Sukh Sagar,Customer perception,,1,12112,0.0001
+47,Bangalore,15023,nectr Red Amaranthus without Roots,Shrivelled / Dry,WH,1,950871,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Wrong Tagging,,4,950871,0
+47,Bangalore,883490,nectr Haricot Beans,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,678939,nectr Ooty Potato,Customer perception / Wrong claim,CX,1,950871,0
+47,Mumbai,93670,Jasmine Loose,Shrivelled / Dry,WH,1,626480,0
+47,Hyderabad,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Customer perception / Wrong claim,CX,1,541453,0
+47,Bangalore,749522,nectr Sweet Corn,Shrivelled / Dry,WH,2,950871,0
+47,Bangalore,570303,nectr Fresh Cacao Pod (Chocolate Fruit),Internal Rotten,Sourcing,1,950871,0
+47,Gurgaon,517926,Edible Flowers Mix By Krishi Cress,Wrong Tagging,,1,184650,0
+47,Bangalore,963138,nectr Robusta Banana,Underweight (packing issue),WH,1,950871,0
+47,Noida,6749,Mango Leaves,Shrivelled / Dry,WH,1,33114,0
+47,Bangalore,859112,nectr Pomegranate Arils,Internal Rotten,Sourcing,6,950871,0
+47,Guwahati,89025,Onion Sukh Sagar,External Damage/Bruises,Pod,1,12112,0.0001
+47,Bangalore,190913,nectr Kiwi Golden,Overripe,Pod,1,950871,0
+47,Chennai,11594,Golden Custard Apple,Internal Rotten,Sourcing,3,467338,0
+47,Coimbatore,8334,Drumstick Leaves,External Damage/Bruises,Pod,1,66059,0
+47,Bangalore,21745,Tadaa Pani Puri Sweet Corn Kernels,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,311745,nectr Asparagus,Underweight (packing issue),WH,1,950871,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,Customer perception / Wrong claim,CX,3,950871,0
+47,Bangalore,51416,Rajnigandha Flowers,Customer perception / Wrong claim,CX,1,950871,0
+47,Bangalore,780534,nectr Green Kiwi,Customer perception / Wrong claim,CX,1,950871,0
+47,Hyderabad,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Taste / water content,Sourcing,1,541453,0
+47,Delhi,618280,nectr Lemon,Customer perception / Wrong claim,CX,1,209536,0
+47,Delhi,6749,Mango Leaves,Wrong Tagging,,1,209536,0
+47,Bangalore,795548,nectr Broccoli,External Rotten/ Fungal,Pod,2,950871,0
+47,Bangalore,795548,nectr Broccoli,Wrong Tagging,,1,950871,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Raw,Sourcing,5,950871,0
+47,Bangalore,666820,nectr Hill Garlic (Himachal),Wrong Tagging,,1,950871,0
+47,Gurgaon,67700,Pluckk Cold Pressed Extracted 100% Pineapple Juice (No Preservatives),Taste / water content,Sourcing,1,184650,0
+47,Bangalore,666820,nectr Hill Garlic (Himachal),Customer perception,,1,950871,0
+47,Bangalore,128584,nectr Baby Lady's Finger,Wrong Tagging,,1,950871,0
+47,Bangalore,227760,nectr Broad Beans (Flat),External Damage/Bruises,Pod,1,950871,0
+47,Kolkata,11594,Golden Custard Apple,External Damage/Bruises,Pod,1,152233,0
+47,Bangalore,716369,nectr Sambar Onion,Customer perception / Wrong claim,CX,3,950871,0
+47,Noida 1,146399,nectr Cauliflower,External Damage/Bruises,Pod,1,96740,0
+47,Gurgaon,14821,Raw Turmeric Leaves With Root,External Damage/Bruises,Pod,1,184650,0
+47,Bangalore,706761,nectr Radish,Wrong Tagging,,1,950871,0
+47,Delhi,95675,Coconut With Husk,Underweight (packing issue),WH,1,209536,0
+47,Mumbai,5799,Sugarcane Plant (3 -5 ft),Shrivelled / Dry,WH,1,626480,0
+47,Delhi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,9,209536,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Customer perception,,2,541453,0
+47,Bangalore,128584,nectr Baby Lady's Finger,External Damage/Bruises,Pod,6,950871,0
+47,Bangalore,795548,nectr Broccoli,Underweight (packing issue),WH,2,950871,0
+47,Delhi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,209536,0
+47,Bangalore,484588,nectr Dill Leaves,Wrong Tagging,,1,950871,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),Internal Rotten,Sourcing,6,950871,0
+47,Bangalore,818386,nectr Kateri Brinjal,Customer perception / Wrong claim,CX,1,950871,0
+47,Kochi,998119,NOICE 5 Seed Multigrain Bread (Zero Maida),Wrong Tagging,,1,140227,0
+47,Bangalore,579040,nectr Red Diamond Guava,External Damage/Bruises,Pod,7,950871,0
+47,Bangalore,780534,nectr Green Kiwi,Overripe,Pod,2,950871,0
+47,Bangalore,817257,nectr Banana Hill (GI Tagged),External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,408986,nectr Shevanthi Mix,Customer perception / Wrong claim,CX,1,950871,0
+47,Bangalore,859112,nectr Pomegranate Arils,Customer perception / Wrong claim,CX,1,950871,0
+47,Bangalore,680979,nectr Avocado,Customer perception / Wrong claim,CX,2,950871,0
+47,Mumbai,51416,Rajnigandha Flowers,Shrivelled / Dry,WH,1,626480,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),Customer perception / Wrong claim,CX,1,950871,0
+47,Bangalore,749522,nectr Sweet Corn,External Rotten/ Fungal,Pod,1,950871,0
+47,Chandigarh,430037,The Flora Three Yellow Rose Bouquet,Shrivelled / Dry,WH,1,39327,0
+47,Bangalore,6287,Paneer Fruit,Wrong Tagging,,1,950871,0
+47,Bangalore,755193,nectr Nendran Banana,Raw,Sourcing,2,950871,0
+47,Bangalore,780534,nectr Green Kiwi,Wrong Tagging,,1,950871,0
+47,Bangalore,465837,nectr Baby Cabbage,Customer perception,,1,950871,0
+47,Bangalore,963138,nectr Robusta Banana,Overripe,Pod,2,950871,0
+47,Kolkata,636243,Whole Dry Coconut,External Damage/Bruises,Pod,1,152233,0
+47,Bangalore,716369,nectr Sambar Onion,External Damage/Bruises,Pod,2,950871,0
+47,Bangalore,146399,nectr Cauliflower,Incorrect size (sourcing issue),Sourcing,1,950871,0
+47,Pune,51416,Rajnigandha Flowers,Customer perception / Wrong claim,CX,1,303268,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Incorrect size (sourcing issue),Sourcing,1,541453,0
+47,Mysore,2613,Mahabaleshwar Strawberry,Raw,Sourcing,1,57845,0
+47,Mumbai,18885,Imported Jumbo Blueberry (From Peru),External Damage/Bruises,Pod,1,626480,0
+47,Mangaluru,368700,Mangalore Gongura Leaves,Customer perception / Wrong claim,CX,1,12444,0.0001
+47,Pune,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Damage in transit,Pod,1,303268,0
+47,Bangalore,963138,nectr Robusta Banana,Raw,Sourcing,12,950871,0
+47,Gurgaon,5799,Sugarcane Plant (3 -5 ft),Internal Rotten,Sourcing,1,184650,0
+47,Noida 1,938324,nectr Indian Tomato (Nati),Wrong Tagging,,1,96740,0
+47,Hyderabad,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,6,541453,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),Raw,Sourcing,1,950871,0
+47,Bangalore,618280,nectr Lemon,External Damage/Bruises,Pod,4,950871,0
+47,Bangalore,731859,nectr Red & Yellow Bell Peppers,External Damage/Bruises,Pod,2,950871,0
+47,Bangalore,902508,nectr Royal Gala Apple,Internal Rotten,Sourcing,1,950871,0
+47,Mysore,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,1,57845,0
+47,Bangalore,818386,nectr Kateri Brinjal,Internal Rotten,Sourcing,1,950871,0
+47,Chennai,6188,Potato (Batate),External Damage/Bruises,Pod,2,467338,0
+47,Pune,243084,Pluckk Ooty Carrot,Wrong Tagging,,1,303268,0
+47,Noida 1,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,1,96740,0
+47,Hyderabad,11594,Golden Custard Apple,Underweight (packing issue),WH,1,541453,0
+47,Bangalore,93670,Jasmine Loose,Customer perception / Wrong claim,CX,2,950871,0
+47,Kochi,11594,Golden Custard Apple,External Damage/Bruises,Pod,1,140227,0
+47,Raipur,1111,White Radish (Moolangi),External Damage/Bruises,Pod,1,12342,0.0001
+47,Delhi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Overripe,Pod,1,209536,0
+47,Bangalore,792482,nectr Curry Leaves Without Stem,Shrivelled / Dry,WH,1,950871,0
+47,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Wrong Tagging,,3,950871,0
+47,Noida,780534,nectr Green Kiwi,Overripe,Pod,1,33114,0
+47,Noida,771699,nectr White Mushroom,Internal Rotten,Sourcing,1,33114,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Wrong Tagging,,7,541453,0
+47,Bangalore,874167,nectr Onion,External Damage/Bruises,Pod,5,950871,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),External Damage/Bruises,Pod,11,950871,0
+47,Jaipur,1111,White Radish (Moolangi),External Damage/Bruises,Pod,2,68284,0
+47,Bangalore,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Customer perception / Wrong claim,CX,1,950871,0
+47,Bangalore,894137,nectr Green Grapes,Underweight (packing issue),WH,1,950871,0
+47,Bangalore,390308,nectr Brown Button Mushroom,External Rotten/ Fungal,Pod,1,950871,0
+47,Bangalore,746008,nectr Coconut,Taste / water content,Sourcing,1,950871,0
+47,Bangalore,973193,nectr Green Lettuce,Wrong Tagging,,1,950871,0
+47,Bangalore,579040,nectr Red Diamond Guava,Underweight (packing issue),WH,3,950871,0
+47,Bangalore,128584,nectr Baby Lady's Finger,Customer perception,,1,950871,0
+47,Chennai,2613,Mahabaleshwar Strawberry,Customer perception,,1,467338,0
+47,Kolkata,6188,Potato (Batate),External Damage/Bruises,Pod,2,152233,0
+47,Bangalore,252106,nectr Bottle Gourd,Customer perception / Wrong claim,CX,3,950871,0
+47,Mumbai,18885,Imported Jumbo Blueberry (From Peru),Customer perception / Wrong claim,CX,1,626480,0
+47,Bangalore,320031,nectr Ooty Carrot With Leaves,Customer perception / Wrong claim,CX,1,950871,0
+47,Delhi,93670,Jasmine Loose,Customer perception / Wrong claim,CX,1,209536,0
+47,Gurgaon,210289,Thai Basil Leaves By Krishi Cress,External Damage/Bruises,Pod,1,184650,0
+47,Bangalore,780534,nectr Green Kiwi,External Damage/Bruises,Pod,3,950871,0
+47,Bangalore,963138,nectr Robusta Banana,Wrong Tagging,,13,950871,0
+47,Bangalore,408986,nectr Shevanti Mix,Shrivelled / Dry,WH,8,950871,0
+47,Vellore,2613,Mahabaleshwar Strawberry,Raw,Sourcing,1,22648,0
+47,Mumbai,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Customer perception,,1,626480,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),External Damage/Bruises,Pod,10,950871,0
+47,Mumbai,2613,Mahabaleshwar Strawberry,Wrong Tagging,,4,626480,0
+47,Bangalore,794731,nectr Unchopped Red Tender Coconut,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,794731,nectr Unchopped Red Tender Coconut,Wrong Tagging,,1,950871,0
+47,Pune,998119,NOICE 5 Seed Multigrain Bread (Zero Maida),Customer perception / Wrong claim,CX,1,303268,0
+47,Noida 1,14820,Sugarcane Stem,External Damage/Bruises,Pod,1,96740,0
+47,Chennai,93670,Jasmine Loose,Shrivelled / Dry,WH,1,467338,0
+47,Bangalore,902508,nectr Royal Gala Apple,Customer perception,,1,950871,0
+47,Bangalore,180860,nectr Baby Spinach,Wrong Tagging,,1,950871,0
+47,Mumbai,106947,Pluckk Ozone Washed Brinjal Bharta,External Damage/Bruises,Pod,1,626480,0
+47,Gurgaon,14820,Sugarcane Stem,Taste / water content,Sourcing,1,184650,0
+47,Hyderabad,178959,Organic English Cucumber By Bhoomi Farms,Overripe,Pod,1,541453,0
+47,Chennai,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,40,467338,0.0001
+47,Kolkata,89025,Onion Sukh Sagar,Wrong Tagging,,6,152233,0
+47,Bangalore,716369,nectr Sambar Onion,Customer perception,,5,950871,0
+47,Mumbai,243084,Pluckk Ooty Carrot,External Damage/Bruises,Pod,2,626480,0
+47,Noida 1,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,2,96740,0
+47,Bangalore,14874,nectr Baby Cauliflower,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,746008,nectr Coconut,External Damage/Bruises,Pod,7,950871,0
+47,Mumbai,6188,Potato (Batate),External Damage/Bruises,Pod,2,626480,0
+47,Bangalore,818386,nectr Kateri Brinjal,External Rotten/ Fungal,Pod,1,950871,0
+47,Bangalore,680979,nectr Avocado,Customer perception,,2,950871,0
+47,Salem,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,37396,0
+47,Bangalore,963138,nectr Robusta Banana,Customer perception / Wrong claim,CX,4,950871,0
+47,Noida 1,902508,nectr Royal Gala Apple,Internal Rotten,Sourcing,1,96740,0
+47,Delhi,670683,nectr Mandarin Orange,Internal Rotten,Sourcing,1,209536,0
+47,Bangalore,95675,Coconut With Husk,Customer perception / Wrong claim,CX,1,950871,0
+47,Bangalore,859112,nectr Pomegranate Arils,Wrong Tagging,,1,950871,0
+47,Bangalore,746008,nectr Coconut,Customer perception,,1,950871,0
+47,Mumbai,367614,Phulwaa Fresh Shevanti White,Wrong Tagging,,2,626480,0
+47,Bangalore,749522,nectr Sweet Corn,Wrong Tagging,,2,950871,0
+47,Mangaluru,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,4,12444,0.0003
+47,Bangalore,902508,nectr Royal Gala Apple,External Damage/Bruises,Pod,15,950871,0
+47,Gurgaon,210289,Thai Basil Leaves By Krishi Cress,Shrivelled / Dry,WH,4,184650,0
+47,Bangalore,180860,nectr Baby Spinach,External Rotten/ Fungal,Pod,5,950871,0
+47,Kurnool,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,12011,0.0001
+47,Chennai,2613,Mahabaleshwar Strawberry,Wrong Tagging,,2,467338,0
+47,Bhubaneswar,8531,Spine Guard,External Rotten/ Fungal,Pod,2,76703,0
+47,Bangalore,869253,nectr English Cucumber,External Damage/Bruises,Pod,11,950871,0
+47,Delhi,6188,Potato (Batate),Wrong Tagging,,1,209536,0
+47,Mumbai,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Customer perception / Wrong claim,CX,1,626480,0
+47,Noida 1,680979,nectr Avocado,Customer perception / Wrong claim,CX,1,96740,0
+47,Bangalore,795548,nectr Broccoli,Shrivelled / Dry,WH,2,950871,0
+47,Bangalore,390308,nectr Brown Button Mushroom,Internal Rotten,Sourcing,2,950871,0
+47,Bangalore,315426,nectr Green Cucumber,Underweight (packing issue),WH,1,950871,0
+47,Bangalore,668703,nectr Purple Bharta Brinjal,Wrong Tagging,,1,950871,0
+47,Noida 1,973193,nectr Green Lettuce,Wrong Tagging,,1,96740,0
+47,Bangalore,830255,nectr Iceberg Lettuce,External Damage/Bruises,Pod,1,950871,0
+47,Patna,9124,Pomelo,External Damage/Bruises,Pod,1,26629,0
+47,Chennai,11594,Golden Custard Apple,Wrong Tagging,,1,467338,0
+47,Bangalore,792482,nectr Curry Leaves Without Stem,Wrong Tagging,,2,950871,0
+47,Mumbai,366212,NOICE French Sourdough Bread (Freshly made) (Sliced Small Size Loaf),Wrong Tagging,,1,626480,0
+47,Bangalore,963138,nectr Robusta Banana,External Rotten/ Fungal,Pod,2,950871,0
+47,Chennai,2613,Mahabaleshwar Strawberry,Customer perception / Wrong claim,CX,1,467338,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Customer perception / Wrong claim,CX,4,541453,0
+47,Bangalore,902508,nectr Royal Gala Apple,Customer perception / Wrong claim,CX,2,950871,0
+47,Delhi,95675,Coconut With Husk,Wrong Tagging,,1,209536,0
+47,Delhi,17174,Shubhkart Nitya Copper Kalash,Wrong Tagging,,1,209536,0
+47,Warangal,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,20655,0
+47,Pune,5804,Fresh Green Peas Peeled,Internal Rotten,Sourcing,1,303268,0
+47,Pune,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,18,303268,0.0001
+47,Sonipat,12681,Imported Lemon,External Damage/Bruises,Pod,1,1106,0.0009
+47,Delhi,228397,nectr Pomegranate,External Damage/Bruises,Pod,1,209536,0
+47,Bangalore,706761,nectr Radish,External Damage/Bruises,Pod,2,950871,0
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,716849,nectr Snacky Cucumber,External Damage/Bruises,Pod,1,950871,0
+47,Bangalore,579040,nectr Red Diamond Guava,Wrong Tagging,,4,950871,0
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Customer perception / Wrong claim,CX,1,950871,0
+47,Mangaluru,2613,Mahabaleshwar Strawberry,Raw,Sourcing,1,12444,0.0001
+47,Bangalore,465837,nectr Baby Cabbage,Customer perception / Wrong claim,CX,1,950871,0
+47,Varanasi,5799,Sugarcane Plant (3 -5 ft),Customer perception,,1,4264,0.0002
+47,Delhi,14820,Sugarcane Stem,External Rotten/ Fungal,Pod,1,209536,0
+47,Mumbai,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,48,626480,0.0001
+47,Mumbai,8542,Lotus Stem,External Damage/Bruises,Pod,1,626480,0
+47,Silchar,9124,Pomelo,Internal Rotten,Sourcing,1,4551,0.0002
+47,Pune,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,4,303268,0
+47,Mumbai,934944,Pluckk Green Cucumber,External Damage/Bruises,Pod,1,626480,0
+47,Bangalore,755193,nectr Nendran Banana,External Damage/Bruises,Pod,3,950871,0
+47,Bangalore,963138,nectr Robusta Banana,Customer perception,,10,950871,0
+47,Bangalore,795548,nectr Broccoli,Overripe,Pod,1,950871,0
+47,Bangalore,785496,nectr Mint Leaves,Shrivelled / Dry,WH,2,950871,0
+47,Noida,146399,nectr Cauliflower,External Damage/Bruises,Pod,1,33114,0
+47,Bangalore,605538,nectr Cherry Tomato,Customer perception / Wrong claim,CX,2,950871,0
+47,Guwahati,636243,Whole Dry Coconut,Customer perception / Wrong claim,CX,1,12112,0.0001
+47,Bangalore,11594,Golden Custard Apple,External Damage/Bruises,Pod,1,950871,0
+47,Berhampur,8531,Spine Guard,Overripe,Pod,1,,
+47,Noida 1,85665,Rose Garland (1.5 - 1.7 ft),Shrivelled / Dry,WH,1,96740,0
+47,Bangalore,746008,nectr Coconut,Internal Rotten,Sourcing,18,950871,0
+47,Bangalore,903992,nectr Desi Coriander Leaves (Nati),External Rotten/ Fungal,Pod,8,950871,0
+47,Bangalore,680979,nectr Avocado,Overripe,Pod,4,950871,0
+47,Kochi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,140227,0
+47,Bangalore,252106,nectr Bottle Gourd,Wrong Tagging,,2,950871,0
+47,Bangalore,604095,nectr Garlic,Wrong Tagging,,1,950871,0
+47,Kolkata,89025,Onion Sukh Sagar,External Damage/Bruises,Pod,7,152233,0
+47,Chennai,212678,Tadaa Fiery Schezwan Sweet Corn Kernels,External Damage/Bruises,Pod,1,467338,0
+47,Manipal,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,15432,0.0001
+47,Bangalore,795548,nectr Broccoli,Customer perception / Wrong claim,CX,1,950871,0
+47,Noida,228397,nectr Pomegranate,Taste / water content,Sourcing,1,33114,0
+47,Gurgaon,14820,Sugarcane Stem,External Damage/Bruises,Pod,4,184650,0
+47,Mumbai,5804,Fresh Green Peas Peeled,External Damage/Bruises,Pod,1,626480,0
+47,Bangalore,51416,Rajnigandha Flowers,Shrivelled / Dry,WH,3,950871,0
+48,Bangalore,883490,nectr Haricot Beans,Wrong Tagging,,3,920221,0
+48,Bangalore,615915,nectr Spinach (Palak),Shrivelled / Dry,WH,3,920221,0
+48,Bangalore,869253,nectr English Cucumber,Wrong Tagging,,4,920221,0
+48,Bangalore,315426,nectr Green Cucumber,Shrivelled / Dry,WH,2,920221,0
+48,Gurgaon,210289,Thai Basil Leaves By Krishi Cress,External Damage/Bruises,Pod,1,173971,0
+48,Mumbai,732124,Pluckk Green Capsicum,External Damage/Bruises,Pod,1,617179,0
+48,Bangalore,595620,nectr Raw Banana,External Damage/Bruises,Pod,2,920221,0
+48,Kolkata,414445,Shri Samriddhi Betel Nuts,Wrong Tagging,,1,134326,0
+48,Bangalore,180860,nectr Baby Spinach,Wrong Tagging,,2,920221,0
+48,Mumbai,993662,Carrot by KisanKonnect,External Damage/Bruises,Pod,1,617179,0
+48,Vizag,6749,Mango Leaves,External Damage/Bruises,Pod,1,30704,0
+48,Delhi,780534,nectr Green Kiwi,Raw,Sourcing,1,191603,0
+48,Noida 1,513572,nectr Potato,Internal Rotten,Sourcing,1,90147,0
+48,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Overripe,Pod,3,920221,0
+48,Delhi,973193,nectr Green Lettuce,External Rotten/ Fungal,Pod,1,191603,0
+48,Bangalore,668703,nectr Purple Bharta Brinjal,Shrivelled / Dry,WH,1,920221,0
+48,Noida 1,680979,nectr Avocado,Internal Rotten,Sourcing,1,90147,0
+48,Bangalore,607909,nectr Pineapple Serves Two,Wrong Tagging,,2,920221,0
+48,Bangalore,15039,nectr Tropical Amaranthus without Roots (Siru Keerai),Internal Rotten,Sourcing,1,920221,0
+48,Vapi,12681,Imported Lemon,External Damage/Bruises,Pod,1,16895,0.0001
+48,Bangalore,180860,nectr Baby Spinach,Shrivelled / Dry,WH,1,920221,0
+48,Bangalore,892446,nectr Royal Gala Apple Large,Internal Rotten,Sourcing,1,920221,0
+48,Bangalore,746008,nectr Coconut,External Damage/Bruises,Pod,7,920221,0
+48,Bangalore,579040,nectr Red Diamond Guava,Wrong Tagging,,2,920221,0
+48,Bangalore,869253,nectr English Cucumber,External Damage/Bruises,Pod,9,920221,0
+48,Bangalore,794731,nectr Unchopped Red Tender Coconut,Size,,1,920221,0
+48,Bangalore,792482,nectr Curry Leaves Without Stem,Shrivelled / Dry,WH,11,920221,0
+48,Bangalore,190913,nectr Kiwi Golden,Wrong Tagging,,4,920221,0
+48,Bangalore,716369,nectr Sambar Onion,Internal Rotten,Sourcing,1,920221,0
+48,Pune,97639,Green Bharata Brinjal,Wrong Tagging,,1,296533,0
+48,Bangalore,772302,nectr Blueberry,Underweight (packing issue),WH,5,920221,0
+48,Bangalore,718001,nectr Papaya Single Serve,Raw,Sourcing,1,920221,0
+48,Bangalore,484588,nectr Dill Leaves,Defects/Brusies,,1,920221,0
+48,Madurai,93670,Jasmine Loose,Underweight (packing issue),WH,1,26829,0
+48,Bangalore,749522,nectr Sweet Corn,External Rotten/ Fungal,Pod,1,920221,0
+48,Hyderabad,178959,Organic English Cucumber By Bhoomi Farms,Shrivelled / Dry,WH,2,510334,0
+48,Bangalore,128584,nectr Baby Lady's Finger,External Rotten/ Fungal,Pod,1,920221,0
+48,Delhi,725510,Pluckk Pineapple Peeled,Internal Rotten,Sourcing,1,191603,0
+48,Bangalore,408986,nectr Shevanti Mix,Shrivelled / Dry,WH,37,920221,0
+48,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Color,,2,920221,0
+48,Bangalore,680979,nectr Avocado,Incorrect size (sourcing issue),Sourcing,1,920221,0
+48,Bangalore,311745,nectr Asparagus,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,605538,nectr Cherry Tomato,Underweight (packing issue),WH,3,920221,0
+48,Bangalore,422411,Organically Grown Basil Green By Bhoomi Farms,Wrong Tagging,,1,920221,0
+48,Bangalore,963138,nectr Robusta Banana,Defects/Brusies,,67,920221,0.0001
+48,Bangalore,795548,nectr Broccoli,Defects/Brusies,,5,920221,0
+48,Chennai,10416,Pooja Mix,Shrivelled / Dry,WH,1,459673,0
+48,Bangalore,607909,nectr Pineapple Serves Two,External Damage/Bruises,Pod,1,920221,0
+48,Hyderabad,788167,White Shimeji Mushroom,Incorrect size (sourcing issue),Sourcing,1,510334,0
+48,Chennai,93670,Jasmine Loose,Shrivelled / Dry,WH,1,459673,0
+48,Central Goa,8675,Brown Chana Sprouts,External Damage/Bruises,Pod,1,80721,0
+48,Mumbai,73023,Mango Leaves Toran (3.3 - 3.5 ft),External Damage/Bruises,Pod,1,617179,0
+48,Pune,144835,Phulwaa Fresh Kapri,External Damage/Bruises,Pod,1,296533,0
+48,Bangalore,859112,nectr Pomegranate Arils,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,877002,Sweet Lime by Sahaja Organics,Customer perception,,1,920221,0
+48,Bangalore,859112,nectr Pomegranate Arils,Internal Rotten,Sourcing,2,920221,0
+48,Bangalore,746008,nectr Coconut,Wrong Tagging,,4,920221,0
+48,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Color,,10,920221,0
+48,Kolkata,6188,Potato (Batate),External Damage/Bruises,Pod,5,134326,0
+48,Bangalore,716849,nectr Snacky Cucumber,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,963138,nectr Robusta Banana,Customer perception,,4,920221,0
+48,Bangalore,6749,Mango Leaves,External Damage/Bruises,Pod,1,920221,0
+48,Thiruvananthapuram,51416,Rajnigandha Flowers,External Damage/Bruises,Pod,1,64158,0
+48,Bangalore,963138,nectr Robusta Banana,Overripe,Pod,5,920221,0
+48,Bangalore,5913,Celery,External Rotten/ Fungal,Pod,1,920221,0
+48,Salem,93670,Jasmine Loose,External Damage/Bruises,Pod,2,33029,0.0001
+48,Gurgaon,961422,Pluckk Coconut Chunks,Internal Rotten,Sourcing,1,173971,0
+48,Noida,93670,Jasmine Loose,External Damage/Bruises,Pod,1,29520,0
+48,Noida,772302,nectr Blueberry,External Rotten/ Fungal,Pod,1,29520,0
+48,Mumbai,8287,Organic Certified Onion,Customer perception,,1,617179,0
+48,Noida 1,670683,nectr Mandarin Orange,External Damage/Bruises,Pod,1,90147,0
+48,Bangalore,892446,nectr Royal Gala Apple Large,External Damage/Bruises,Pod,4,920221,0
+48,Bangalore,443670,nectr Green Capsicum,External Damage/Bruises,Pod,2,920221,0
+48,Bangalore,963138,nectr Robusta Banana,Raw,Sourcing,3,920221,0
+48,Bangalore,252106,nectr Bottle Gourd,Wrong Tagging,,8,920221,0
+48,Bangalore,859112,nectr Pomegranate Arils,Customer perception,,2,920221,0
+48,Bangalore,252106,nectr Bottle Gourd,Customer perception,,3,920221,0
+48,Hyderabad,10416,Pooja Mix,Wrong Tagging,,1,510334,0
+48,Bangalore,785496,nectr Mint Leaves,Customer perception,,1,920221,0
+48,Bangalore,706761,nectr Radish,External Damage/Bruises,Pod,3,920221,0
+48,Pune,8678,Green Moong Sprouts,Wrong Tagging,,1,296533,0
+48,Bangalore,963138,nectr Robusta Banana,Wrong tagging,,1,920221,0
+48,Bangalore,795548,nectr Broccoli,Shrivelled / Dry,WH,4,920221,0
+48,Hyderabad,7385,Leeks,External Damage/Bruises,Pod,1,510334,0
+48,Mumbai,49396,Thai Mix,External Damage/Bruises,Pod,2,617179,0
+48,Bangalore,6749,Mango Leaves,Shrivelled / Dry,WH,3,920221,0
+48,Bangalore,411236,nectr Ooty Beetroot,External Damage/Bruises,Pod,1,920221,0
+48,Gurgaon,6188,Potato (Batate),Internal Rotten,Sourcing,1,173971,0
+48,Bangalore,772302,nectr Blueberry,Wrong Tagging,,2,920221,0
+48,Bangalore,390308,nectr Brown Button Mushroom,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,390308,nectr Brown Button Mushroom,Defects/Brusies,,1,920221,0
+48,Hyderabad,665232,Enoki Mushroom,External Rotten/ Fungal,Pod,1,510334,0
+48,Mumbai,243084,Pluckk Ooty Carrot,External Damage/Bruises,Pod,15,617179,0
+48,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Size,,1,920221,0
+48,Bangalore,315766,nectr Muskmelon,Internal Rotten,Sourcing,2,920221,0
+48,Pune,243084,Pluckk Ooty Carrot,External Damage/Bruises,Pod,3,296533,0
+48,Bangalore,594675,nectr Papaya Family Size,External Damage/Bruises,Pod,5,920221,0
+48,Bangalore,227760,nectr Broad Beans (Flat),Wrong Tagging,,3,920221,0
+48,Bangalore,228397,nectr Pomegranate,Wrong Tagging,,2,920221,0
+48,Mumbai,93670,Jasmine Loose,Shrivelled / Dry,WH,1,617179,0
+48,Delhi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,2,191603,0
+48,Nagpur,93670,Jasmine Loose,Shrivelled / Dry,WH,2,23612,0.0001
+48,Bangalore,26690,nectr gooseberry,Size,,1,920221,0
+47,Bangalore,228397,nectr Pomegranate,Wrong Tagging,,1,668258,0
+47,Noida,780534,nectr Green Kiwi,Overripe,Pod,1,23506,0
+47,Bangalore,794731,nectr Red Tender Coconut,Wrong Tagging,,1,668258,0
+47,Kolkata,11594,Golden Custard Apple,External Damage/Bruises,Pod,1,109046,0
+47,Chennai,6188,Potato (Batate),External Damage/Bruises,Pod,2,326283,0
+47,Bangalore,795548,nectr Broccoli,Underweight (packing issue),WH,1,668258,0
+48,Nagpur,73023,Mango Leaves Toran (3.3 - 3.5 ft),External Damage/Bruises,Pod,1,23612,0
+48,Bangalore,190913,nectr Kiwi Golden,Defects/Brusies,,2,920221,0
+48,Noida 1,212678,Tadaa Fiery Schezwan Sweet Corn Kernels,Taste / water content,Sourcing,1,90147,0
+48,Kolkata,6188,Potato (Batate),Wrong Tagging,,1,134326,0
+48,Mumbai,8678,Green Moong Sprouts,External Damage/Bruises,Pod,1,617179,0
+48,Bangalore,241839,nectr Malabar Tamarind (Kudampuli),Wrong Tagging,,1,920221,0
+48,Bangalore,716369,nectr Sambar Onion,External Damage/Bruises,Pod,5,920221,0
+48,Mumbai,783509,Pluckk Ozone Washed Tendli ( Ivy Gourd),External Damage/Bruises,Pod,1,617179,0
+48,Faridabad,6188,Potato (Batate),External Damage/Bruises,Pod,1,17826,0.0001
+48,Bangalore,794731,nectr Unchopped Red Tender Coconut,External Damage/Bruises,Pod,1,920221,0
+48,Delhi,668703,nectr Purple Bharta Brinjal,External Rotten/ Fungal,Pod,1,191603,0
+48,Bangalore,731859,nectr Red & Yellow Bell Peppers,Internal Rotten,Sourcing,3,920221,0
+48,Bangalore,26690,nectr gooseberry,Customer perception,,3,920221,0
+48,Delhi,668703,nectr Purple Bharta Brinjal,Internal Rotten,Sourcing,3,191603,0
+48,Bangalore,315426,nectr Green Cucumber,Internal Rotten,Sourcing,1,920221,0
+47,Chennai,2613,Mahabaleshwar Strawberry,Raw,Sourcing,3,326283,0
+47,Noida,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,1,23506,0
+47,Bangalore,678939,nectr Ooty Potato,Wrong Tagging,,1,668258,0
+47,Chennai,95675,Coconut With Husk,External Damage/Bruises,Pod,2,326283,0
+47,Bangalore,6749,Mango Leaves,External Damage/Bruises,Pod,1,668258,0
+47,Bangalore,670683,nectr Mandarin Orange,External Damage/Bruises,Pod,3,668258,0
+48,Mumbai,783509,Pluckk Ozone Washed Tendli ( Ivy Gourd),Overripe,Pod,1,617179,0
+48,Pune,6131,Pluckk Ginger Chopped,External Damage/Bruises,Pod,1,296533,0
+48,Delhi,10416,Pooja Mix,External Damage/Bruises,Pod,2,191603,0
+48,Delhi,6749,Mango Leaves,External Damage/Bruises,Pod,1,191603,0
+48,Guwahati,10416,Pooja Mix,External Damage/Bruises,Pod,1,11268,0.0001
+48,Bangalore,859112,nectr Pomegranate Arils,Defects/Brusies,,2,920221,0
+47,Sonipat,12681,Imported Lemon,External Damage/Bruises,Pod,1,743,0.0013
+47,Bangalore,792482,nectr Curry Leaves Without Stem,Wrong Tagging,,1,668258,0
+48,Bangalore,465837,nectr Baby Cabbage,Customer perception,,1,920221,0
+48,Bangalore,795548,nectr Broccoli,Incorrect size (sourcing issue),Sourcing,1,920221,0
+48,Kolkata,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,134326,0
+48,Hyderabad,73023,Mango Leaves Toran (3.3 - 3.5 ft),Underweight (packing issue),WH,1,510334,0
+48,Ahmedabad,73023,Mango Leaves Toran (3.3 - 3.5 ft),Shrivelled / Dry,WH,1,72964,0
+48,Thiruvananthapuram,26264,Dragon Fruit Diced,Internal Rotten,Sourcing,1,64158,0
+48,Bangalore,899146,nectr Green Chilli,Color,,1,920221,0
+48,Bangalore,902508,nectr Royal Gala Apple,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,14874,nectr Baby Cauliflower,Sourcing,,1,920221,0
+48,Bangalore,772302,nectr Blueberry,Internal Rotten,Sourcing,1,920221,0
+48,Mumbai,706856,Fenugreek Leaves by KisanKonnect,External Damage/Bruises,Pod,2,617179,0
+48,Bangalore,977152,nectr Imported Green Pear,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,680979,nectr Avocado,Customer perception,,1,920221,0
+48,Bangalore,668703,nectr Purple Bharta Brinjal,Wrong Tagging,,1,920221,0
+48,Bangalore,15039,nectr Tropical Amaranthus without Roots (Siru Keerai),External Rotten/ Fungal,Pod,2,920221,0
+48,Bangalore,320031,nectr Ooty Carrot With Leaves,External Damage/Bruises,Pod,3,920221,0
+48,Bangalore,894137,nectr Green Grapes,Internal Rotten,Sourcing,1,920221,0
+48,Mumbai,106947,Pluckk Ozone Washed Brinjal Bharta,External Damage/Bruises,Pod,1,617179,0
+48,Bangalore,666820,nectr Hill Garlic (Himachal),Wrong Tagging,,6,920221,0
+48,Bangalore,25326,nectr cowpea beans,Wrong Tagging,,2,920221,0
+47,Jaipur,1111,White Radish (Moolangi),Shrivelled / Dry,WH,1,49036,0
+47,Bangalore,883490,nectr Haricot Beans,External Damage/Bruises,Pod,2,668258,0
+47,Hyderabad,178959,Organic English Cucumber By Bhoomi Farms,External Damage/Bruises,Pod,1,374076,0
+47,Bangalore,484588,nectr Dill Leaves,Wrong Tagging,,1,668258,0
+47,Hyderabad,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,10,374076,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Wrong Tagging,,4,668258,0
+47,Kolkata,89025,Onion Sukh Sagar,Wrong Tagging,,9,109046,0.0001
+47,Bangalore,190913,nectr Kiwi Golden,Overripe,Pod,4,668258,0
+47,Bangalore,785496,nectr Mint Leaves,External Damage/Bruises,Pod,2,668258,0
+47,Bangalore,963138,nectr Robusta Banana,Defects/Brusies,,15,668258,0
+47,Bangalore,315766,nectr Muskmelon,Defects/Brusies,,4,668258,0
+47,Delhi,263333,nectr Ginger,Defects/Brusies,,1,145632,0
+47,Surat,11551,Radish Red,External Damage/Bruises,Pod,1,15070,0.0001
+48,Chennai,93670,Jasmine Loose,External Damage/Bruises,Pod,1,459673,0
+48,Bangalore,869253,nectr English Cucumber,Overripe,Pod,1,920221,0
+48,Mumbai,38648,Kokam,Wrong Tagging,,1,617179,0
+48,Delhi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,2,191603,0
+47,Mangaluru,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,3,8416,0.0004
+47,Noida 1,973193,nectr Green Lettuce,Shrivelled / Dry,WH,1,69009,0
+48,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Overripe,Pod,1,920221,0
+48,Bangalore,975324,Freshcon Boiled Rajma (Kidney Beans),Wrong Tagging,,1,920221,0
+48,Bangalore,680979,nectr Avocado,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,228397,nectr Pomegranate,External Damage/Bruises,Pod,3,920221,0
+48,Bangalore,785496,nectr Mint Leaves,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,899146,nectr Green Chilli,colour,,1,920221,0
+48,Noida,749522,nectr Sweet Corn,External Rotten/ Fungal,Pod,1,29520,0
+48,Bangalore,795548,nectr Broccoli,Customer perception,,1,920221,0
+48,Noida 1,666820,nectr Hill Garlic (Himachal),Customer perception,,1,90147,0
+48,Pune,6188,Potato (Batate),Internal Rotten,Sourcing,1,296533,0
+48,Bangalore,670683,nectr Mandarin Orange,Taste,,1,920221,0
+48,Bangalore,680979,nectr Avocado,Internal Rotten,Sourcing,19,920221,0
+48,Bangalore,190913,nectr Kiwi Golden,Color,,4,920221,0
+48,Bangalore,263333,nectr Ginger,Wrong Tagging,,3,920221,0
+48,Bangalore,315426,nectr Green Cucumber,Wrong Tagging,,5,920221,0
+48,Bangalore,422411,Organically Grown Basil Green By Bhoomi Farms,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,938324,nectr Indian Tomato (Nati),External Damage/Bruises,Pod,21,920221,0
+48,Bangalore,416163,nectr Lady Red Papaya (Serves Two),External Rotten/ Fungal,Pod,4,920221,0
+48,Noida 1,668703,nectr Purple Bharta Brinjal,External Damage/Bruises,Pod,2,90147,0
+48,Bangalore,381832,nectr Bird's Eye Chilli,Wrong Tagging,,1,920221,0
+47,Bangalore,666820,nectr Hill Garlic (Himachal),Wrong Tagging,,2,668258,0
+47,Bangalore,903992,nectr Desi Coriander Leaves (Nati),External Damage/Bruises,Pod,24,668258,0
+47,Kottayam,11594,Golden Custard Apple,Internal Rotten,Sourcing,1,4019,0.0002
+47,Bangalore,755193,nectr Nendran Banana,External Damage/Bruises,Pod,2,668258,0
+47,Bangalore,700200,nectr Hybrid Tomato,External Damage/Bruises,Pod,1,668258,0
+47,Bangalore,794731,nectr Unchopped Red Tender Coconut,Wrong Tagging,,8,668258,0
+47,Central Goa,11551,Radish Red,External Damage/Bruises,Pod,2,54630,0
+47,Pune,243084,Pluckk Ooty Carrot,Wrong Tagging,,1,215839,0
+47,Bangalore,902508,nectr Royal Gala Apple,Internal Rotten,Sourcing,3,668258,0
+48,Bangalore,26690,nectr gooseberry,Defects/Brusies,,9,920221,0
+48,Bangalore,263333,nectr Ginger,External Damage/Bruises,Pod,3,920221,0
+48,Bangalore,605538,nectr Cherry Tomato,Internal Rotten,Sourcing,3,920221,0
+48,Mumbai,97639,Green Bharata Brinjal,External Damage/Bruises,Pod,3,617179,0
+48,Bangalore,678939,nectr Ooty Potato,Wrong Tagging,,1,920221,0
+48,Bangalore,381832,nectr Bird's Eye Chilli,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,605538,nectr Cherry Tomato,Wrong Tagging,,3,920221,0
+48,Bangalore,25326,nectr cowpea beans,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,163322,nectr Mango Ginger,Wrong Tagging,,1,920221,0
+48,Bangalore,263333,nectr Ginger,Shrivelled / Dry,WH,1,920221,0
+47,Bangalore,128584,nectr Baby Lady's Finger,External Rotten/ Fungal,Pod,1,668258,0
+47,Bangalore,869253,nectr English Cucumber,Defects/Brusies,,1,668258,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),Defects/Brusies,,2,668258,0
+47,Bangalore,883490,nectr Haricot Beans,Defects/Brusies,,1,668258,0
+48,Bangalore,14874,nectr Baby Cauliflower,Underweight (packing issue),WH,1,920221,0
+48,Central Goa,12681,Imported Lemon,External Damage/Bruises,Pod,1,80721,0
+48,Bangalore,263333,nectr Ginger,Defects/Brusies,,1,920221,0
+47,Bangalore,780534,nectr Green Kiwi,Incorrect size (sourcing issue),Sourcing,1,668258,0
+47,Bangalore,716369,nectr Sambar Onion,Underweight (packing issue),WH,1,668258,0
+47,Bangalore,370774,NOICE Sun-Dried Mango Slices Snack | Mango Chips (No Added Sugar),External Damage/Bruises,Pod,1,668258,0
+48,Bangalore,700200,nectr Hybrid Tomato,Internal Rotten,Sourcing,2,920221,0
+48,Delhi,670683,nectr Mandarin Orange,Customer perception,,1,191603,0
+48,Bangalore,146399,nectr Cauliflower,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,152479,nectr Yelakki Banana,Wrong Tagging,,1,920221,0
+48,Bangalore,824530,nectr fenugreek leaves without roots,Wrong Tagging,,1,920221,0
+48,Noida 1,680979,nectr Avocado,Underweight (packing issue),WH,1,90147,0
+48,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Wrong Tagging,,4,920221,0
+48,Bangalore,446953,nectr Pineapple Single serve,External Damage/Bruises,Pod,5,920221,0
+47,Bangalore,706761,nectr Radish,External Damage/Bruises,Pod,5,668258,0
+47,Kolkata,89025,Onion Sukh Sagar,External Damage/Bruises,Pod,23,109046,0.0002
+47,Bangalore,938324,nectr Indian Tomato (Nati),External Damage/Bruises,Pod,17,668258,0
+47,Noida 1,263333,nectr Ginger,Wrong Tagging,,1,69009,0
+47,Tirunelveli,279630,The Flora Three Sweet Avalanche Rose Bouquet,Shrivelled / Dry,WH,1,10861,0.0001
+47,Mumbai,2613,Mahabaleshwar Strawberry,Raw,Sourcing,1,447693,0
+47,Bangalore,465837,nectr Baby Cabbage,External Damage/Bruises,Pod,5,668258,0
+48,Bangalore,706761,nectr Radish,Defects/Brusies,,7,920221,0
+48,Bangalore,894137,nectr Green Grapes,Underweight (packing issue),WH,1,920221,0
+48,Gurgaon,6188,Potato (Batate),Wrong Tagging,,1,173971,0
+48,Bangalore,792482,nectr Curry Leaves Without Stem,External Damage/Bruises,Pod,1,920221,0
+48,Pune,6188,Potato (Batate),External Damage/Bruises,Pod,1,296533,0
+48,Kolkata,6188,Potato (Batate),Internal Rotten,Sourcing,1,134326,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,External Rotten/ Fungal,Pod,1,668258,0
+47,Bangalore,902508,nectr Royal Gala Apple,Wrong Tagging,,3,668258,0
+47,Coimbatore,47763,Premium Mandarin Orange,External Damage/Bruises,Pod,1,46227,0
+47,Delhi,96341,Pluckk Cold Pressed Extracted Sugarcane Juice (No Preservatives),Wrong Tagging,,1,145632,0
+47,Bangalore,859112,nectr Pomegranate Arils,Internal Rotten,Sourcing,1,668258,0
+47,Noida,680979,nectr Avocado,Internal Rotten,Sourcing,1,23506,0
+47,Bangalore,859112,nectr Pomegranate Arils,Underweight (packing issue),WH,1,668258,0
+48,Kolkata,6188,Potato (Batate),External Rotten/ Fungal,Pod,1,134326,0
+48,Bangalore,749522,nectr Sweet Corn,Shrivelled / Dry,WH,3,920221,0
+48,Bangalore,604095,nectr Garlic,Internal Rotten,Sourcing,1,920221,0
+48,Bangalore,785496,nectr Mint Leaves,Wrong Tagging,,3,920221,0
+48,Mumbai,243084,Pluckk Ooty Carrot,Wrong Tagging,,1,617179,0
+48,Pune,783509,Pluckk Ozone Washed Tendli ( Ivy Gourd),Wrong Tagging,,1,296533,0
+48,Bangalore,615915,nectr Spinach (Palak),Underweight (packing issue),WH,1,920221,0
+47,Bangalore,670683,nectr Mandarin Orange,Shrivelled / Dry,WH,1,668258,0
+47,Pune,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,15,215839,0.0001
+47,Bangalore,2613,Mahabaleshwar Strawberry,Raw,Sourcing,5,668258,0
+47,Pune,2613,Mahabaleshwar Strawberry,Wrong Tagging,,6,215839,0
+47,Kochi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,97299,0
+47,Bangalore,716849,nectr Snacky Cucumber,External Damage/Bruises,Pod,2,668258,0
+47,Bangalore,963138,nectr Robusta Banana,Raw,Sourcing,15,668258,0
+47,Bangalore,817257,nectr Banana Hill (GI Tagged),External Damage/Bruises,Pod,1,668258,0
+47,Gurgaon,67700,Pluckk Cold Pressed Extracted 100% Pineapple Juice (No Preservatives),Taste / water content,Sourcing,2,129423,0
+47,Jaipur,1111,White Radish (Moolangi),External Damage/Bruises,Pod,1,49036,0
+47,Bangalore,666820,nectr Hill Garlic (Himachal),Customer perception,,2,668258,0
+47,Bangalore,746008,nectr Coconut,Taste / water content,Sourcing,1,668258,0
+47,Noida,146399,nectr Cauliflower,External Damage/Bruises,Pod,1,23506,0
+48,Bangalore,411236,nectr Ooty Beetroot,Internal Rotten,Sourcing,1,920221,0
+48,Bangalore,25326,nectr cowpea beans,Shrivelled / Dry,WH,1,920221,0
+48,Mumbai,97639,Green Bharata Brinjal,Wrong Tagging,,1,617179,0
+48,Hyderabad,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,510334,0
+48,Bangalore,731859,nectr Red & Yellow Bell Peppers,Defects/Brusies,,1,920221,0
+48,Faridabad,10416,Pooja Mix,Shrivelled / Dry,WH,1,17826,0.0001
+48,Bangalore,883490,nectr Haricot Beans,Underweight (packing issue),WH,1,920221,0
+47,Noida 1,706761,nectr Radish,Wrong Tagging,,1,69009,0
+47,Bangalore,874167,nectr Onion,Wrong Tagging,,3,668258,0
+48,Bangalore,26690,nectr gooseberry,Underweight (packing issue),WH,1,920221,0
+48,Pune,259493,Pluckk Desi Tomato,Raw,Sourcing,1,296533,0
+48,Bangalore,899146,nectr Green Chilli,Defects/Brusies,,1,920221,0
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Raw,Sourcing,1,668258,0
+47,Bangalore,390308,nectr Brown Button Mushroom,External Rotten/ Fungal,Pod,1,668258,0
+47,Bangalore,579040,nectr Red Diamond Guava,Customer perception,,1,668258,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Overripe,Pod,1,668258,0
+47,Pune,2613,Mahabaleshwar Strawberry,Taste / water content,Sourcing,1,215839,0
+48,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Internal Rotten,Sourcing,1,920221,0
+48,Mumbai,975324,Freshcon Boiled Rajma (Kidney Beans),External Rotten/ Fungal,Pod,1,617179,0
+48,Bangalore,228397,nectr Pomegranate,Internal Rotten,Sourcing,1,920221,0
+48,Bangalore,963138,nectr Robusta Banana,Underweight (packing issue),WH,5,920221,0
+48,Delhi,680979,nectr Avocado,Taste,,1,191603,0
+48,Bangalore,607909,nectr Pineapple Serves Two,External Rotten/ Fungal,Pod,2,920221,0
+48,Mumbai,11551,Radish Red,External Damage/Bruises,Pod,1,617179,0
+48,Bangalore,899146,nectr Green Chilli,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,785496,nectr Mint Leaves,Shrivelled / Dry,WH,7,920221,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Raw,Sourcing,6,374076,0
+47,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Shrivelled / Dry,WH,12,668258,0
+47,Noida 1,963138,nectr Robusta Banana,External Damage/Bruises,Pod,1,69009,0
+47,Bangalore,963138,nectr Robusta Banana,Overripe,Pod,6,668258,0
+47,Chennai,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,7,326283,0
+47,Pune,901988,Pluckk Diced Sugarcane,Internal Rotten,Sourcing,1,215839,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),Customer perception,,2,668258,0
+48,Bangalore,718001,nectr Papaya Single Serve,Defects/Brusies,,2,920221,0
+48,Bangalore,746008,nectr Coconut,Defects/Brusies,,15,920221,0
+48,Bangalore,252106,nectr Bottle Gourd,Defects/Brusies,,14,920221,0
+48,Bangalore,381832,nectr Bird's Eye Chilli,Defects/Brusies,,1,920221,0
+47,Bangalore,670683,nectr Mandarin Orange,Wrong Tagging,,1,668258,0
+47,Bangalore,749522,nectr Sweet Corn,Shrivelled / Dry,WH,1,668258,0
+48,Bangalore,190913,nectr Kiwi Golden,Overripe,Pod,1,920221,0
+48,Vijayawada,93670,Jasmine Loose,Underweight (packing issue),WH,1,30578,0
+48,Mumbai,6571,Pluckk Pineapple Chunks,External Damage/Bruises,Pod,1,617179,0
+47,Bangalore,883490,nectr Haricot Beans,Wrong Tagging,,1,668258,0
+47,Bangalore,315766,nectr Muskmelon,External Damage/Bruises,Pod,2,668258,0
+47,Bangalore,973193,nectr Green Lettuce,Shrivelled / Dry,WH,1,668258,0
+47,Bangalore,606130,Pluckk Peeled Sweet Corn,Wrong Tagging,,1,668258,0
+47,Chennai,95675,Coconut With Husk,Internal Rotten,Sourcing,4,326283,0
+48,Bangalore,869253,nectr English Cucumber,Customer perception,,1,920221,0
+48,Bangalore,146399,nectr Cauliflower,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,607909,nectr Pineapple Serves Two,Customer perception,,2,920221,0
+48,Bangalore,680979,nectr Avocado,Overripe,Pod,1,920221,0
+48,Delhi,243084,Pluckk Ooty Carrot,Shrivelled / Dry,WH,1,191603,0
+48,Delhi,465837,nectr Baby Cabbage,Defects/Brusies,,1,191603,0
+48,Patna,367466,Pear Nakh,External Damage/Bruises,Pod,1,23215,0
+48,Bangalore,607909,nectr Pineapple Serves Two,Overripe,Pod,1,920221,0
+48,Bangalore,68605,Shevanthi Flower Garland (1.7 - 2 ft),Wrong Tagging,,1,920221,0
+48,Guntur,5913,Celery,Wrong Tagging,,1,18395,0.0001
+48,Bangalore,795548,nectr Broccoli,Colour,,1,920221,0
+48,Bangalore,666820,nectr Hill Garlic (Himachal),Underweight (packing issue),WH,1,920221,0
+48,Bangalore,963138,nectr Robusta Banana,External Damage/Bruises,Pod,72,920221,0.0001
+48,Bangalore,446953,nectr Pineapple Single serve,Size,,2,920221,0
+48,Bangalore,795548,nectr Broccoli,External Damage/Bruises,Pod,4,920221,0
+48,Noida 1,680979,nectr Avocado,Customer perception,,1,90147,0
+48,Bangalore,932478,nectr Ridge Gourd,Wrong Tagging,,1,920221,0
+47,Bangalore,513572,nectr Potato,External Damage/Bruises,Pod,15,668258,0
+47,Chennai,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,27,326283,0.0001
+47,Chandigarh,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,5,27373,0.0002
+47,Bangalore,869253,nectr English Cucumber,External Damage/Bruises,Pod,7,668258,0
+47,Kolkata,636243,Whole Dry Coconut,External Damage/Bruises,Pod,1,109046,0
+47,Bangalore,128584,nectr Baby Lady's Finger,Customer perception,,1,668258,0
+48,Pune,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,296533,0
+48,Delhi,73023,Mango Leaves Toran (3.3 - 3.5 ft),Shrivelled / Dry,WH,1,191603,0
+48,Noida 1,51416,Rajnigandha Flowers,Wrong Tagging,,1,90147,0
+48,Mumbai,5804,Fresh Green Peas Peeled,External Damage/Bruises,Pod,1,617179,0
+48,Chennai,6188,Potato (Batate),Wrong Tagging,,1,459673,0
+48,Bangalore,901283,nectr Coriander Leaves,Shrivelled / Dry,WH,1,920221,0
+48,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Customer perception,,4,920221,0
+48,Bangalore,668703,nectr Purple Bharta Brinjal,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,252106,nectr Bottle Gourd,Size,,1,920221,0
+48,Noida 1,749522,nectr Sweet Corn,External Damage/Bruises,Pod,1,90147,0
+48,Bangalore,618280,nectr Lemon,External Rotten/ Fungal,Pod,1,920221,0
+48,Delhi,859112,nectr Pomegranate Arils,Internal Rotten,Sourcing,1,191603,0
+48,Bangalore,618280,nectr Lemon,Customer perception,,1,920221,0
+48,Bangalore,917430,nectr Rosemary,Wrong tagging,,1,920221,0
+47,Kolkata,25535,Long Green Purple Brinjal,Internal Rotten,Sourcing,2,109046,0
+47,Bangalore,794731,nectr Unchopped Red Tender Coconut,Customer perception,,2,668258,0
+47,Bangalore,227760,nectr Broad Beans (Flat),Defects/Brusies,,1,668258,0
+48,Mumbai,349242,Pluckk Broccoli Florets,External Damage/Bruises,Pod,1,617179,0
+48,Bangalore,458287,nectr Sweet Lime,Customer perception,,1,920221,0
+48,Bangalore,128584,nectr Baby Lady's Finger,Wrong Tagging,,8,920221,0
+48,Bangalore,180860,nectr Baby Spinach,External Rotten/ Fungal,Pod,5,920221,0
+48,Kolkata,89025,Onion Sukh Sagar,Internal Rotten,Sourcing,1,134326,0
+48,Bangalore,25326,nectr cowpea beans,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,128584,nectr Baby Lady's Finger,External Damage/Bruises,Pod,11,920221,0
+48,Bangalore,484588,nectr Dill Leaves,External Rotten/ Fungal,Pod,12,920221,0
+48,Bangalore,892446,nectr Royal Gala Apple Large,Wrong Tagging,,3,920221,0
+48,Delhi,6188,Potato (Batate),External Damage/Bruises,Pod,3,191603,0
+48,Bangalore,422411,Organically Grown Basil Green By Bhoomi Farms,Shrivelled / Dry,WH,1,920221,0
+48,Kolkata,975324,Freshcon Boiled Rajma (Kidney Beans),External Damage/Bruises,Pod,1,134326,0
+47,Bangalore,146399,nectr Cauliflower,External Damage/Bruises,Pod,5,668258,0
+47,Chennai,11594,Golden Custard Apple,Wrong Tagging,,1,326283,0
+47,Bangalore,785496,nectr Mint Leaves,Wrong Tagging,,2,668258,0
+47,Bangalore,190913,nectr Kiwi Golden,Wrong Tagging,,3,668258,0
+47,Bangalore,618280,nectr Lemon,External Damage/Bruises,Pod,6,668258,0
+47,Hyderabad,11594,Golden Custard Apple,Internal Rotten,Sourcing,1,374076,0
+48,Bangalore,15022,nectr Green Amaranthus without Roots,Wrong Tagging,,1,920221,0
+48,Noida 1,706761,nectr Radish,Wrong Tagging,,1,90147,0
+48,Coimbatore,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,1,67174,0
+48,Bangalore,706761,nectr Radish,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Wrong Tagging,,2,920221,0
+48,Bangalore,14874,nectr Baby Cauliflower,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,901283,nectr Coriander Leaves,External Damage/Bruises,Pod,1,920221,0
+48,Mumbai,292320,Peeled Baby Corn by KisanKonnect,Wrong Tagging,,1,617179,0
+47,Bangalore,618280,nectr Lemon,Wrong Tagging,,1,668258,0
+47,Bangalore,795548,nectr Broccoli,Incorrect size (sourcing issue),Sourcing,1,668258,0
+47,Delhi,893175,Pomegranate King Size,Customer perception,,1,145632,0
+47,Bangalore,818386,nectr Kateri Brinjal,Defects/Brusies,,2,668258,0
+48,Bangalore,772302,nectr Blueberry,Customer perception,,2,920221,0
+48,Gurgaon,210289,Thai Basil Leaves By Krishi Cress,Shrivelled / Dry,WH,1,173971,0
+48,Bangalore,146399,nectr Cauliflower,Wrong Tagging,,1,920221,0
+48,Bangalore,963138,nectr Robusta Banana,Color,,50,920221,0.0001
+48,Bangalore,390308,nectr Brown Button Mushroom,External Damage/Bruises,Pod,8,920221,0
+48,Bangalore,15023,nectr Red Amaranthus without Roots,Shrivelled / Dry,WH,3,920221,0
+48,Bangalore,484588,nectr Dill Leaves,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,458287,nectr Sweet Lime,Underweight (packing issue),WH,1,920221,0
+47,Mumbai,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,45,447693,0.0001
+47,Bangalore,227760,nectr Broad Beans (Flat),Wrong Tagging,,1,668258,0
+47,Bangalore,408986,nectr Shevanti Mix,Shrivelled / Dry,WH,16,668258,0
+47,Noida,771699,nectr White Mushroom,Internal Rotten,Sourcing,1,23506,0
+47,Bhubaneswar,8531,Spine Guard,Overripe,Pod,5,55399,0.0001
+47,Bangalore,604095,nectr Garlic,Wrong Tagging,,1,668258,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Wrong Tagging,,5,374076,0
+47,Bangalore,513572,nectr Potato,Customer perception,,3,668258,0
+47,Bangalore,14874,nectr Baby Cauliflower,External Damage/Bruises,Pod,1,668258,0
+47,Bangalore,465837,nectr Baby Cabbage,Customer perception,,1,668258,0
+47,Pune,2613,Mahabaleshwar Strawberry,Raw,Sourcing,2,215839,0
+47,Bangalore,869253,nectr English Cucumber,Wrong Tagging,,3,668258,0
+48,Bangalore,484588,nectr Dill Leaves,Shrivelled / Dry,WH,1,920221,0
+48,Pune,961422,Pluckk Coconut Chunks,Internal Rotten,Sourcing,1,296533,0
+48,Bangalore,93670,Jasmine Loose,Shrivelled / Dry,WH,4,920221,0
+48,Bangalore,874167,nectr Onion,Internal Rotten,Sourcing,2,920221,0
+48,Gurgaon,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Taste / water content,Sourcing,1,173971,0
+48,Bangalore,6188,Potato (Batate),Wrong Tagging,,2,920221,0
+48,Mumbai,6188,Potato (Batate),Wrong Tagging,,2,617179,0
+47,Bangalore,595620,nectr Raw Banana,Underweight (packing issue),WH,1,668258,0
+47,Bangalore,706761,nectr Radish,Wrong Tagging,,3,668258,0
+47,Bangalore,749522,nectr Sweet Corn,Wrong Tagging,,1,668258,0
+47,Bangalore,795548,nectr Broccoli,Wrong Tagging,,1,668258,0
+47,Mumbai,18885,Imported Jumbo Blueberry (From Peru),External Damage/Bruises,Pod,1,447693,0
+47,Bangalore,746008,nectr Coconut,Defects/Brusies,,1,668258,0
+48,Bangalore,595620,nectr Raw Banana,Customer perception,,1,920221,0
+47,Bangalore,315766,nectr Muskmelon,Raw,Sourcing,1,668258,0
+47,Kolkata,6188,Potato (Batate),External Rotten/ Fungal,Pod,1,109046,0
+47,Gurgaon,111359,Farmerr Dried Flower Mixed Bouquet,Wrong Tagging,,1,129423,0
+47,Kolkata,11836,Spring Onion with Flower,Wrong Tagging,,1,109046,0
+47,Hyderabad,774192,Red Lollo rosso Lettuce Hydroponically Grown,Shrivelled / Dry,WH,1,374076,0
+48,Bangalore,680979,nectr Avocado,External Damage/Bruises,Pod,5,920221,0
+48,Bangalore,416163,nectr Lady Red Papaya (Serves Two),External Damage/Bruises,Pod,5,920221,0
+48,Bangalore,874167,nectr Onion,Underweight (packing issue),WH,5,920221,0
+48,Bangalore,902508,nectr Royal Gala Apple,Taste,,2,920221,0
+48,Bangalore,235000,nectr Pineapple Family Size (From Kerala),External Rotten/ Fungal,Pod,5,920221,0
+48,Bangalore,894137,nectr Green Grapes,Taste,,1,920221,0
+48,Chennai,7820,Alternanthera Leaves/Ponnagenni Leaves,External Damage/Bruises,Pod,1,459673,0
+48,Bangalore,794731,nectr Unchopped Red Tender Coconut,Wrong Tagging,,5,920221,0
+48,Noida,749522,nectr Sweet Corn,Wrong Tagging,,1,29520,0
+47,Bangalore,902508,nectr Royal Gala Apple,External Damage/Bruises,Pod,15,668258,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,10,374076,0
+47,Alappuzha,11594,Golden Custard Apple,External Damage/Bruises,Pod,1,4155,0.0002
+47,Bangalore,390308,nectr Brown Button Mushroom,External Damage/Bruises,Pod,8,668258,0
+47,Noida 1,688009,NOICE 5 Seed Multigrain Bread (Zero Maida),Wrong Tagging,,1,69009,0
+47,Bangalore,794731,nectr Unchopped Red Tender Coconut,External Damage/Bruises,Pod,3,668258,0
+47,Bangalore,818386,nectr Kateri Brinjal,Underweight (packing issue),WH,1,668258,0
+47,Nellore,2613,Mahabaleshwar Strawberry,Raw,Sourcing,2,,
+47,Pune,243084,Pluckk Ooty Carrot,External Damage/Bruises,Pod,1,215839,0
+48,Vellore,93670,Jasmine Loose,External Damage/Bruises,Pod,1,21833,0
+48,Pune,8334,Drumstick Leaves,Shrivelled / Dry,WH,1,296533,0
+48,Noida 1,746008,nectr Coconut,External Damage/Bruises,Pod,1,90147,0
+48,Bangalore,128584,nectr Baby Lady's Finger,Color,,1,920221,0
+48,Bangalore,938324,nectr Indian Tomato (Nati),Underweight (packing issue),WH,1,920221,0
+48,Vijayawada,4231,Pulav Mix,External Damage/Bruises,Pod,1,30578,0
+47,Bangalore,700200,nectr Hybrid Tomato,Wrong Tagging,,2,668258,0
+48,Bangalore,93670,Jasmine Loose,External Damage/Bruises,Pod,1,920221,0
+48,Noida 1,93670,Jasmine Loose,External Damage/Bruises,Pod,1,90147,0
+48,Pune,10416,Pooja Mix,External Damage/Bruises,Pod,1,296533,0
+48,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Customer perception,,2,920221,0
+47,Hyderabad,178959,Organic English Cucumber By Bhoomi Farms,Shrivelled / Dry,WH,1,374076,0
+48,Mumbai,667805,Ginger by KisanKonnect,External Damage/Bruises,Pod,1,617179,0
+48,Bangalore,320031,nectr Ooty Carrot With Leaves,Wrong Tagging,,1,920221,0
+48,Bangalore,513572,nectr Potato,External Damage/Bruises,Pod,5,920221,0
+48,Mumbai,201676,Sweet Lime by KisanKonnect,External Damage/Bruises,Pod,3,617179,0
+48,Bangalore,706761,nectr Radish,Customer perception,,4,920221,0
+48,Noida 1,680979,nectr Avocado,Overripe,Pod,3,90147,0
+48,Bangalore,963138,nectr Robusta Banana,Wrong Tagging,,30,920221,0
+48,Bangalore,190913,nectr Kiwi Golden,Internal Rotten,Sourcing,5,920221,0
+48,Bangalore,892446,nectr Royal Gala Apple Large,Underweight (packing issue),WH,1,920221,0
+48,Delhi,6188,Potato (Batate),Wrong Tagging,,1,191603,0
+48,Bangalore,680979,nectr Avocado,Size,,2,920221,0
+48,Hyderabad,774192,Red Lollo rosso Lettuce Hydroponically Grown,External Damage/Bruises,Pod,1,510334,0
+48,Bangalore,902508,nectr Royal Gala Apple,Wrong Tagging,,2,920221,0
+48,Bangalore,795548,nectr Broccoli,Size,,3,920221,0
+48,Bangalore,772302,nectr Blueberry,External Damage/Bruises,Pod,2,920221,0
+47,Bangalore,901283,nectr Coriander Leaves,Shrivelled / Dry,WH,1,668258,0
+47,Chennai,2613,Mahabaleshwar Strawberry,Customer perception,,1,326283,0
+47,Hyderabad,11594,Golden Custard Apple,Wrong Tagging,,2,374076,0
+47,Bangalore,795548,nectr Broccoli,Shrivelled / Dry,WH,3,668258,0
+47,Kolkata,89025,Onion Sukh Sagar,Customer perception,,1,109046,0
+47,Bangalore,263333,nectr Ginger,Shrivelled / Dry,WH,1,668258,0
+48,Bangalore,303157,nectr Baby Corn,Defects/Brusies,,1,920221,0
+48,Bangalore,755193,nectr Nendran Banana,Wrong Tagging,,4,920221,0
+48,Noida,680979,nectr Avocado,Raw,Sourcing,1,29520,0
+48,Bangalore,780534,nectr Green Kiwi,Internal Rotten,Sourcing,1,920221,0
+48,Hyderabad,6749,Mango Leaves,Wrong Tagging,,2,510334,0
+47,Ajmer,1111,White Radish (Moolangi),Wrong Tagging,,1,1832,0.0005
+48,Bangalore,443670,nectr Green Capsicum,External Rotten/ Fungal,Pod,1,920221,0
+48,Mumbai,12681,Imported Lemon,Internal Rotten,Sourcing,1,617179,0
+48,Bangalore,892446,nectr Royal Gala Apple Large,Customer perception,,2,920221,0
+48,Bangalore,446953,nectr Pineapple Single serve,External Rotten/ Fungal,Pod,2,920221,0
+48,Mumbai,144835,Phulwaa Fresh Kapri,Wrong Tagging,,1,617179,0
+48,Pune,38648,Kokam,External Damage/Bruises,Pod,1,296533,0
+48,Bangalore,731859,nectr Red & Yellow Bell Peppers,External Rotten/ Fungal,Pod,3,920221,0
+48,Bangalore,390308,nectr Brown Button Mushroom,Underweight (packing issue),WH,2,920221,0
+48,Mumbai,839206,Organically Grown Cowpea Beans (Green Chawli) By Zama,External Damage/Bruises,Pod,1,617179,0
+48,Bangalore,15039,nectr Tropical Amaranthus without Roots (Siru Keerai),Shrivelled / Dry,WH,1,920221,0
+48,Bangalore,902508,nectr Royal Gala Apple,Internal Rotten,Sourcing,2,920221,0
+47,Bangalore,315426,nectr Green Cucumber,External Damage/Bruises,Pod,1,668258,0
+47,Pune,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,1,215839,0
+47,Mumbai,6188,Potato (Batate),External Damage/Bruises,Pod,5,447693,0
+47,Bangalore,252106,nectr Bottle Gourd,Customer perception,,2,668258,0
+47,Gurgaon,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,3,129423,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Color,,3,668258,0
+47,Kolkata,89025,Onion Sukh Sagar,Underweight (packing issue),WH,1,109046,0
+48,Bangalore,938324,nectr Indian Tomato (Nati),Defects/Brusies,,18,920221,0
+48,Bangalore,513572,nectr Potato,Defects/Brusies,,6,920221,0
+48,Gurgaon,6188,Potato (Batate),External Damage/Bruises,Pod,2,173971,0
+48,Bangalore,15022,nectr Green Amaranthus without Roots,Shrivelled / Dry,WH,2,920221,0
+48,Kochi,287580,The Flora Single Orange Rose Bouquet,Wrong Tagging,,1,144377,0
+48,Bangalore,755193,nectr Nendran Banana,Defects/Brusies,,1,920221,0
+48,Bangalore,785496,nectr Mint Leaves,Defects/Brusies,,1,920221,0
+48,Bangalore,6188,Potato (Batate),Underweight (packing issue),WH,1,920221,0
+48,Bangalore,73023,Mango Leaves Toran (3.3 - 3.5 ft),Shrivelled / Dry,WH,1,920221,0
+48,Delhi,146399,nectr Cauliflower,Defects/Brusies,,1,191603,0
+48,Bangalore,794731,nectr Unchopped Red Tender Coconut,Underweight (packing issue),WH,1,920221,0
+48,Mumbai,349242,Pluckk Broccoli Florets,Wrong Tagging,,1,617179,0
+48,Mumbai,6188,Potato (Batate),Internal Rotten,Sourcing,1,617179,0
+48,Bangalore,93554,Milky Mushrooms,External Damage/Bruises,Pod,1,920221,0
+47,Mumbai,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,3,447693,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Internal Rotten,Sourcing,2,374076,0
+47,Bangalore,2613,Mahabaleshwar Strawberry,Taste / water content,Sourcing,1,668258,0
+47,Bangalore,228397,nectr Pomegranate,Internal Rotten,Sourcing,1,668258,0
+47,Hyderabad,582588,Red Oak Leaf Lettuce Hydroponically Grown,External Damage/Bruises,Pod,1,374076,0
+48,Bangalore,670683,nectr Mandarin Orange,Wrong Tagging,,1,920221,0
+48,Mumbai,6188,Potato (Batate),External Damage/Bruises,Pod,4,617179,0
+48,Mumbai,338242,Organically Grown Custard Apple By Zama,External Damage/Bruises,Pod,1,617179,0
+48,Noida 1,252106,nectr Bottle Gourd,External Damage/Bruises,Pod,1,90147,0
+48,Bangalore,128584,nectr Baby Lady's Finger,Overripe,Pod,1,920221,0
+48,Pune,739078,Pluckk Potato,External Damage/Bruises,Pod,1,296533,0
+47,Bangalore,772302,nectr Blueberry,External Damage/Bruises,Pod,5,668258,0
+47,Pune,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,215839,0
+47,Bangalore,716369,nectr Sambar Onion,Customer perception,,8,668258,0
+47,Kolkata,11594,Golden Custard Apple,External Rotten/ Fungal,Pod,1,109046,0
+47,Bangalore,390308,nectr Brown Button Mushroom,Wrong Tagging,,5,668258,0
+47,Kochi,11594,Golden Custard Apple,Raw,Sourcing,1,97299,0
+47,Noida,771699,nectr White Mushroom,External Damage/Bruises,Pod,1,23506,0
+47,Bangalore,513572,nectr Potato,Internal Rotten,Sourcing,4,668258,0
+47,Bangalore,772302,nectr Blueberry,External Rotten/ Fungal,Pod,2,668258,0
+47,Vizag,8438,Broccoli Florets,External Rotten/ Fungal,Pod,1,25742,0
+47,Bangalore,746008,nectr Coconut,Wrong Tagging,,1,668258,0
+48,Kolkata,51416,Rajnigandha Flowers,External Damage/Bruises,Pod,2,134326,0
+48,Bangalore,666820,nectr Hill Garlic (Himachal),Defects/Brusies,,1,920221,0
+48,Bangalore,795548,nectr Broccoli,External Rotten/ Fungal,Pod,7,920221,0
+48,Noida,668703,nectr Purple Bharta Brinjal,Internal Rotten,Sourcing,1,29520,0
+48,Mumbai,49396,Thai Mix,Underweight (packing issue),WH,1,617179,0
+48,Pune,8678,Green Moong Sprouts,External Damage/Bruises,Pod,1,296533,0
+48,Delhi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Internal Rotten,Sourcing,1,191603,0
+48,Bangalore,830255,nectr Iceberg Lettuce,Wrong Tagging,,1,920221,0
+48,Bangalore,901283,nectr Coriander Leaves,Wrong Tagging,,3,920221,0
+48,Bangalore,899146,nectr Green Chilli,Wrong Tagging,,1,920221,0
+48,Bangalore,465837,nectr Baby Cabbage,Size,,1,920221,0
+48,Chandigarh,287580,The Flora Single Orange Rose Bouquet,Shrivelled / Dry,WH,1,35401,0
+47,Gurgaon,210289,Thai Basil Leaves By Krishi Cress,External Damage/Bruises,Pod,2,129423,0
+47,Mumbai,6188,Potato (Batate),Wrong Tagging,,1,447693,0
+47,Bangalore,607909,nectr Pineapple Serves Two,Wrong Tagging,,1,668258,0
+47,Gurgaon,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,1,129423,0
+47,Sri Ganganagar,1111,White Radish (Moolangi),Shrivelled / Dry,WH,1,2823,0.0004
+47,Bangalore,874167,nectr Onion,Customer perception,,1,668258,0
+48,Bangalore,315426,nectr Green Cucumber,Defects/Brusies,,1,920221,0
+48,Bangalore,163322,nectr Mango Ginger,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,408986,nectr Shevanti Mix,Wrong Tagging,,3,920221,0
+48,Bangalore,680979,nectr Avocado,Wrong Tagging,,10,920221,0
+48,Bangalore,26690,nectr gooseberry,External Damage/Bruises,Pod,9,920221,0
+48,Bangalore,903992,nectr Desi Coriander Leaves (Nati),External Damage/Bruises,Pod,4,920221,0
+48,Bangalore,315766,nectr Muskmelon,Color,,1,920221,0
+47,Bangalore,680979,nectr Avocado,Overripe,Pod,8,668258,0
+47,Bangalore,15023,nectr Red Amaranthus without Roots,Shrivelled / Dry,WH,1,668258,0
+47,Bangalore,579040,nectr Red Diamond Guava,External Damage/Bruises,Pod,10,668258,0
+47,Bangalore,605538,nectr Cherry Tomato,External Damage/Bruises,Pod,3,668258,0
+47,Bangalore,874167,nectr Onion,External Damage/Bruises,Pod,7,668258,0
+47,Bhubaneswar,8531,Spine Guard,External Rotten/ Fungal,Pod,2,55399,0
+47,Kolkata,6188,Potato (Batate),Wrong Tagging,,1,109046,0
+47,Bangalore,680979,nectr Avocado,Customer perception,,3,668258,0
+47,Manipal,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,10706,0.0001
+47,Delhi,749522,nectr Sweet Corn,External Damage/Bruises,Pod,1,145632,0
+47,Mysore,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,1,40666,0
+47,Coimbatore,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,1,46227,0
+48,Bangalore,128584,nectr Baby Lady's Finger,Defects/Brusies,,3,920221,0
+48,Kolkata,89025,Onion Sukh Sagar,External Rotten/ Fungal,Pod,1,134326,0
+48,Pune,8438,Broccoli Florets,Customer perception,,1,296533,0
+48,Gurgaon,10416,Pooja Mix,External Damage/Bruises,Pod,1,173971,0
+48,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Defects/Brusies,,5,920221,0
+47,Bangalore,714895,nectr Coccinia,Internal Rotten,Sourcing,1,668258,0
+48,Bangalore,26690,nectr gooseberry,Wrong Tagging,,1,920221,0
+47,Bangalore,755193,nectr Nendran Banana,Internal Rotten,Sourcing,1,668258,0
+47,Bangalore,8719,Green Beauty Pear,Wrong Tagging,,1,668258,0
+47,Pune,5799,Sugarcane Plant (3 -5 ft),External Damage/Bruises,Pod,2,215839,0
+47,Pune,5799,Sugarcane Plant (3 -5 ft),Shrivelled / Dry,WH,2,215839,0
+47,Bangalore,595620,nectr Raw Banana,Wrong Tagging,,1,668258,0
+47,Bangalore,315426,nectr Green Cucumber,Shrivelled / Dry,WH,2,668258,0
+47,Warangal,2613,Mahabaleshwar Strawberry,Underweight (packing issue),WH,1,14849,0.0001
+48,Bangalore,818386,nectr Kateri Brinjal,Internal Rotten,Sourcing,2,920221,0
+48,Chennai,51416,Rajnigandha Flowers,Shrivelled / Dry,WH,1,459673,0
+48,Hyderabad,254161,Baby Celery,Shrivelled / Dry,WH,1,510334,0
+48,Pune,97639,Green Bharata Brinjal,Underweight (packing issue),WH,1,296533,0
+48,Bangalore,446953,nectr Pineapple Single serve,Wrong Tagging,,4,920221,0
+48,Bangalore,973193,nectr Green Lettuce,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,902508,nectr Royal Gala Apple,External Damage/Bruises,Pod,19,920221,0
+48,Patna,30409,Small Raw Jackfruit,External Damage/Bruises,Pod,2,23215,0.0001
+48,Bangalore,859112,nectr Pomegranate Arils,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,869253,nectr English Cucumber,Internal Rotten,Sourcing,1,920221,0
+48,Bangalore,14874,nectr Baby Cauliflower,External Damage/Bruises,Pod,7,920221,0
+48,Bangalore,818386,nectr Kateri Brinjal,Wrong Tagging,,1,920221,0
+48,Mumbai,8288,Organic Certify Potato,Wrong Tagging,,1,617179,0
+47,Bangalore,963138,nectr Robusta Banana,Wrong Tagging,,24,668258,0
+47,Mumbai,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,8,447693,0
+47,Delhi,680979,nectr Avocado,Internal Rotten,Sourcing,1,145632,0
+47,Bangalore,6188,Potato (Batate),External Damage/Bruises,Pod,2,668258,0
+47,Delhi,780534,nectr Green Kiwi,External Damage/Bruises,Pod,1,145632,0
+47,Bangalore,311745,nectr Asparagus,Underweight (packing issue),WH,1,668258,0
+47,Bangalore,11594,Golden Custard Apple,Raw,Sourcing,1,668258,0
+47,Bangalore,15039,nectr Tropical Amaranthus without Roots (Siru Keerai),External Rotten/ Fungal,Pod,1,668258,0
+47,Noida,668703,nectr Purple Bharta Brinjal,Internal Rotten,Sourcing,1,23506,0
+47,Noida,618280,nectr Lemon,Overripe,Pod,1,23506,0
+47,Bangalore,680979,nectr Avocado,Taste,,1,668258,0
+47,Pune,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Customer perception,,1,215839,0
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Overripe,Pod,1,668258,0
+48,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Defects/Brusies,,3,920221,0
+48,Coimbatore,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,67174,0
+48,Bangalore,180860,nectr Baby Spinach,Defects/Brusies,,1,920221,0
+48,Delhi,93670,Jasmine Loose,Wrong Tagging,,1,191603,0
+48,Bangalore,902508,nectr Royal Gala Apple,Defects/Brusies,,3,920221,0
+48,Mumbai,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,2,617179,0
+48,Bangalore,772542,nectr Lemon Grass,Wrong Tagging,,1,920221,0
+48,Delhi,7385,Leeks,External Damage/Bruises,Pod,2,191603,0
+47,Hyderabad,788167,White Shimeji Mushroom,External Damage/Bruises,Pod,1,374076,0
+47,Warangal,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,14849,0.0001
+48,Kolkata,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,1,134326,0
+48,Bangalore,446953,nectr Pineapple Single serve,Customer perception,,1,920221,0
+48,Bangalore,932478,nectr Ridge Gourd,Customer perception,,1,920221,0
+48,Bhubaneswar,8531,Spine Guard,Overripe,Pod,1,69806,0
+48,Bangalore,146399,nectr Cauliflower,Internal Rotten,Sourcing,1,920221,0
+48,Bangalore,152479,nectr Yelakki Banana,External Damage/Bruises,Pod,5,920221,0
+48,Bangalore,484588,nectr Dill Leaves,Wrong Tagging,,1,920221,0
+48,Bangalore,681308,nectr Parsley Curl,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,795548,nectr Broccoli,Internal Rotten,Sourcing,2,920221,0
+48,Bangalore,830255,nectr Iceberg Lettuce,External Damage/Bruises,Pod,2,920221,0
+48,Bangalore,594675,nectr Papaya Family Size,Color,,3,920221,0
+48,Mangaluru,337436,Mangalore Malabar Spinach,External Damage/Bruises,Pod,1,11802,0.0001
+48,Bangalore,235000,nectr Pineapple Family Size (From Kerala),External Damage/Bruises,Pod,2,920221,0
+48,Mumbai,123327,Papaya by KisanKonnect (Medium),Raw,Sourcing,1,617179,0
+47,Bangalore,746008,nectr Coconut,Internal Rotten,Sourcing,23,668258,0
+47,Delhi,6188,Potato (Batate),Wrong Tagging,,1,145632,0
+47,Bangalore,731859,nectr Red & Yellow Bell Peppers,External Damage/Bruises,Pod,1,668258,0
+48,Mumbai,706856,Fenugreek Leaves by KisanKonnect,Wrong Tagging,,2,617179,0
+48,Bangalore,792482,nectr Curry Leaves Without Stem,Wrong Tagging,,2,920221,0
+48,Vadodara,10416,Pooja Mix,External Damage/Bruises,Pod,1,22996,0
+48,Bangalore,795548,nectr Broccoli,Wrong Tagging,,5,920221,0
+47,Bangalore,605538,nectr Cherry Tomato,Wrong Tagging,,2,668258,0
+47,Bangalore,96341,Pluckk Cold Pressed Extracted Sugarcane Juice (No Preservatives),Wrong Tagging,,1,668258,0
+47,Bangalore,408986,nectr Shevanti Mix,Wrong Tagging,,1,668258,0
+47,Bangalore,973193,nectr Green Lettuce,External Rotten/ Fungal,Pod,2,668258,0
+47,Bangalore,146399,nectr Cauliflower,Incorrect size (sourcing issue),Sourcing,1,668258,0
+47,Noida 1,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,1,69009,0
+47,Pune,28260,Saraswati Watermelon,Raw,Sourcing,1,215839,0
+48,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Defects/Brusies,,4,920221,0
+48,Gurgaon,51416,Rajnigandha Flowers,Shrivelled / Dry,WH,1,173971,0
+48,Bangalore,579040,nectr Red Diamond Guava,Overripe,Pod,1,920221,0
+47,Bangalore,706761,nectr Radish,Defects/Brusies,,1,668258,0
+48,Bangalore,755193,nectr Nendran Banana,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,874167,nectr Onion,Wrong Tagging,,12,920221,0
+48,Bangalore,938324,nectr Indian Tomato (Nati),Internal Rotten,Sourcing,17,920221,0
+48,Bangalore,390308,nectr Brown Button Mushroom,Internal Rotten,Sourcing,9,920221,0
+48,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Shrivelled / Dry,WH,16,920221,0
+48,Bangalore,595620,nectr Raw Banana,Size,,1,920221,0
+48,Bangalore,680979,nectr Avocado,Color,,11,920221,0
+48,Pune,8438,Broccoli Florets,External Damage/Bruises,Pod,1,296533,0
+47,Kozhikode,279630,The Flora Three Sweet Avalanche Rose Bouquet,Shrivelled / Dry,WH,1,17241,0.0001
+47,Bangalore,408986,nectr Shevanti Mix,Underweight (packing issue),WH,1,668258,0
+47,Bangalore,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,6,668258,0
+47,Chennai,212678,Tadaa Fiery Schezwan Sweet Corn Kernels,External Damage/Bruises,Pod,2,326283,0
+47,Silchar,9124,Pomelo,Internal Rotten,Sourcing,1,3420,0.0003
+47,Bangalore,963138,nectr Robusta Banana,External Rotten/ Fungal,Pod,1,668258,0
+47,Bangalore,252106,nectr Bottle Gourd,Defects/Brusies,,3,668258,0
+47,Bangalore,731859,nectr Red & Yellow Bell Peppers,Defects/Brusies,,1,668258,0
+47,Bangalore,874167,nectr Onion,Defects/Brusies,,2,668258,0
+47,Hyderabad,178959,Organic English Cucumber By Bhoomi Farms,Underweight (packing issue),WH,1,374076,0
+47,Bangalore,963138,nectr Robusta Banana,Color,,2,668258,0
+47,Mumbai,254096,Pluckk Raw Jackfruit Cut,Wrong Tagging,,1,447693,0
+48,Bhubaneswar,51416,Rajnigandha Flowers,External Damage/Bruises,Pod,1,69806,0
+48,Mumbai,144835,Phulwaa Fresh Kapri,Shrivelled / Dry,WH,1,617179,0
+48,Delhi,6749,Mango Leaves,Shrivelled / Dry,WH,2,191603,0
+48,Vadodara,73023,Mango Leaves Toran (3.3 - 3.5 ft),Shrivelled / Dry,WH,1,22996,0
+48,Bangalore,25326,nectr cowpea beans,Defects/Brusies,,1,920221,0
+48,Vizag,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,1,30704,0
+48,Bangalore,604095,nectr Garlic,Wrong Tagging,,1,920221,0
+47,Kolkata,25535,Long Green Purple Brinjal,Shrivelled / Dry,WH,1,109046,0
+47,Bangalore,973193,nectr Green Lettuce,External Damage/Bruises,Pod,2,668258,0
+47,Guwahati,89025,Onion Sukh Sagar,External Damage/Bruises,Pod,2,8760,0.0002
+47,Mumbai,8678,Green Moong Sprouts,External Damage/Bruises,Pod,1,447693,0
+48,Delhi,772302,nectr Blueberry,Color,,1,191603,0
+48,Bangalore,146399,nectr Cauliflower,External Damage/Bruises,Pod,2,920221,0
+48,Bangalore,315426,nectr Green Cucumber,External Damage/Bruises,Pod,5,920221,0
+48,Bangalore,901283,nectr Coriander Leaves,External Rotten/ Fungal,Pod,4,920221,0
+48,Bangalore,902508,nectr Royal Gala Apple,Shrivelled / Dry,WH,1,920221,0
+48,Bangalore,615915,nectr Spinach (Palak),External Rotten/ Fungal,Pod,2,920221,0
+48,Bangalore,263333,nectr Ginger,External Rotten/ Fungal,Pod,5,920221,0
+47,Bangalore,903992,nectr Desi Coriander Leaves (Nati),External Rotten/ Fungal,Pod,9,668258,0
+47,Mysore,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,7,40666,0.0002
+47,Bangalore,973193,nectr Green Lettuce,Wrong Tagging,,1,668258,0
+47,Bangalore,869253,nectr English Cucumber,Internal Rotten,Sourcing,1,668258,0
+47,Bangalore,21745,Tadaa Pani Puri Sweet Corn Kernels,External Damage/Bruises,Pod,1,668258,0
+48,Bangalore,579040,nectr Red Diamond Guava,Customer perception,,2,920221,0
+48,Bangalore,666820,nectr Hill Garlic (Himachal),Customer perception,,3,920221,0
+48,Bangalore,755193,nectr Nendran Banana,Customer perception,,1,920221,0
+48,Bangalore,408986,nectr Shevanti Mix,External Rotten/ Fungal,Pod,2,920221,0
+47,Bangalore,252106,nectr Bottle Gourd,Incorrect size (sourcing issue),Sourcing,1,668258,0
+47,Bangalore,749522,nectr Sweet Corn,Customer perception,,1,668258,0
+48,Noida 1,973193,nectr Green Lettuce,Underweight (packing issue),WH,1,90147,0
+48,Bangalore,917430,nectr Rosemary,Shrivelled / Dry,WH,1,920221,0
+48,Bangalore,716369,nectr Sambar Onion,Wrong Tagging,,7,920221,0
+48,Bangalore,680979,nectr Avocado,Underweight (packing issue),WH,1,920221,0
+48,Kolkata,89025,Onion Sukh Sagar,External Damage/Bruises,Pod,6,134326,0
+48,Pune,367614,Phulwaa Fresh Shevanti White,Shrivelled / Dry,WH,2,296533,0
+48,Delhi,680979,nectr Avocado,Color,,1,191603,0
+48,Bangalore,706761,nectr Radish,Wrong Tagging,,3,920221,0
+48,Bangalore,465837,nectr Baby Cabbage,Wrong Tagging,,3,920221,0
+48,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Internal Rotten,Sourcing,4,920221,0
+47,Bangalore,146399,nectr Cauliflower,Underweight (packing issue),WH,1,668258,0
+47,Bangalore,899146,nectr Green Chilli,Wrong Tagging,,2,668258,0
+47,Mumbai,2613,Mahabaleshwar Strawberry,Customer perception,,2,447693,0
+47,Bangalore,818386,nectr Kateri Brinjal,External Rotten/ Fungal,Pod,1,668258,0
+47,Bangalore,716369,nectr Sambar Onion,External Damage/Bruises,Pod,2,668258,0
+48,Bangalore,892446,nectr Royal Gala Apple Large,Defects/Brusies,,3,920221,0
+48,Kolkata,25535,Long Green Purple Brinjal,External Damage/Bruises,Pod,1,134326,0
+48,Bangalore,243084,Pluckk Ooty Carrot,Wrong Tagging,,3,920221,0
+48,Bangalore,963138,nectr Robusta Banana,External Rotten/ Fungal,Pod,2,920221,0
+48,Bangalore,818386,nectr Kateri Brinjal,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,263333,nectr Ginger,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,128584,nectr Baby Lady's Finger,Internal Rotten,Sourcing,1,920221,0
+48,Mumbai,664451,Onion by KisanKonnect,External Damage/Bruises,Pod,1,617179,0
+47,Mumbai,97639,Green Bharata Brinjal,External Damage/Bruises,Pod,1,447693,0
+47,Bangalore,390308,nectr Brown Button Mushroom,Internal Rotten,Sourcing,2,668258,0
+47,Noida 1,8438,Broccoli Florets,Overripe,Pod,1,69009,0
+48,Mangaluru,337436,Mangalore Malabar Spinach,Shrivelled / Dry,WH,1,11802,0.0001
+47,Central Goa,9011,Mushroom - Cut,External Damage/Bruises,Pod,1,54630,0
+47,Bangalore,6749,Mango Leaves,Shrivelled / Dry,WH,2,668258,0
+48,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Underweight (packing issue),WH,1,920221,0
+48,Pondicherry,229558,Red Butterhead Lettuce Hydroponically Grown,Shrivelled / Dry,WH,1,42884,0
+48,Bhubaneswar,10646,Premium Tender Coconut,Wrong Tagging,,1,69806,0
+48,Bangalore,303157,nectr Baby Corn,Customer perception,,1,920221,0
+48,Bangalore,746008,nectr Coconut,Internal Rotten,Sourcing,19,920221,0
+48,Bangalore,579040,nectr Red Diamond Guava,External Damage/Bruises,Pod,5,920221,0
+48,Bangalore,749522,nectr Sweet Corn,Wrong Tagging,,1,920221,0
+48,Pune,8334,Drumstick Leaves,External Damage/Bruises,Pod,3,296533,0
+48,Bangalore,874167,nectr Onion,External Damage/Bruises,Pod,4,920221,0
+48,Bangalore,731859,nectr Red & Yellow Bell Peppers,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,666820,nectr Hill Garlic (Himachal),External Damage/Bruises,Pod,4,920221,0
+48,Delhi,749522,nectr Sweet Corn,External Damage/Bruises,Pod,2,191603,0
+48,Bangalore,792482,nectr Curry Leaves Without Stem,Underweight (packing issue),WH,2,920221,0
+47,Chennai,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,1,326283,0
+47,Bangalore,780534,nectr Green Kiwi,External Damage/Bruises,Pod,3,668258,0
+47,Mumbai,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Customer perception,,1,447693,0
+47,Kurnool,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,7622,0.0001
+47,Pune,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,3,215839,0
+47,Noida 1,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,69009,0
+47,Bangalore,869253,nectr English Cucumber,Shrivelled / Dry,WH,1,668258,0
+47,Mumbai,243084,Pluckk Ooty Carrot,External Damage/Bruises,Pod,1,447693,0
+47,Mumbai,509585,Pluckk Cold Pressed Extracted Aam Panna Juice (No Preservatives),Taste / water content,Sourcing,1,447693,0
+47,Bangalore,780534,nectr Green Kiwi,Overripe,Pod,5,668258,0
+48,Mumbai,631128,Cabbage by KisanKonnect,Internal Rotten,Sourcing,1,617179,0
+48,Bangalore,446953,nectr Pineapple Single serve,Overripe,Pod,2,920221,0
+48,Gurgaon,741483,Pluckk Radish,External Damage/Bruises,Pod,1,173971,0
+48,Bangalore,718001,nectr Papaya Single Serve,Internal Rotten,Sourcing,2,920221,0
+48,Delhi,51416,Rajnigandha Flowers,Shrivelled / Dry,WH,1,191603,0
+48,Vizag,93670,Jasmine Loose,External Damage/Bruises,Pod,1,30704,0
+48,Kolkata,975324,Freshcon Boiled Rajma (Kidney Beans),Wrong Tagging,,1,134326,0
+48,Mumbai,259493,Pluckk Desi Tomato,Wrong Tagging,,1,617179,0
+48,Bangalore,243084,Pluckk Ooty Carrot,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,607909,nectr Pineapple Serves Two,Damage,,1,920221,0
+48,Bangalore,731859,nectr Red & Yellow Bell Peppers,Shrivelled / Dry,WH,1,920221,0
+48,Bangalore,718001,nectr Papaya Single Serve,Color,,5,920221,0
+48,Bangalore,212678,Tadaa Fiery Schezwan Sweet Corn Kernels,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,8719,Green Beauty Pear,Wrong Tagging,,1,920221,0
+48,Bangalore,618280,nectr Lemon,Defects/Brusies,,1,920221,0
+48,Mumbai,5913,Celery,Shrivelled / Dry,WH,1,617179,0
+48,Bangalore,513572,nectr Potato,Wrong Tagging,,1,920221,0
+48,Bangalore,315766,nectr Muskmelon,Defects/Brusies,,1,920221,0
+47,Bangalore,190913,nectr Kiwi Golden,External Damage/Bruises,Pod,2,668258,0
+47,Bangalore,180860,nectr Baby Spinach,External Damage/Bruises,Pod,2,668258,0
+47,Kolkata,11836,Spring Onion with Flower,Shrivelled / Dry,WH,1,109046,0
+48,Kochi,11552,Koorka (Chinese Potato),Wrong Tagging,,1,144377,0
+48,Bangalore,899146,nectr Green Chilli,External Damage/Bruises,Pod,3,920221,0
+48,Bangalore,465837,nectr Baby Cabbage,External Damage/Bruises,Pod,5,920221,0
+48,Bangalore,15023,nectr Red Amaranthus without Roots,External Rotten/ Fungal,Pod,3,920221,0
+48,Bangalore,749522,nectr Sweet Corn,External Damage/Bruises,Pod,7,920221,0
+48,Bangalore,190913,nectr Kiwi Golden,External Damage/Bruises,Pod,6,920221,0
+48,Bangalore,718001,nectr Papaya Single Serve,External Damage/Bruises,Pod,1,920221,0
+48,Coimbatore,7820,Alternanthera Leaves/Ponnagenni Leaves,Shrivelled / Dry,WH,1,67174,0
+48,Bangalore,315766,nectr Muskmelon,External Damage/Bruises,Pod,9,920221,0
+47,Bangalore,963138,nectr Robusta Banana,External Damage/Bruises,Pod,135,668258,0.0002
+47,Bangalore,963138,nectr Robusta Banana,Internal Rotten,Sourcing,21,668258,0
+47,Bangalore,128584,nectr Baby Lady's Finger,Wrong Tagging,,3,668258,0
+47,Mumbai,366212,NOICE French Sourdough Bread (Freshly made) (Sliced Small Size Loaf),Wrong Tagging,,1,447693,0
+47,Bangalore,785496,nectr Mint Leaves,Shrivelled / Dry,WH,3,668258,0
+48,Bangalore,190913,nectr Kiwi Golden,Customer perception,,1,920221,0
+48,Kolkata,25535,Long Green Purple Brinjal,External Rotten/ Fungal,Pod,1,134326,0
+48,Chandigarh,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,35401,0
+48,Bangalore,680979,nectr Avocado,Taste,,1,920221,0
+47,Bangalore,465837,nectr Baby Cabbage,Defects/Brusies,,2,668258,0
+47,Mumbai,901988,Pluckk Diced Sugarcane,Taste / water content,Sourcing,1,447693,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Defects/Brusies,,2,668258,0
+47,Gurgaon,893175,Pomegranate King Size,External Damage/Bruises,Pod,1,129423,0
+47,Pune,6566,Pluckk Muskmelon Chunks,Wrong Tagging,,1,215839,0
+48,Bhimavaram,73023,Mango Leaves Toran (3.3 - 3.5 ft),Shrivelled / Dry,WH,1,,
+48,Vapi,12681,Imported Lemon,Internal Rotten,Sourcing,1,16895,0.0001
+47,Jamshedpur,1111,White Radish (Moolangi),External Damage/Bruises,Pod,1,7608,0.0001
+47,Lucknow,73023,Mango Leaves Toran (3.3 - 3.5 ft),Underweight (packing issue),WH,1,26816,0
+47,Bangalore,963138,nectr Robusta Banana,Underweight (packing issue),WH,1,668258,0
+48,Bangalore,700200,nectr Hybrid Tomato,Wrong Tagging,,1,920221,0
+48,Bangalore,706761,nectr Radish,External Rotten/ Fungal,Pod,1,920221,0
+48,Bangalore,903992,nectr Desi Coriander Leaves (Nati),External Rotten/ Fungal,Pod,62,920221,0.0001
+48,Bangalore,446953,nectr Pineapple Single serve,Color,,3,920221,0
+48,Bangalore,320031,nectr Ooty Carrot With Leaves,External Rotten/ Fungal,Pod,1,920221,0
+48,Noida,772302,nectr Blueberry,External Damage/Bruises,Pod,1,29520,0
+48,Chennai,251428,Farmerr Single Bold Flower Dried Flowers Bouquet,Wrong Tagging,,1,459673,0
+47,Patna,9124,Pomelo,External Damage/Bruises,Pod,1,19811,0.0001
+47,Bangalore,615915,nectr Spinach (Palak),Wrong Tagging,,1,668258,0
+47,Bangalore,668703,nectr Purple Bharta Brinjal,External Damage/Bruises,Pod,2,668258,0
+47,Hyderabad,11594,Golden Custard Apple,External Damage/Bruises,Pod,4,374076,0
+47,Bangalore,6287,Paneer Fruit,Wrong Tagging,,1,668258,0
+47,Bangalore,579040,nectr Red Diamond Guava,Underweight (packing issue),WH,4,668258,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Customer perception,,6,374076,0
+47,Kozhikode,287580,The Flora Single Orange Rose Bouquet,Shrivelled / Dry,WH,1,17241,0.0001
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Internal Rotten,Sourcing,3,668258,0
+47,Mumbai,8542,Lotus Stem,External Damage/Bruises,Pod,1,447693,0
+48,Bangalore,716369,nectr Sambar Onion,Customer perception,,1,920221,0
+48,Bangalore,465837,nectr Baby Cabbage,Incorrect size (sourcing issue),Sourcing,1,920221,0
+48,Bangalore,315766,nectr Muskmelon,Wrong Tagging,,1,920221,0
+48,Bangalore,746008,nectr Coconut,Size,,1,920221,0
+48,Noida 1,670683,nectr Mandarin Orange,Wrong Tagging,,1,90147,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),Internal Rotten,Sourcing,6,668258,0
+47,Central Goa,7469,Unpeeled Baby Corn,External Rotten/ Fungal,Pod,1,54630,0
+47,Pune,5804,Fresh Green Peas Peeled,External Damage/Bruises,Pod,1,215839,0
+48,Gurgaon,93670,Jasmine Loose,Shrivelled / Dry,WH,1,173971,0
+47,Bangalore,6188,Potato (Batate),Wrong Tagging,,1,668258,0
+47,Mumbai,5799,Sugarcane Plant (3 -5 ft),Shrivelled / Dry,WH,1,447693,0
+47,Central Goa,707225,Gino Stem ( Tulsi groom),Wrong Tagging,,1,54630,0
+47,Bangalore,977152,nectr Imported Green Pear,External Damage/Bruises,Pod,1,668258,0
+48,Bangalore,755193,nectr Nendran Banana,Color,,2,920221,0
+48,Bangalore,315426,nectr Green Cucumber,Underweight (packing issue),WH,1,920221,0
+48,Bangalore,252106,nectr Bottle Gourd,External Damage/Bruises,Pod,6,920221,0
+48,Bangalore,963138,nectr Robusta Banana,Taste,,1,920221,0
+48,Bangalore,794731,nectr Unchopped Red Tender Coconut,Taste,,2,920221,0
+47,Bangalore,252106,nectr Bottle Gourd,External Damage/Bruises,Pod,9,668258,0
+47,Bangalore,680979,nectr Avocado,Raw,Sourcing,1,668258,0
+47,Hyderabad,11594,Golden Custard Apple,Raw,Sourcing,10,374076,0
+47,Kochi,998119,NOICE 5 Seed Multigrain Bread (Zero Maida),Wrong Tagging,,1,97299,0
+47,Noida 1,749522,nectr Sweet Corn,Wrong Tagging,,1,69009,0
+47,Bangalore,128584,nectr Baby Lady's Finger,External Damage/Bruises,Pod,6,668258,0
+47,Delhi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,145632,0
+47,Bangalore,680979,nectr Avocado,External Damage/Bruises,Pod,3,668258,0
+48,Bangalore,874167,nectr Onion,Customer perception,,6,920221,0
+48,Kolkata,13209,Garlic Ekali,External Damage/Bruises,Pod,1,134326,0
+48,Mumbai,603748,Organically Grown Chikoo By Zama,Wrong Tagging,,1,617179,0
+48,Bangalore,869253,nectr English Cucumber,Defects/Brusies,,7,920221,0
+48,Bangalore,411236,nectr Ooty Beetroot,Wrong Tagging,,1,920221,0
+48,Bangalore,6188,Potato (Batate),External Damage/Bruises,Pod,1,920221,0
+48,Vijayawada,73023,Mango Leaves Toran (3.3 - 3.5 ft),Wrong Tagging,,1,30578,0
+48,Hyderabad,8438,Broccoli Florets,Underweight (packing issue),WH,1,510334,0
+48,Bangalore,228397,nectr Pomegranate,Customer perception,,3,920221,0
+48,Bangalore,889975,nectr Strawberry,External Damage/Bruises,Pod,1,920221,0
+48,Bangalore,465837,nectr Baby Cabbage,Defects/Brusies,,1,920221,0
+48,Khammam,140082,Farmerr Lilac Dried Flowers Bouquet,External Damage/Bruises,Pod,1,9646,0.0001
+47,Bangalore,146399,nectr Cauliflower,Wrong Tagging,,1,668258,0
+47,Thanjavur,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,1,4859,0.0002
+47,Bangalore,146399,nectr Cauliflower,Internal Rotten,Sourcing,1,668258,0
+47,Bangalore,263333,nectr Ginger,Wrong Tagging,,4,668258,0
+47,Bangalore,128584,nectr Baby Lady's Finger,Defects/Brusies,,3,668258,0
+47,Noida 1,73023,Mango Leaves Toran (3.3 - 3.5 ft),Wrong Tagging,,1,69009,0
+47,Delhi,48586,Queen Apple,External Damage/Bruises,Pod,1,145632,0
+47,Bangalore,311745,nectr Asparagus,External Damage/Bruises,Pod,1,668258,0
+47,Pune,370774,NOICE Sun-Dried Mango Slices Snack | Mango Chips (No Added Sugar),Wrong Tagging,,1,215839,0
+48,Bangalore,894137,nectr Green Grapes,External Damage/Bruises,Pod,4,920221,0
+48,Bangalore,859112,nectr Pomegranate Arils,Wrong Tagging,,3,920221,0
+48,Bangalore,938324,nectr Indian Tomato (Nati),Wrong Tagging,,13,920221,0
+48,Bangalore,605538,nectr Cherry Tomato,External Damage/Bruises,Pod,4,920221,0
+48,Kolkata,89025,Onion Sukh Sagar,Wrong Tagging,,5,134326,0
+48,Mumbai,678963,Indian Tomato by KisanKonnect (Desi),External Damage/Bruises,Pod,1,617179,0
+48,Noida,252106,nectr Bottle Gourd,Wrong Tagging,,1,29520,0
+47,Bangalore,180860,nectr Baby Spinach,Shrivelled / Dry,WH,3,668258,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),External Rotten/ Fungal,Pod,1,668258,0
+47,Delhi,228397,nectr Pomegranate,External Damage/Bruises,Pod,1,145632,0
+47,Bangalore,416163,nectr Lady Red Papaya (Serves Two),External Damage/Bruises,Pod,9,668258,0
+47,Coimbatore,4210,Drumstick Cut,Wrong Tagging,,1,46227,0
+47,Bangalore,26690,nectr gooseberry,External Damage/Bruises,Pod,8,668258,0
+47,Hyderabad,11594,Golden Custard Apple,Customer perception,,1,374076,0
+47,Bangalore,894137,nectr Green Grapes,External Damage/Bruises,Pod,1,668258,0
+47,Central Goa,12681,Imported Lemon,External Damage/Bruises,Pod,1,54630,0
+47,Bangalore,716369,nectr Sambar Onion,Wrong Tagging,,6,668258,0
+47,Guwahati,89025,Onion Sukh Sagar,Customer perception,,1,8760,0.0001
+48,Bangalore,615915,nectr Spinach (Palak),External Damage/Bruises,Pod,1,920221,0
+48,Delhi,93670,Jasmine Loose,Shrivelled / Dry,WH,6,191603,0
+48,Hyderabad,10416,Pooja Mix,Shrivelled / Dry,WH,1,510334,0
+48,Bangalore,446953,nectr Pineapple Single serve,Internal Rotten,Sourcing,3,920221,0
+48,Bangalore,795548,nectr Broccoli,Underweight (packing issue),WH,3,920221,0
+48,Delhi,785496,nectr Mint Leaves,External Damage/Bruises,Pod,1,191603,0
+48,Bangalore,594675,nectr Papaya Family Size,Wrong Tagging,,1,920221,0
+47,Bangalore,938324,nectr Indian Tomato (Nati),Color,,1,668258,0
+47,Bangalore,263333,nectr Ginger,Internal Rotten,Sourcing,1,668258,0
+47,Bangalore,794731,nectr Unchopped Red Tender Coconut,Taste,,1,668258,0
+47,Bangalore,26690,nectr gooseberry,Wrong Tagging,,3,668258,0
+48,Pune,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,3,296533,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,Taste / water content,Sourcing,1,374076,0
+47,Pune,18885,Imported Jumbo Blueberry (From Peru),External Rotten/ Fungal,Pod,1,215839,0
+47,Kochi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,2,97299,0
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Wrong Tagging,,1,668258,0
+47,Chennai,95675,Coconut With Husk,Shrivelled / Dry,WH,2,326283,0
+47,Hosur,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,,
+48,Bangalore,607909,nectr Pineapple Serves Two,Color,,2,920221,0
+48,Bangalore,963138,nectr Robusta Banana,Internal Rotten,Sourcing,36,920221,0
+48,Bangalore,618280,nectr Lemon,External Damage/Bruises,Pod,13,920221,0
+48,Bangalore,227760,nectr Broad Beans (Flat),External Damage/Bruises,Pod,1,920221,0
+48,Noida 1,618280,nectr Lemon,External Damage/Bruises,Pod,2,90147,0
+48,Bangalore,390308,nectr Brown Button Mushroom,Wrong Tagging,,6,920221,0
+48,Mumbai,123327,Papaya by KisanKonnect (Medium),External Damage/Bruises,Pod,2,617179,0
+48,Delhi,772302,nectr Blueberry,Underweight (packing issue),WH,1,191603,0
+48,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Wrong Tagging,,11,920221,0
+47,Pune,5804,Fresh Green Peas Peeled,Internal Rotten,Sourcing,1,215839,0
+47,Hyderabad,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,72,374076,0.0002
+47,Bangalore,235000,nectr Pineapple Family Size (From Kerala),External Damage/Bruises,Pod,4,668258,0
+47,Bangalore,579040,nectr Red Diamond Guava,Wrong Tagging,,5,668258,0
+47,Mysore,2613,Mahabaleshwar Strawberry,Wrong Tagging,,3,40666,0.0001
+47,Jaipur,1111,White Radish (Moolangi),Wrong Tagging,,1,49036,0
+47,Bangalore,228397,nectr Pomegranate,External Damage/Bruises,Pod,2,668258,0
+47,Faridabad,6188,Potato (Batate),External Damage/Bruises,Pod,1,13562,0.0001
+48,Bangalore,749522,nectr Sweet Corn,Customer perception,,2,920221,0
+48,Bangalore,874167,nectr Onion,Defects/Brusies,,3,920221,0
+48,Indore,10416,Pooja Mix,External Damage/Bruises,Pod,1,26775,0
+48,Bangalore,513572,nectr Potato,Internal Rotten,Sourcing,2,920221,0
+48,Delhi,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,1,191603,0
+48,Bangalore,869253,nectr English Cucumber,Shrivelled / Dry,WH,1,920221,0
+48,Pune,93670,Jasmine Loose,External Damage/Bruises,Pod,1,296533,0
+47,Bangalore,14874,nectr Baby Cauliflower,Wrong Tagging,,2,668258,0
+47,Bangalore,894137,nectr Green Grapes,Defects/Brusies,,1,668258,0
+48,Bangalore,749522,nectr Sweet Corn,Defects/Brusies,,4,920221,0
+48,Bangalore,902508,nectr Royal Gala Apple,Customer perception,,2,920221,0
+48,Gurgaon,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,1,173971,0
+48,Chennai,51416,Rajnigandha Flowers,External Damage/Bruises,Pod,1,459673,0
+48,Pune,93670,Jasmine Loose,Shrivelled / Dry,WH,1,296533,0
+47,Bangalore,390308,nectr Brown Button Mushroom,Customer perception,,1,668258,0
+47,Ahmedabad,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Customer perception,,1,55439,0
+47,Noida,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",Wrong Tagging,,1,23506,0
+47,Pondicherry,2613,Mahabaleshwar Strawberry,External Damage/Bruises,Pod,1,28518,0
+47,Gurgaon,301320,Curly Parsley By Krishi Cress,Shrivelled / Dry,WH,1,129423,0
+48,Bangalore,670683,nectr Mandarin Orange,Customer perception,,1,920221,0
+48,Mumbai,19646,Organic Certified Hybrid Tomato,External Damage/Bruises,Pod,1,617179,0
+48,Bangalore,607909,nectr Pineapple Serves Two,Internal Rotten,Sourcing,4,920221,0
+48,Bangalore,648347,nectr Red Cabbage,External Damage/Bruises,Pod,1,920221,0
+47,Bangalore,252106,nectr Bottle Gourd,Wrong Tagging,,6,668258,0
+47,Delhi,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,8,145632,0.0001
+47,Bangalore,749522,nectr Sweet Corn,External Damage/Bruises,Pod,5,668258,0
+47,Bangalore,795548,nectr Broccoli,External Damage/Bruises,Pod,4,668258,0
+47,Delhi,824530,nectr fenugreek leaves without roots,Shrivelled / Dry,WH,1,145632,0
+47,Gurgaon,210289,Thai Basil Leaves By Krishi Cress,Shrivelled / Dry,WH,3,129423,0
+47,Bangalore,180860,nectr Baby Spinach,External Rotten/ Fungal,Pod,4,668258,0
+47,Bangalore,963138,nectr Robusta Banana,Customer perception,,4,668258,0
+47,Bangalore,818386,nectr Kateri Brinjal,Internal Rotten,Sourcing,2,668258,0
+47,Bangalore,227760,nectr Broad Beans (Flat),External Damage/Bruises,Pod,1,668258,0
+48,Delhi,859112,nectr Pomegranate Arils,Customer perception,,1,191603,0
+47,Bangalore,381832,nectr Bird's Eye Chilli,Internal Rotten,Sourcing,1,668258,0
+48,Bangalore,414445,Shri Samriddhi Betel Nuts,Customer perception,,1,920221,0
+48,Bangalore,146399,nectr Cauliflower,Defects/Brusies,,1,920221,0
+48,Bangalore,743753,"NOICE Fresh Hass Avocado Spread (Seasoned With Olive Oil & Lemon, No Preservatives)",External Damage/Bruises,Pod,2,920221,0
+48,Kolkata,93670,Jasmine Loose,Shrivelled / Dry,WH,4,134326,0
+48,Gwalior,68605,Shevanthi Flower Garland (1.7 - 2 ft),Shrivelled / Dry,WH,1,3426,0.0003
+48,Bangalore,6749,Mango Leaves,Wrong Tagging,,1,920221,0
+48,Mumbai,12681,Imported Lemon,External Damage/Bruises,Pod,2,617179,0
+47,Jamshedpur,1111,White Radish (Moolangi),Shrivelled / Dry,WH,1,7608,0.0001
+48,Bangalore,51416,Rajnigandha Flowers,External Damage/Bruises,Pod,1,920221,0
+48,Kochi,430037,The Flora Three Yellow Rose Bouquet,External Damage/Bruises,Pod,1,144377,0
+48,Bhubaneswar,6577,Tunisia dates,Wrong Tagging,,1,69806,0
+49,Bangalore,869253,nectr English Cucumber,External Damage/Bruises,Pod,16,928475,0
+49,Bangalore,252106,nectr Bottle Gourd,External Damage/Bruises,Pod,12,928475,0
+49,Bangalore,718001,nectr Papaya Single Serve,Color,,17,928475,0
+49,Bangalore,594675,nectr Papaya Family Size,Taste,,1,928475,0
+49,Bangalore,892446,nectr Royal Gala Apple Large,Internal Rotten,Sourcing,3,928475,0
+49,Noida 1,666820,nectr Hill Garlic (Himachal),External Damage/Bruises,Pod,1,95519,0
+49,Bangalore,772302,nectr Blueberry,Wrong Tagging,,1,928475,0
+49,Noida 1,973193,nectr Green Lettuce,External Damage/Bruises,Pod,1,95519,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),Shrivelled / Dry,WH,2,928475,0
+49,Bangalore,594675,nectr Papaya Family Size,Wrong Tagging,,3,928475,0
+49,Bangalore,15023,nectr Red Amaranthus without Roots,External Rotten/ Fungal,Pod,2,928475,0
+49,Bangalore,818386,nectr Kateri Brinjal,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,716849,nectr Snacky Cucumber,Size,,1,928475,0
+49,Bangalore,26690,nectr gooseberry,Size,,1,928475,0
+49,Bangalore,706761,nectr Radish,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,668703,nectr Purple Bharta Brinjal,Customer perception,,1,928475,0
+49,Bangalore,315426,nectr Green Cucumber,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),Wrong Tagging,,7,928475,0
+49,Bangalore,666820,nectr Hill Garlic (Himachal),External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,146399,nectr Cauliflower,Wrong Tagging,,2,928475,0
+49,Bangalore,785496,nectr Mint Leaves,Wrong Tagging,,5,928475,0
+49,Bangalore,320031,nectr Ooty Carrot With Leaves,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,197543,nectr Baby Bok Choy,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,794731,nectr Unchopped Red Tender Coconut,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,190913,nectr Kiwi Golden,Internal Rotten,Sourcing,2,928475,0
+49,Noida,749522,nectr Sweet Corn,Wrong Tagging,,1,31063,0
+49,Bangalore,320031,nectr Ooty Carrot With Leaves,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,446953,nectr Pineapple Single serve,Customer perception,,1,928475,0
+49,Bangalore,746008,nectr Coconut,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,749522,nectr Sweet Corn,Customer perception,,1,928475,0
+49,Bangalore,932478,nectr Ridge Gourd,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,794731,nectr Unchopped Red Tender Coconut,External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,465837,nectr Baby Cabbage,Wrong Tagging,,3,928475,0
+49,Bangalore,446953,nectr Pineapple Single serve,Color,,1,928475,0
+49,Bangalore,795548,nectr Broccoli,Underweight (packing issue),WH,2,928475,0
+49,Bangalore,315766,nectr Muskmelon,Customer perception,,2,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,Wrong Tagging,,2,928475,0
+49,Bangalore,263333,nectr Ginger,Wrong Tagging,,2,928475,0
+49,Bangalore,818386,nectr Kateri Brinjal,Defects/Brusies,,1,928475,0
+49,Bangalore,513572,nectr Potato,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Raw,Sourcing,2,928475,0
+49,Bangalore,484588,nectr Dill Leaves,Internal Rotten,Sourcing,2,928475,0
+49,Bangalore,228397,nectr Pomegranate,Customer perception,,1,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Shrivelled / Dry,WH,2,928475,0
+49,Bangalore,146399,nectr Cauliflower,Customer perception,,1,928475,0
+49,Bangalore,755193,nectr Nendran Banana,External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,902508,nectr Royal Gala Apple,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,859112,nectr Pomegranate Arils,Wrong Tagging,,3,928475,0
+49,Bangalore,718001,nectr Papaya Single Serve,External Rotten/ Fungal,Pod,3,928475,0
+49,Bangalore,772302,nectr Blueberry,External Damage/Bruises,Pod,4,928475,0
+49,Bangalore,446953,nectr Pineapple Single serve,Wrong Tagging,,1,928475,0
+49,Bangalore,755193,nectr Nendran Banana,Defects/Brusies,,1,928475,0
+49,Bangalore,408986,nectr Shevanti Mix,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,749522,nectr Sweet Corn,Wrong Tagging,,2,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Customer perception,,4,928475,0
+49,Bangalore,263333,nectr Ginger,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,263333,nectr Ginger,Wrong Tagging,,1,928475,0
+49,Bangalore,263333,nectr Ginger,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,755193,nectr Nendran Banana,Color,,2,928475,0
+49,Bangalore,408986,nectr Shevanti Mix,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,772302,nectr Blueberry,Underweight (packing issue),WH,4,928475,0
+49,Bangalore,892446,nectr Royal Gala Apple Large,External Damage/Bruises,Pod,13,928475,0
+49,Bangalore,25326,nectr cowpea beans,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,579040,nectr Red Diamond Guava,External Damage/Bruises,Pod,11,928475,0
+49,Bangalore,390308,nectr Brown Button Mushroom,Internal Rotten,Sourcing,5,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Color,,20,928475,0
+49,Bangalore,228397,nectr Pomegranate,External Damage/Bruises,Pod,7,928475,0
+49,Bangalore,513572,nectr Potato,Raw,Sourcing,1,928475,0
+49,Bangalore,180860,nectr Baby Spinach,Wrong Tagging,,2,928475,0
+49,Noida 1,750308,nectr Green Peas,Wrong Tagging,,1,95519,0
+49,Bangalore,666820,nectr Hill Garlic (Himachal),Customer perception,,1,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),Underweight (packing issue),WH,1,928475,0
+49,Bangalore,680979,nectr Avocado,Wrong Tagging,,1,928475,0
+49,Bangalore,605538,nectr Cherry Tomato,Customer perception,,1,928475,0
+49,Bangalore,224854,nectr Valencia Orange,External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,594675,nectr Papaya Family Size,External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,899146,nectr Green Chilli,Wrong Tagging,,3,928475,0
+49,Bangalore,902508,nectr Royal Gala Apple,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,874167,nectr Onion,Customer perception,,4,928475,0
+49,Bangalore,26690,nectr gooseberry,Customer perception,,1,928475,0
+49,Bangalore,594675,nectr Papaya Family Size,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,15039,nectr Tropical Amaranthus without Roots (Siru Keerai),External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,749522,nectr Sweet Corn,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,235000,nectr Pineapple Family Size (From Kerala),External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,484588,nectr Dill Leaves,External Damage/Bruises,Pod,4,928475,0
+49,Bangalore,731859,nectr Red & Yellow Bell Peppers,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,795548,nectr Broccoli,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,Wrong Tagging,,1,928475,0
+49,Bangalore,618280,nectr Lemon,External Damage/Bruises,Pod,9,928475,0
+49,Bangalore,228397,nectr Pomegranate,Internal Rotten,Sourcing,4,928475,0
+49,Bangalore,795548,nectr Broccoli,Wrong Tagging,,4,928475,0
+49,Bangalore,108950,nectr Black Grapes,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,320031,nectr Ooty Carrot With Leaves,Size,,1,928475,0
+49,Bangalore,755193,nectr Nendran Banana,Wrong Tagging,,2,928475,0
+49,Bangalore,14874,nectr Baby Cauliflower,Wrong Tagging,,1,928475,0
+49,Bangalore,883490,nectr Haricot Beans,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,497941,nectr Chikoo,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,892446,nectr Royal Gala Apple Large,Wrong Tagging,,2,928475,0
+49,Bangalore,716369,nectr Sambar Onion,Wrong Tagging,,1,928475,0
+49,Bangalore,411236,nectr Ooty Beetroot,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,772302,nectr Blueberry,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,Customer perception,,2,928475,0
+49,Bangalore,894137,nectr Green Grapes,Taste,,1,928475,0
+49,Bangalore,15023,nectr Red Amaranthus without Roots,Wrong Tagging,,1,928475,0
+49,Bangalore,190913,nectr Kiwi Golden,Wrong Tagging,,2,928475,0
+49,Bangalore,128584,nectr Baby Lady's Finger,Wrong Tagging,,2,928475,0
+49,Bangalore,755193,nectr Nendran Banana,Customer perception,,1,928475,0
+49,Bangalore,180860,nectr Baby Spinach,Internal Rotten,Sourcing,2,928475,0
+49,Bangalore,899146,nectr Green Chilli,Wrong Tagging,,1,928475,0
+49,Bangalore,731859,nectr Red & Yellow Bell Peppers,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,718001,nectr Papaya Single Serve,Taste,,2,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,718001,nectr Papaya Single Serve,Wrong Tagging,,1,928475,0
+49,Bangalore,227760,nectr Broad Beans (Flat),Wrong Tagging,,1,928475,0
+49,Bangalore,666820,nectr Hill Garlic (Himachal),External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,26690,nectr gooseberry,Wrong Tagging,,1,928475,0
+49,Bangalore,680979,nectr Avocado,Internal Rotten,Sourcing,14,928475,0
+49,Bangalore,680979,nectr Avocado,Wrong Tagging,,5,928475,0
+49,Bangalore,484588,nectr Dill Leaves,External Rotten/ Fungal,Pod,2,928475,0
+49,Bangalore,700200,nectr Hybrid Tomato,Wrong Tagging,,1,928475,0
+49,Bangalore,227760,nectr Broad Beans (Flat),External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Customer perception,,1,928475,0
+49,Bangalore,830255,nectr Iceberg Lettuce,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,180860,nectr Baby Spinach,Internal Rotten,Sourcing,2,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Wrong Tagging,,5,928475,0
+49,Bangalore,595620,nectr Raw Banana,Customer perception,,1,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,Customer perception,,1,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),External Damage/Bruises,Pod,5,928475,0
+49,Bangalore,14874,nectr Baby Cauliflower,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,484588,nectr Dill Leaves,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,716849,nectr Snacky Cucumber,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Color,,63,928475,0.0001
+49,Bangalore,718001,nectr Papaya Single Serve,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,108950,nectr Black Grapes,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,795548,nectr Broccoli,External Damage/Bruises,Pod,6,928475,0
+49,Bangalore,320031,nectr Ooty Carrot With Leaves,Wrong Tagging,,1,928475,0
+49,Bangalore,670683,nectr Mandarin Orange,Size,,1,928475,0
+49,Bangalore,618280,nectr Lemon,Color,,2,928475,0
+49,Bangalore,14874,nectr Baby Cauliflower,Wrong Tagging,,1,928475,0
+49,Bangalore,670683,nectr Mandarin Orange,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,26690,nectr gooseberry,Wrong Tagging,,1,928475,0
+49,Noida 1,263333,nectr Ginger,Internal Rotten,Sourcing,1,95519,0
+49,Bangalore,755193,nectr Nendran Banana,Color,,3,928475,0
+49,Bangalore,315766,nectr Muskmelon,External Damage/Bruises,Pod,4,928475,0
+49,Bangalore,794731,nectr Unchopped Red Tender Coconut,Size,,2,928475,0
+49,Bangalore,252106,nectr Bottle Gourd,Internal Rotten,Sourcing,1,928475,0
+49,Delhi,772302,nectr Blueberry,Shrivelled / Dry,WH,1,197693,0
+49,Noida 1,252106,nectr Bottle Gourd,External Damage/Bruises,Pod,1,95519,0
+49,Bangalore,973193,nectr Green Lettuce,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,977152,nectr Imported Green Pear,Wrong Tagging,,1,928475,0
+49,Bangalore,666820,nectr Hill Garlic (Himachal),Defects/Brusies,,1,928475,0
+49,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Wrong Tagging,,1,928475,0
+49,Bangalore,680979,nectr Avocado,Color,,9,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),External Damage/Bruises,Pod,17,928475,0
+49,Bangalore,605538,nectr Cherry Tomato,External Damage/Bruises,Pod,3,928475,0
+49,Noida,680979,nectr Avocado,Wrong Tagging,,1,31063,0
+49,Bangalore,718001,nectr Papaya Single Serve,External Damage/Bruises,Pod,13,928475,0
+49,Bangalore,228397,nectr Pomegranate,Customer perception,,1,928475,0
+49,Bangalore,390308,nectr Brown Button Mushroom,Customer perception,,5,928475,0
+49,Bangalore,680979,nectr Avocado,Customer perception,,1,928475,0
+49,Bangalore,190913,nectr Kiwi Golden,Customer perception,,4,928475,0
+49,Bangalore,408986,nectr Shevanti Mix,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Customer perception,,5,928475,0
+49,Bangalore,772302,nectr Blueberry,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Overripe,Pod,1,928475,0
+49,Bangalore,595620,nectr Raw Banana,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Customer perception,,4,928475,0
+49,Bangalore,604095,nectr Garlic,Customer perception,,1,928475,0
+49,Bangalore,594675,nectr Papaya Family Size,Customer perception,,1,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Wrong Tagging,,8,928475,0
+49,Bangalore,252106,nectr Bottle Gourd,Wrong Tagging,,5,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,External Damage/Bruises,Pod,7,928475,0
+49,Bangalore,795548,nectr Broccoli,Customer perception,,6,928475,0
+49,Bangalore,446953,nectr Pineapple Single serve,Underweight (packing issue),WH,1,928475,0
+49,Noida 1,235000,nectr Pineapple Family Size (From Kerala),External Damage/Bruises,Pod,1,95519,0
+49,Bangalore,315426,nectr Green Cucumber,External Damage/Bruises,Pod,2,928475,0
+49,Gurgaon,771699,nectr White Mushroom,External Damage/Bruises,Pod,1,188812,0
+49,Bangalore,513572,nectr Potato,Customer perception,,1,928475,0
+49,Bangalore,615915,nectr Spinach (Palak),External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,706761,nectr Radish,External Damage/Bruises,Pod,7,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Underweight (packing issue),WH,5,928475,0
+49,Bangalore,446953,nectr Pineapple Single serve,External Rotten/ Fungal,Pod,2,928475,0
+49,Noida 1,771699,nectr White Mushroom,Internal Rotten,Sourcing,3,95519,0
+49,Bangalore,680979,nectr Avocado,Raw,Sourcing,1,928475,0
+49,Bangalore,902508,nectr Royal Gala Apple,Customer perception,,5,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Customer perception,,2,928475,0
+49,Bangalore,670683,nectr Mandarin Orange,Customer perception,,2,928475,0
+49,Bangalore,716369,nectr Sambar Onion,Customer perception,,2,928475,0
+49,Bangalore,108950,nectr Black Grapes Sharad,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,579040,nectr Red Diamond Guava,Taste,,1,928475,0
+49,Delhi,680979,nectr Avocado,Wrong Tagging,,1,197693,0
+49,Bangalore,128584,nectr Baby Lady's Finger,Customer perception,,1,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,252106,nectr Bottle Gourd,Wrong Tagging,,2,928475,0
+49,Bangalore,746008,nectr Coconut,Wrong Tagging,,1,928475,0
+49,Bangalore,670683,nectr Mandarin Orange,Taste,,2,928475,0
+49,Bangalore,894137,nectr Green Grapes,Customer perception,,1,928475,0
+49,Bangalore,446953,nectr Pineapple Single serve,Internal Rotten,Sourcing,10,928475,0
+49,Bangalore,731859,nectr Red & Yellow Bell Peppers,Customer perception,,1,928475,0
+49,Bangalore,859112,nectr Pomegranate Arils,Internal Rotten,Sourcing,3,928475,0
+49,Bangalore,874167,nectr Onion,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,146399,nectr Cauliflower,Size,,1,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Raw,Sourcing,1,928475,0
+49,Bangalore,484588,nectr Dill Leaves,External Rotten/ Fungal,Pod,2,928475,0
+49,Noida 1,795548,nectr Broccoli,Customer perception,,1,95519,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Wrong Tagging,,8,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),Internal Rotten,Sourcing,11,928475,0
+49,Bangalore,670683,nectr Mandarin Orange,External Damage/Bruises,Pod,3,928475,0
+49,Noida,252106,nectr Bottle Gourd,Underweight (packing issue),WH,1,31063,0
+49,Bangalore,152479,nectr Yelakki Banana,Color,,1,928475,0
+49,Bangalore,465837,nectr Baby Cabbage,Customer perception,,1,928475,0
+49,Bangalore,706761,nectr Radish,Wrong Tagging,,2,928475,0
+49,Noida,263333,nectr Ginger,External Damage/Bruises,Pod,1,31063,0
+49,Bangalore,311745,nectr Asparagus,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,315766,nectr Muskmelon,Defects/Brusies,,1,928475,0
+49,Bangalore,320031,nectr Ooty Carrot With Leaves,Defects/Brusies,,1,928475,0
+49,Bangalore,874167,nectr Onion,Wrong Tagging,,1,928475,0
+49,Bangalore,718001,nectr Papaya Single Serve,Wrong Tagging,,5,928475,0
+49,Bangalore,746008,nectr Coconut,Internal Rotten,Sourcing,18,928475,0
+49,Bangalore,894137,nectr Green Grapes,External Damage/Bruises,Pod,8,928475,0
+49,Bangalore,963138,nectr Robusta Banana,External Damage/Bruises,Pod,36,928475,0
+49,Bangalore,977152,nectr Imported Green Pear,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,15039,nectr Tropical Amaranthus without Roots (Siru Keerai),Wrong Tagging,,5,928475,0
+49,Noida 1,792482,nectr Curry Leaves Without Stem,Customer perception,,1,95519,0
+49,Bangalore,190913,nectr Kiwi Golden,External Damage/Bruises,Pod,4,928475,0
+49,Bangalore,889975,nectr Strawberry,Wrong Tagging,,2,928475,0
+49,Bangalore,605538,nectr Cherry Tomato,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,235000,nectr Pineapple Family Size (From Kerala),External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,579040,nectr Red Diamond Guava,Wrong Tagging,,2,928475,0
+49,Bangalore,874167,nectr Onion,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,604095,nectr Garlic,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,746008,nectr Coconut,External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,311745,nectr Asparagus,Customer perception,,2,928475,0
+49,Bangalore,446953,nectr Pineapple Single serve,External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,889975,nectr Strawberry,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,932478,nectr Ridge Gourd,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,785496,nectr Mint Leaves,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,190913,nectr Kiwi Golden,Taste,,1,928475,0
+49,Noida 1,235000,nectr Pineapple Family Size (From Kerala),Raw,Sourcing,1,95519,0
+49,Bangalore,889975,nectr Strawberry,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,794731,nectr Unchopped Red Tender Coconut,Defects/Brusies,,1,928475,0
+49,Bangalore,902508,nectr Royal Gala Apple,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,594675,nectr Papaya Family Size,Wrong Tagging,,1,928475,0
+49,Bangalore,792482,nectr Curry Leaves Without Stem,Wrong Tagging,,2,928475,0
+49,Bangalore,772302,nectr Blueberry,Internal Rotten,Sourcing,2,928475,0
+49,Bangalore,749522,nectr Sweet Corn,Wrong Tagging,,5,928475,0
+49,Bangalore,390308,nectr Brown Button Mushroom,Wrong Tagging,,4,928475,0
+49,Bangalore,899146,nectr Green Chilli,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,714895,nectr Coccinia,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,252106,nectr Bottle Gourd,Size,,5,928475,0
+49,Bangalore,859112,nectr Pomegranate Arils,Underweight (packing issue),WH,1,928475,0
+49,Noida 1,670683,nectr Mandarin Orange,Customer perception,,1,95519,0
+49,Bangalore,795548,nectr Broccoli,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,570303,nectr Fresh Cacao Pod (Chocolate Fruit),Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,666820,nectr Hill Garlic (Himachal),Customer perception,,2,928475,0
+49,Bangalore,680979,nectr Avocado,Internal Rotten,Sourcing,5,928475,0
+49,Bangalore,128584,nectr Baby Lady's Finger,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,128584,nectr Baby Lady's Finger,Defects/Brusies,,1,928475,0
+49,Bangalore,594675,nectr Papaya Family Size,Color,,15,928475,0
+49,Bangalore,315766,nectr Muskmelon,Internal Rotten,Sourcing,3,928475,0
+49,Bangalore,484588,nectr Dill Leaves,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,579040,nectr Red Diamond Guava,Underweight (packing issue),WH,2,928475,0
+49,Bangalore,605538,nectr Cherry Tomato,Overripe,Pod,1,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),External Damage/Bruises,Pod,10,928475,0
+49,Noida,235000,nectr Pineapple Family Size (From Kerala),External Rotten/ Fungal,Pod,1,31063,0
+49,Bangalore,594675,nectr Papaya Family Size,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,579040,nectr Red Diamond Guava,Color,,3,928475,0
+49,Noida,618280,nectr Lemon,Raw,Sourcing,1,31063,0
+49,Bangalore,15022,nectr Green Amaranthus without Roots,Wrong Tagging,,1,928475,0
+49,Bangalore,874167,nectr Onion,External Damage/Bruises,Pod,9,928475,0
+49,Bangalore,390308,nectr Brown Button Mushroom,External Damage/Bruises,Pod,5,928475,0
+49,Bangalore,311745,nectr Asparagus,Wrong Tagging,,1,928475,0
+49,Bangalore,680979,nectr Avocado,Over ripe,,1,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,External Rotten/ Fungal,Pod,4,928475,0
+49,Bangalore,859112,nectr Pomegranate Arils,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,26690,nectr gooseberry,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Wrong Tagging,,14,928475,0
+49,Bangalore,818386,nectr Kateri Brinjal,Customer perception,,1,928475,0
+49,Bangalore,700200,nectr Hybrid Tomato,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,180860,nectr Baby Spinach,External Rotten/ Fungal,Pod,3,928475,0
+49,Bangalore,263333,nectr Ginger,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,315426,nectr Green Cucumber,Size,,1,928475,0
+49,Bangalore,25326,nectr cowpea beans,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,716369,nectr Sambar Onion,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,227760,nectr Broad Beans (Flat),Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,874167,nectr Onion,Defects/Brusies,,2,928475,0
+49,Bangalore,963138,nectr Robusta Banana,External Damage/Bruises,Pod,34,928475,0
+49,Bangalore,901283,nectr Coriander Leaves,Internal Rotten,Sourcing,2,928475,0
+49,Bangalore,795548,nectr Broccoli,Wrong Tagging,,1,928475,0
+49,Bangalore,408986,nectr Shevanti Mix,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,869253,nectr English Cucumber,Customer perception,,1,928475,0
+49,Bangalore,792482,nectr Curry Leaves Without Stem,External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,128584,nectr Lady's Finger,External Damage/Bruises,Pod,7,928475,0
+49,Bangalore,315766,nectr Muskmelon,External Rotten/ Fungal,Pod,2,928475,0
+49,Noida,750308,nectr Green Peas,Customer perception,,1,31063,0
+49,Bangalore,892446,nectr Royal Gala Apple Large,Customer perception,,2,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),Underweight (packing issue),WH,2,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),Color,,1,928475,0
+49,Bangalore,795548,nectr Broccoli,Size,,1,928475,0
+49,Bangalore,128584,nectr Baby Lady's Finger,External Rotten/ Fungal,Pod,2,928475,0
+49,Bangalore,390308,nectr Brown Button Mushroom,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,604095,nectr Garlic,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,746008,nectr Coconut,Internal Rotten,Sourcing,3,928475,0
+49,Bangalore,618280,nectr Lemon,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,666820,nectr Hill Garlic (Himachal),Internal Rotten,Sourcing,5,928475,0
+49,Bangalore,785496,nectr Mint Leaves,Shrivelled / Dry,WH,6,928475,0
+49,Noida 1,252106,nectr Bottle Gourd,Incorrect size (sourcing issue),Sourcing,1,95519,0
+49,Bangalore,605538,nectr Cherry Tomato,Underweight (packing issue),WH,2,928475,0
+49,Bangalore,894137,nectr Green Grapes,Wrong Tagging,,3,928475,0
+49,Delhi,680979,nectr Avocado,Internal Rotten,Sourcing,1,197693,0
+49,Bangalore,315426,nectr Green Cucumber,Shrivelled / Dry,WH,1,928475,0
+49,Noida,771699,nectr White Mushroom,Internal Rotten,Sourcing,1,31063,0
+49,Bangalore,917430,nectr Rosemary,Wrong Tagging,,1,928475,0
+49,Noida,746008,nectr Coconut,Incorrect size (sourcing issue),Sourcing,1,31063,0
+49,Bangalore,899146,nectr Green Chilli,Underweight (packing issue),WH,2,928475,0
+49,Bangalore,892446,nectr Royal Gala Apple Large,Defects/Brusies,,1,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),Wrong Tagging,,2,928475,0
+49,Bangalore,859112,nectr Pomegranate Arils,Wrong Tagging,,1,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Color,,5,928475,0
+49,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Internal Rotten,Sourcing,2,928475,0
+49,Bangalore,618280,nectr Lemon,External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Color,,1,928475,0
+49,Bangalore,315766,nectr Muskmelon,Wrong Tagging,,2,928475,0
+49,Bangalore,716369,nectr Sambar Onion,External Damage/Bruises,Pod,5,928475,0
+49,Bangalore,749522,nectr Sweet Corn,External Damage/Bruises,Pod,10,928475,0
+49,Bangalore,26690,nectr gooseberry,Defects/Brusies,,1,928475,0
+49,Bangalore,670683,nectr Mandarin Orange,Wrong Tagging,,4,928475,0
+49,Bangalore,899146,nectr Green Chilli,External Rotten/ Fungal,Pod,1,928475,0
+49,Delhi,746008,nectr Coconut,External Damage/Bruises,Pod,1,197693,0
+49,Bangalore,180860,nectr Baby Spinach,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,977152,nectr Imported Green Pear,Customer perception,,1,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,15039,nectr Tropical Amaranthus without Roots (Siru Keerai),External Rotten/ Fungal,Pod,3,928475,0
+49,Bangalore,792482,nectr Curry Leaves Without Stem,Shrivelled / Dry,WH,8,928475,0
+49,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Color,,3,928475,0
+49,Bangalore,228397,nectr Pomegranate,Wrong Tagging,,3,928475,0
+49,Bangalore,465837,nectr Baby Cabbage,Size,,1,928475,0
+49,Bangalore,795548,nectr Broccoli,Shrivelled / Dry,WH,7,928475,0
+49,Bangalore,579040,nectr Red Diamond Guava,Customer perception,,3,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,513572,nectr Potato,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,513572,nectr Potato,Shrivelled / Dry,WH,2,928475,0
+49,Delhi,670683,nectr Mandarin Orange,External Damage/Bruises,Pod,1,197693,0
+49,Delhi,750308,nectr Green Peas,External Damage/Bruises,Pod,1,197693,0
+49,Bangalore,180860,nectr Baby Spinach,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,513572,nectr Potato,Customer perception,,1,928475,0
+49,Bangalore,869253,nectr English Cucumber,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,874167,nectr Onion,Customer perception,,1,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),External Rotten/ Fungal,Pod,41,928475,0
+49,Bangalore,26690,nectr gooseberry,External Damage/Bruises,Pod,5,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),External Damage/Bruises,Pod,7,928475,0
+49,Bangalore,718001,nectr Papaya Single Serve,Size,,1,928475,0
+49,Bangalore,977152,nectr Imported Green Pear,Customer perception,,2,928475,0
+49,Bangalore,716849,nectr Snacky Cucumber,Customer perception,,1,928475,0
+49,Bangalore,252106,nectr Bottle Gourd,Customer perception,,3,928475,0
+49,Noida 1,235000,nectr Pineapple Family Size (From Kerala),Internal Rotten,Sourcing,1,95519,0
+49,Bangalore,605538,nectr Cherry Tomato,Wrong Tagging,,2,928475,0
+49,Noida 1,666820,nectr Hill Garlic (Himachal),Underweight (packing issue),WH,1,95519,0
+49,Bangalore,484588,nectr Dill Leaves,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,411236,nectr Ooty Beetroot,Customer perception,,1,928475,0
+49,Noida,746008,nectr Coconut,External Damage/Bruises,Pod,1,31063,0
+49,Bangalore,874167,nectr Onion,Underweight (packing issue),WH,2,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Internal Rotten,Sourcing,5,928475,0
+49,Bangalore,746008,nectr Coconut,External Damage/Bruises,Pod,12,928475,0
+49,Bangalore,794731,nectr Unchopped Red Tender Coconut,Wrong Tagging,,7,928475,0
+49,Bangalore,917430,nectr Rosemary,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,128584,nectr Lady's Finger,Wrong Tagging,,2,928475,0
+49,Bangalore,668703,nectr Purple Bharta Brinjal,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,818386,nectr Kateri Brinjal,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,666820,nectr Hill Garlic (Himachal),Wrong Tagging,,1,928475,0
+49,Bangalore,859112,nectr Pomegranate Arils,Customer perception,,1,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Internal Rotten,Sourcing,2,928475,0
+49,Bangalore,605920,nectr Chinese Cabbage,External Damage/Bruises,Pod,1,928475,0
+49,Noida 1,680979,nectr Avocado,Internal Rotten,Sourcing,1,95519,0
+49,Bangalore,902508,nectr Royal Gala Apple,External Damage/Bruises,Pod,14,928475,0
+49,Bangalore,14874,nectr Baby Cauliflower,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,484588,nectr Dill Leaves,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,128584,nectr Baby Lady's Finger,External Damage/Bruises,Pod,5,928475,0
+49,Bangalore,594675,nectr Papaya Family Size,Customer perception,,2,928475,0
+49,Noida 1,263333,nectr Ginger,Wrong Tagging,,1,95519,0
+49,Bangalore,263333,nectr Ginger,Internal Rotten,Sourcing,2,928475,0
+49,Bangalore,263333,nectr Ginger,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),Customer perception,,4,928475,0
+49,Noida,680979,nectr Avocado,Internal Rotten,Sourcing,2,31063,0.0001
+49,Bangalore,15023,nectr Red Amaranthus without Roots,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),External Rotten/ Fungal,Pod,2,928475,0
+49,Bangalore,749522,nectr Sweet Corn,Customer perception,,1,928475,0
+49,Bangalore,716369,nectr Sambar Onion,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,731859,nectr Red & Yellow Bell Peppers,Wrong Tagging,,1,928475,0
+49,Bangalore,180860,nectr Baby Spinach,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,Defects/Brusies,,1,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Defects/Brusies,,4,928475,0
+49,Bangalore,706761,nectr Radish,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,180860,nectr Baby Spinach,Wrong Tagging,,1,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Internal Rotten,Sourcing,8,928475,0
+49,Bangalore,794731,nectr Unchopped Red Tender Coconut,External Damage/Bruises,Pod,1,928475,0
+49,Bangalore,235000,nectr Pineapple Family Size (From Kerala),Wrong Tagging,,1,928475,0
+49,Bangalore,408986,nectr Shevanti Mix,Shrivelled / Dry,WH,9,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,Internal Rotten,Sourcing,7,928475,0
+49,Bangalore,746008,nectr Coconut,Wrong Tagging,,2,928475,0
+49,Bangalore,889975,nectr Strawberry,External Damage/Bruises,Pod,15,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Shrivelled / Dry,WH,5,928475,0
+49,Bangalore,513572,nectr Potato,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,795548,nectr Broccoli,External Rotten/ Fungal,Pod,5,928475,0
+49,Bangalore,670683,nectr Mandarin Orange,Underweight (packing issue),WH,2,928475,0
+49,Bangalore,227760,nectr Broad Beans (Flat),Wrong Tagging,,1,928475,0
+49,Bangalore,252106,nectr Bottle Gourd,Defects/Brusies,,1,928475,0
+49,Bangalore,128584,nectr Baby Lady's Finger,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,252106,nectr Bottle Gourd,External Damage/Bruises,Pod,6,928475,0
+49,Bangalore,607909,nectr Pineapple Serves Two,Color,,4,928475,0
+49,Bangalore,963138,nectr Robusta Banana,Internal Rotten,Sourcing,8,928475,0
+49,Bangalore,977152,nectr Imported Green Pear,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,746008,nectr Coconut,Size,,1,928475,0
+49,Noida 1,772302,nectr Blueberry,External Damage/Bruises,Pod,1,95519,0
+49,Bangalore,938324,nectr Indian Tomato (Nati),Defects/Brusies,,1,928475,0
+49,Bangalore,15022,nectr Green Amaranthus without Roots,Shrivelled / Dry,WH,1,928475,0
+49,Bangalore,772302,nectr Blueberry,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,26690,nectr gooseberry,Defects/Brusies,,2,928475,0
+49,Bangalore,792482,nectr Curry Leaves Without Stem,Shrivelled / Dry,WH,2,928475,0
+49,Bangalore,731859,nectr Red & Yellow Bell Peppers,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,190913,nectr Kiwi Golden,Customer perception,,1,928475,0
+49,Bangalore,903992,nectr Desi Coriander Leaves (Nati),Wrong Tagging,,2,928475,0
+49,Noida 1,973193,nectr Green Lettuce,Wrong Tagging,,1,95519,0
+49,Bangalore,263333,nectr Ginger,External Rotten/ Fungal,Pod,3,928475,0
+49,Bangalore,618280,nectr Lemon,Wrong Tagging,,2,928475,0
+49,Bangalore,755193,nectr Nendran Banana,Internal Rotten,Sourcing,1,928475,0
+49,Bangalore,892446,nectr Royal Gala Apple Large,Underweight (packing issue),WH,4,928475,0
+49,Bangalore,794731,nectr Unchopped Red Tender Coconut,Taste,,4,928475,0
+49,Bangalore,579040,nectr Red Diamond Guava,Internal Rotten,Sourcing,2,928475,0
+49,Delhi,874167,nectr Onion,Wrong Tagging,,1,197693,0
+49,Bangalore,755193,nectr Nendran Banana,Customer perception,,2,928475,0
+49,Bangalore,830255,nectr Iceberg Lettuce,Customer perception,,1,928475,0
+49,Bangalore,666820,nectr Hill Garlic (Himachal),Wrong Tagging,,6,928475,0
+49,Bangalore,14874,nectr Baby Cauliflower,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,731859,nectr Red & Yellow Bell Peppers,Underweight (packing issue),WH,2,928475,0
+49,Bangalore,830255,nectr Iceberg Lettuce,External Rotten/ Fungal,Pod,1,928475,0
+49,Bangalore,749522,nectr Sweet Corn,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,458287,nectr Sweet Lime,Customer perception,,1,928475,0
+49,Bangalore,513572,nectr Potato,Wrong Tagging,,3,928475,0
+49,Bangalore,513572,nectr Potato,External Damage/Bruises,Pod,18,928475,0
+49,Bangalore,128584,nectr Baby Lady's Finger,Wrong Tagging,,4,928475,0
+49,Bangalore,874167,nectr Onion,Wrong Tagging,,6,928475,0
+49,Bangalore,681308,nectr Parsley Curl,Underweight (packing issue),WH,1,928475,0
+49,Bangalore,465837,nectr Baby Cabbage,External Damage/Bruises,Pod,2,928475,0
+49,Delhi,235000,nectr Pineapple Family Size (From Kerala),Color,,2,197693,0
+49,Bangalore,772302,nectr Blueberry,External Damage/Bruises,Pod,2,928475,0
+49,Bangalore,889975,nectr Strawberry,Customer perception,,1,928475,0
+49,Bangalore,718001,nectr Papaya Single Serve,External Damage/Bruises,Pod,3,928475,0
+49,Bangalore,416163,nectr Lady Red Papaya (Serves Two),Wrong Tagging,,1,928475,0
