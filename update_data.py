@@ -21,6 +21,7 @@ from pathlib import Path
 # ── Config ────────────────────────────────────────────────────────────────────
 SCRIPT_DIR      = Path(__file__).parent
 CSV_SOURCE_DIR  = SCRIPT_DIR / 'RCA CSV Files'
+CSV_SOURCE_DIR_NEW = Path(r'C:\Users\selvakumar.s\Documents\Weekly IGCC csv Files\Weekly IGCC CSV')
 LOG_PATH        = SCRIPT_DIR / 'update_log.txt'
 DASHBOARD_NAME  = 'RCA Bucket Trend Dashboard'
 DASHBOARD_URL   = 'https://2018285.github.io/rca-bucket-trend-dashboard/dashboard.html'
@@ -51,6 +52,13 @@ FILE_MAP = {
         'IGCC-RCA-Appsheet Summary - Store_L1_daily.csv',
     'IGCC_IGCC-RCA-Appsheet Summary_ Spoc_L2_daily':
         'IGCC-RCA-Appsheet Summary - Spoc_L2_daily.csv',
+}
+
+# RCA bucket files now come from the new Weekly IGCC CSV folder; Appsheet files stay local.
+RCA_SOURCE_PREFIXES = {
+    'IGCC_Weekly RCA bucket sumarry_Daily-RCA-Summary',
+    'IGCC_Weekly RCA bucket sumarry_WeeklyRCA-Summary',
+    'IGCC_Weekly RCA bucket sumarry_City List',
 }
 
 # Source sheet only exports a rolling window for these; keep older dates from the
@@ -126,9 +134,12 @@ def send_alert(subject, failed_files, push_error=None):
                     border-radius:8px;border-left:4px solid #4f8ef7;">
           <b style="color:#4f8ef7;">Action Required</b>
           <ol style="margin-top:8px;color:#8892b0;padding-left:18px;line-height:1.8;">
-            <li>Place the latest exported CSV files in the
+            <li>Place the latest exported RCA bucket CSV files in
+                <code style="background:#222539;padding:2px 6px;border-radius:4px;">
+                Weekly IGCC CSV</code>
+                and the Appsheet Summary CSVs in the
                 <code style="background:#222539;padding:2px 6px;border-radius:4px;">RCA CSV Files</code>
-                folder next to this script.</li>
+                folder.</li>
             <li>Re-run <code style="background:#222539;padding:2px 6px;border-radius:4px;">
                 python update_data.py</code> to retry.</li>
           </ol>
@@ -158,14 +169,16 @@ def send_alert(subject, failed_files, push_error=None):
 
 # ── Copy latest matching file ──────────────────────────────────────────────────
 def copy_latest(prefix, dest_path):
+    source_dir = (CSV_SOURCE_DIR_NEW if prefix in RCA_SOURCE_PREFIXES
+                  else CSV_SOURCE_DIR)
     matches = sorted(
-        [f for f in CSV_SOURCE_DIR.iterdir()
+        [f for f in source_dir.iterdir()
          if f.name.startswith(prefix) and f.suffix == '.csv'],
         key=lambda f: f.name,
         reverse=True   # latest date suffix sorts last alphabetically → first after reverse
     )
     if not matches:
-        raise FileNotFoundError(f'No file found in "{CSV_SOURCE_DIR}" with prefix: {prefix}')
+        raise FileNotFoundError(f'No file found in "{source_dir}" with prefix: {prefix}')
     src = matches[0]
     log.info('  Source: %s', src.name)
     date_col = MERGE_HISTORY.get(dest_path.name)
@@ -276,6 +289,9 @@ def main():
 
     if not CSV_SOURCE_DIR.exists():
         log.error('Source folder not found: %s', CSV_SOURCE_DIR)
+        sys.exit(1)
+    if not CSV_SOURCE_DIR_NEW.exists():
+        log.error('Source folder not found: %s', CSV_SOURCE_DIR_NEW)
         sys.exit(1)
 
     updated      = []
