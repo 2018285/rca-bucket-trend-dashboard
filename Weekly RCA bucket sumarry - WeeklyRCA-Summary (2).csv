@@ -1,4 +1,2002 @@
 Unique ID,WEEK,CITY,ITEM_CODE_NEW,ITEM_NAME,Total IGCC,Unique Order Numbers,Reason Summary
+51-Kolkata-1007,51,Kolkata,1007,Yelakki Banana,2,32073,External Natural Bruises (2.00)
+51-Chandigarh-6331,51,Chandigarh,6331,Fenugreek,1,8615,Wrong Tagging (1.00)
+51-Noida 1-1005,51,Noida 1,1005,Robusta Banana,10,24409,"External Damage/Bruises (5.00), Raw (3.00), Wrong Tagging (1.00), External Natural Bruises (1.00)"
+51-Gurgaon-5450,51,Gurgaon,5450,Custard Apple,2,55331,External Damage/Bruises (2.00)
+51-Delhi-3059,51,Delhi,3059,Mustard Leaves,11,52654,"Shrivelled / Dry (8.00), External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Chennai-11565,51,Chennai,11565,Baby Banana,7,132555,"External Damage/Bruises (5.00), Customer perception / Wrong claim (1.00), Wrong Tagging (1.00)"
+51-Bangalore-1296,51,Bangalore,1296,Tender Coconut,22,268412,"External Damage/Bruises (15.00), Taste / water content (3.00), Customer perception / Wrong claim (2.00), Wrong Tagging (1.00), External Rotten/ Fungal (1.00)"
+51-Bangalore-206423,51,Bangalore,206423,Ridge Gourd,2,268412,"External Damage/Bruises (1.00), Underweight (packing issue) (1.00)"
+51-Lucknow-3060,51,Lucknow,3060,Premium Kinnaur Apple,1,6523,Underweight (packing issue) (1.00)
+51-Thrissur-1092,51,Thrissur,1092,Mint Leaves,1,16071,External Damage/Bruises (1.00)
+51-Kanchipuram-240205,51,Kanchipuram,240205,Green Grapes Sonaka (Seedless),1,4121,Wrong Tagging (1.00)
+51-Trichy-1121,51,Trichy,1121,Spinach,1,5411,External Damage/Bruises (1.00)
+51-Bangalore-17052,51,Bangalore,17052,Mango Lalbagh Sindhura (Small),4,268412,"External Damage/Bruises (3.00), Internal Rotten (1.00)"
+51-Hyderabad-1016,51,Hyderabad,1016,Bottle Gourd,6,153510,"Underweight (packing issue) (3.00), Overripe (2.00), External Damage/Bruises (1.00)"
+51-Manipal-736728,51,Manipal,736728,Bobby Muskmelon (White Flesh),1,3782,External Damage/Bruises (1.00)
+51-Kolkata-3056,51,Kolkata,3056,Red Carrot,3,32073,"Wrong Tagging (1.00), External Rotten/ Fungal (1.00), External Damage/Bruises (1.00)"
+51-Mumbai-2168,51,Mumbai,2168,Premium Kinnow Orange,3,170780,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Bangalore-1290,51,Bangalore,1290,Daily Apple,1,268412,External Damage/Bruises (1.00)
+51-Bangalore-1025,51,Bangalore,1025,Broccoli,8,268412,"External Rotten/ Fungal (6.00), Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Delhi-3902,51,Delhi,3902,Round Gourd,1,52654,External Damage/Bruises (1.00)
+51-Bangalore-9541,51,Bangalore,9541,Orange Marigold Flowers,2,268412,"Shrivelled / Dry (1.00), Underweight (packing issue) (1.00)"
+51-Chennai-1005,51,Chennai,1005,Robusta Banana,19,132555,"External Damage/Bruises (10.00), External Natural Bruises (4.00), Internal Rotten (3.00), Wrong Tagging (1.00), Raw (1.00)"
+51-Kottayam-1131,51,Kottayam,1131,Kiran Watermelon,1,1821,Internal Rotten (1.00)
+51-Hyderabad-5932,51,Hyderabad,5932,Apple Ber,3,153510,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Ongole-1092,51,Ongole,1092,Mint Leaves,1,,External Damage/Bruises (1.00)
+51-Gurgaon-8689,51,Gurgaon,8689,Hybrid Tomato,4,55331,"External Damage/Bruises (3.00), Wrong Tagging (1.00)"
+51-Vizag-5450,51,Vizag,5450,Custard Apple,1,7207,Customer perception / Wrong claim (1.00)
+51-Pune-1062,51,Pune,1062,Dill Leaves,1,85416,External Damage/Bruises (1.00)
+51-Hyderabad-20422,51,Hyderabad,20422,Daily Apple,7,153510,"External Damage/Bruises (4.00), Shrivelled / Dry (1.00), External Rotten/ Fungal (1.00), Wrong Tagging (1.00)"
+51-Kochi-11565,51,Kochi,11565,Baby Banana,5,43653,"External Damage/Bruises (3.00), Raw (1.00), Internal Rotten (1.00)"
+51-Kochi-1007,51,Kochi,1007,Yelakki Banana,8,43653,"External Damage/Bruises (3.00), Raw (2.00), Wrong Tagging (2.00), Internal Rotten (1.00)"
+51-Kottayam-1068,51,Kottayam,1068,Sweet Corn,1,1821,Shrivelled / Dry (1.00)
+51-Chennai-1288,51,Chennai,1288,Spring Onion,2,132555,"Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Patna-1284,51,Patna,1284,Indian Tomato,2,3819,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Vizag-16377,51,Vizag,16377,Sweet Lime,1,7207,Internal Rotten (1.00)
+51-Chennai-1041,51,Chennai,1041,Green Chilli,4,132555,"External Damage/Bruises (3.00), Overripe (1.00)"
+51-Kolkata-8532,51,Kolkata,8532,Chandramukhi Potato,2,32073,Wrong Tagging (2.00)
+51-Anantapur-1101,51,Anantapur,1101,Papaya,1,,Underweight (packing issue) (1.00)
+51-Mumbai-240205,51,Mumbai,240205,Green Grapes Sonaka (Seedless),5,170780,"External Damage/Bruises (3.00), Customer perception / Wrong claim (1.00), Taste / water content (1.00)"
+51-Mumbai-4363,51,Mumbai,4363,Valencia Orange,1,170780,External Damage/Bruises (1.00)
+51-Bangalore-484588,51,Bangalore,484588,nectr Dill Leaves,1,268412,Wrong Tagging (1.00)
+51-Indore-8689,51,Indore,8689,Hybrid Tomato,4,6809,"Shrivelled / Dry (2.00), Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-6126,51,Bangalore,6126,Pluckk Mixed Sprouts,1,268412,Wrong Tagging (1.00)
+51-Bangalore-357325,51,Bangalore,357325,Small Tender Coconut,4,268412,"External Damage/Bruises (2.00), Wrong Tagging (1.00), External Rotten/ Fungal (1.00)"
+51-Tirupati-1131,51,Tirupati,1131,Kiran Watermelon,3,5945,"External Natural Bruises (1.00), Customer perception / Wrong claim (1.00), External Rotten/ Fungal (1.00)"
+51-Patna-3056,51,Patna,3056,Red Carrot,2,3819,"External Rotten/ Fungal (1.00), Shrivelled / Dry (1.00)"
+51-Bangalore-315766,51,Bangalore,315766,nectr Muskmelon,4,268412,"External Damage/Bruises (2.00), Taste / water content (1.00), Internal Rotten (1.00)"
+51-Gurgaon-639210,51,Gurgaon,639210,Avocado Mini Gems,2,55331,"External Damage/Bruises (1.00), Raw (1.00)"
+51-Gurgaon-3056,51,Gurgaon,3056,Red Carrot,3,55331,"Shrivelled / Dry (2.00), External Damage/Bruises (1.00)"
+51-Dindigul-5795,51,Dindigul,5795,Banana Stem,1,,External Damage/Bruises (1.00)
+51-Pune-1095,51,Pune,1095,Button Mushroom,5,85416,"External Damage/Bruises (3.00), Wrong Tagging (2.00)"
+51-Bangalore-894137,51,Bangalore,894137,nectr Green Grapes,6,268412,"External Damage/Bruises (5.00), Wrong Tagging (1.00)"
+51-Raipur-1069,51,Raipur,1069,Garlic Peeled,1,2410,Internal Rotten (1.00)
+51-Vijayawada-11817,51,Vijayawada,11817,Longan,5,8590,"External Damage/Bruises (2.00), Wrong Tagging (2.00), Taste / water content (1.00)"
+51-Mumbai-1027,51,Mumbai,1027,Green Capsicum,3,170780,"Wrong Tagging (2.00), External Damage/Bruises (1.00)"
+51-Kochi-4601,51,Kochi,4601,Ooty Carrot (Carrot),4,43653,"External Damage/Bruises (2.00), Underweight (packing issue) (1.00), Shrivelled / Dry (1.00)"
+51-Pune-240205,51,Pune,240205,Green Grapes Sonaka (Seedless),8,85416,"Taste / water content (5.00), Wrong Tagging (1.00), Underweight (packing issue) (1.00), External Damage/Bruises (1.00)"
+51-Vizag-4599,51,Vizag,4599,Lady's Finger,1,7207,External Natural Bruises (1.00)
+51-Noida 1-8707,51,Noida 1,8707,Small Coconut,1,24409,External Damage/Bruises (1.00)
+51-Chennai-1026,51,Chennai,1026,Cabbage,6,132555,"Wrong Tagging (3.00), External Damage/Bruises (3.00)"
+51-Gurgaon-9125,51,Gurgaon,9125,Garlic,1,55331,External Damage/Bruises (1.00)
+51-Karimnagar-45306,51,Karimnagar,45306,Daily Pomegranate,1,1980,Internal Rotten (1.00)
+51-Chennai-19027,51,Chennai,19027,Green Cucumber,8,132555,"External Damage/Bruises (4.00), Internal Rotten (1.00), Wrong Tagging (1.00), Shrivelled / Dry (1.00), External Natural Bruises (1.00)"
+51-Hyderabad-1296,51,Hyderabad,1296,Tender Coconut,18,153510,"Customer perception / Wrong claim (7.00), Taste / water content (4.00), External Damage/Bruises (3.00), Wrong Tagging (2.00), External Natural Bruises (1.00), External Rotten/ Fungal (1.00)"
+51-Meerut-11229,51,Meerut,11229,Crunchy Shimla Apple Large,1,2549,Wrong Tagging (1.00)
+51-Nagpur-5456,51,Nagpur,5456,Lettuce Green,1,5313,External Damage/Bruises (1.00)
+51-Tirupur-2613,51,Tirupur,2613,Strawberry,1,3662,External Damage/Bruises (1.00)
+51-Ahmedabad-1009,51,Ahmedabad,1009,Cluster Beans - Gawar Phali,1,17780,Wrong Tagging (1.00)
+51-Hyderabad-7471,51,Hyderabad,7471,Ooty Potato Large,2,153510,"External Natural Bruises (1.00), External Damage/Bruises (1.00)"
+51-Aurangabad-14589,51,Aurangabad,14589,Sun Gold Kiwi,1,568,Internal Rotten (1.00)
+51-Mysore-1092,51,Mysore,1092,Mint Leaves,1,14557,Shrivelled / Dry (1.00)
+51-Warangal-11565,51,Warangal,11565,Baby Banana,1,6372,External Damage/Bruises (1.00)
+51-Surat-1131,51,Surat,1131,Kiran Watermelon,2,4840,"Internal Rotten (1.00), Raw (1.00)"
+51-Indore-38914,51,Indore,38914,Baby Bottle Gourd,1,6809,External Natural Bruises (1.00)
+51-Mumbai-1294,51,Mumbai,1294,Gooseberry,2,170780,"Wrong Tagging (1.00), External Natural Bruises (1.00)"
+51-Bhubaneswar-1121,51,Bhubaneswar,1121,Spinach,2,17085,Shrivelled / Dry (2.00)
+51-Mumbai-20763,51,Mumbai,20763,Small Bitter Gourd,3,170780,"Overripe (2.00), External Damage/Bruises (1.00)"
+51-Warangal-1036,51,Warangal,1036,Carrot,1,6372,External Damage/Bruises (1.00)
+51-Chennai-2116,51,Chennai,2116,Onion,6,132555,"External Damage/Bruises (4.00), Wrong Tagging (1.00), Customer perception / Wrong claim (1.00)"
+51-Chennai-240205,51,Chennai,240205,Green Grapes Sonaka (Seedless),10,132555,"External Damage/Bruises (7.00), Underweight (packing issue) (1.00), External Rotten/ Fungal (1.00), Wrong Tagging (1.00)"
+51-Gurgaon-1296,51,Gurgaon,1296,Tender Coconut,11,55331,"External Damage/Bruises (4.00), Taste / water content (3.00), Customer perception / Wrong claim (2.00), Wrong Tagging (1.00), External Rotten/ Fungal (1.00)"
+51-Gurgaon-3795,51,Gurgaon,3795,Ginger,3,55331,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Chennai-1083,51,Chennai,1083,Green Kiwi,1,132555,Raw (1.00)
+51-Bangalore-446953,51,Bangalore,446953,nectr Pineapple Single serve,2,268412,"Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Kollam-1108,51,Kollam,1108,Potato,2,6117,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Bangalore-7433,51,Bangalore,7433,Imported Avocado - Tanzania,7,268412,"Overripe (4.00), Internal Rotten (2.00), Raw (1.00)"
+51-Vizag-1108,51,Vizag,1108,Potato,1,7207,External Rotten/ Fungal (1.00)
+51-Chennai-7433,51,Chennai,7433,Imported Avocado - Tanzania,5,132555,"Internal Rotten (2.00), Overripe (1.00), Raw (1.00), Wrong Tagging (1.00)"
+51-Pune-1131,51,Pune,1131,Kiran Watermelon,2,85416,"Internal Rotten (1.00), Raw (1.00)"
+51-Aligarh-8689,51,Aligarh,8689,Hybrid Tomato,1,643,External Damage/Bruises (1.00)
+51-Chennai-63716,51,Chennai,63716,Capsicum Tricolour,4,132555,"External Damage/Bruises (3.00), External Rotten/ Fungal (1.00)"
+51-Jaipur-4601,51,Jaipur,4601,Ooty Carrot (Carrot),2,15965,External Damage/Bruises (2.00)
+51-Kolkata-1055,51,Kolkata,1055,Cucumber (Kheera),2,32073,"Shrivelled / Dry (1.00), External Rotten/ Fungal (1.00)"
+51-Gurgaon-8533,51,Gurgaon,8533,Red Potato,1,55331,External Damage/Bruises (1.00)
+51-Ranchi-4597,51,Ranchi,4597,Coccinia,1,2676,External Damage/Bruises (1.00)
+51-Mumbai-221834,51,Mumbai,221834,Organically Grown Apple by Zama,1,170780,External Damage/Bruises (1.00)
+51-Gurgaon-1101,51,Gurgaon,1101,Papaya,2,55331,"External Damage/Bruises (1.00), Raw (1.00)"
+51-Cuddalore-1108,51,Cuddalore,1108,Potato,1,,External Damage/Bruises (1.00)
+51-Hyderabad-2970,51,Hyderabad,2970,Imported Plum,1,153510,Wrong Tagging (1.00)
+51-Thiruvananthapuram-2609,51,Thiruvananthapuram,2609,Cowpea Beans,2,19402,"External Damage/Bruises (1.00), Overripe (1.00)"
+51-Bangalore-579040,51,Bangalore,579040,nectr Red Diamond Guava,3,268412,"Raw (1.00), External Damage/Bruises (1.00), Customer perception / Wrong claim (1.00)"
+51-Ludhiana-1083,51,Ludhiana,1083,Green Kiwi,1,1551,External Damage/Bruises (1.00)
+51-Mumbai-1016,51,Mumbai,1016,Bottle Gourd,1,170780,Shrivelled / Dry (1.00)
+51-Delhi-7433,51,Delhi,7433,Imported Avocado - Tanzania,8,52654,"Raw (5.00), Internal Rotten (3.00)"
+51-Central Goa-6331,51,Central Goa,6331,Fenugreek,1,25003,Wrong Tagging (1.00)
+51-Hyderabad-990,51,Hyderabad,990,Green Amaranthus,7,153510,"Shrivelled / Dry (4.00), External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Chennai-1007,51,Chennai,1007,Yelakki Banana,11,132555,"External Damage/Bruises (6.00), External Natural Bruises (2.00), External Rotten/ Fungal (1.00), Raw (1.00), Wrong Tagging (1.00)"
+51-Mumbai-1131,51,Mumbai,1131,Kiran Watermelon,2,170780,"Internal Rotten (1.00), Customer perception / Wrong claim (1.00)"
+51-Hyderabad-11565,51,Hyderabad,11565,Baby Banana,9,153510,"External Damage/Bruises (4.00), Internal Rotten (3.00), External Natural Bruises (1.00), Wrong Tagging (1.00)"
+51-Hyderabad-1051,51,Hyderabad,1051,Coriander Leaves,7,153510,"Wrong Tagging (4.00), External Damage/Bruises (1.00), Shrivelled / Dry (1.00), Underweight (packing issue) (1.00)"
+51-Mumbai-3506,51,Mumbai,3506,Sponge Gourd,2,170780,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Hyderabad-11054,51,Hyderabad,11054,Bel Patta (Bilva Patra),4,153510,"External Damage/Bruises (3.00), Shrivelled / Dry (1.00)"
+51-Mumbai-1005,51,Mumbai,1005,Robusta Banana,10,170780,"External Damage/Bruises (8.00), Internal Rotten (2.00)"
+51-Bangalore-1131,51,Bangalore,1131,Kiran Watermelon,14,268412,"Internal Rotten (7.00), Wrong Tagging (3.00), External Damage/Bruises (2.00), Raw (1.00), Customer perception / Wrong claim (1.00)"
+51-Hyderabad-8689,51,Hyderabad,8689,Hybrid Tomato,2,153510,"External Damage/Bruises (1.00), External Natural Bruises (1.00)"
+51-Hyderabad-5132,51,Hyderabad,5132,Curry Leaves,2,153510,External Damage/Bruises (2.00)
+51-Jaipur-5932,51,Jaipur,5932,Apple Ber,1,15965,External Damage/Bruises (1.00)
+51-Delhi-1016,51,Delhi,1016,Bottle Gourd,1,52654,External Rotten/ Fungal (1.00)
+51-Chennai-2168,51,Chennai,2168,Premium Kinnow Orange,2,132555,"Wrong Tagging (1.00), Customer perception / Wrong claim (1.00)"
+51-Chennai-15038,51,Chennai,15038,Drumstick Leaves (Moringa),7,132555,"External Damage/Bruises (5.00), Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Hyderabad-505307,51,Hyderabad,505307,Daily Kinnow Orange,14,153510,"External Damage/Bruises (8.00), External Natural Bruises (2.00), Wrong Tagging (2.00), Customer perception / Wrong claim (1.00), Taste / water content (1.00)"
+51-Thiruvananthapuram-5733,51,Thiruvananthapuram,5733,Premium Thai Guava,1,19402,External Natural Bruises (1.00)
+51-Delhi-5733,51,Delhi,5733,Premium Thai Guava,3,52654,"External Damage/Bruises (2.00), External Natural Bruises (1.00)"
+51-Coimbatore-4601,51,Coimbatore,4601,Ooty Carrot (Carrot),1,22409,Underweight (packing issue) (1.00)
+51-Bangalore-883490,51,Bangalore,883490,nectr Haricot Beans,2,268412,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Mumbai-6331,51,Mumbai,6331,Fenugreek,6,170780,"Wrong Tagging (3.00), External Damage/Bruises (2.00), Shrivelled / Dry (1.00)"
+51-Mumbai-27568,51,Mumbai,27568,Shevanti Flower Mix,3,170780,"Shrivelled / Dry (2.00), Wrong Tagging (1.00)"
+51-Bangalore-1288,51,Bangalore,1288,Spring Onion,4,268412,"Shrivelled / Dry (3.00), External Damage/Bruises (1.00)"
+51-Gurgaon-2116,51,Gurgaon,2116,Onion,1,55331,Wrong Tagging (1.00)
+51-Vijayawada-7433,51,Vijayawada,7433,Imported Avocado - Tanzania,1,8590,Raw (1.00)
+51-Pondicherry-5795,51,Pondicherry,5795,Banana Stem,1,12369,External Damage/Bruises (1.00)
+51-Bangalore-2168,51,Bangalore,2168,Premium Kinnow Orange,5,268412,"External Damage/Bruises (3.00), Taste / water content (1.00), Wrong Tagging (1.00)"
+51-Kochi-1005,51,Kochi,1005,Robusta Banana,12,43653,"External Damage/Bruises (9.00), Raw (2.00), Internal Rotten (1.00)"
+51-Gurgaon-11565,51,Gurgaon,11565,Baby Banana,5,55331,"External Damage/Bruises (3.00), Wrong Tagging (1.00), Internal Rotten (1.00)"
+51-Chennai-8707,51,Chennai,8707,Small Coconut,7,132555,"External Damage/Bruises (4.00), Internal Rotten (3.00)"
+51-Madurai-1025,51,Madurai,1025,Broccoli,1,6693,External Damage/Bruises (1.00)
+51-Thiruvananthapuram-5932,51,Thiruvananthapuram,5932,Apple Ber,1,19402,Overripe (1.00)
+51-Chennai-197437,51,Chennai,197437,Karpooravalli Banana,2,132555,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Delhi-8533,51,Delhi,8533,Red Potato,1,52654,External Rotten/ Fungal (1.00)
+51-Bangalore-618280,51,Bangalore,618280,nectr Lemon,1,268412,External Damage/Bruises (1.00)
+51-Cuttack-4517,51,Cuttack,4517,Green Peas (Matar),1,2192,Shrivelled / Dry (1.00)
+51-Coimbatore-1108,51,Coimbatore,1108,Potato,3,22409,"External Rotten/ Fungal (1.00), External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Karur-7044,51,Karur,7044,Peeled Sambhar Onion,1,,Internal Rotten (1.00)
+51-Hyderabad-831537,51,Hyderabad,831537,Sam Agri Peeled Pomegranate,3,153510,"Taste / water content (1.00), External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Bangalore-1121,51,Bangalore,1121,Spinach,35,268412,"Shrivelled / Dry (22.00), External Damage/Bruises (8.00), Wrong Tagging (4.00), Underweight (packing issue) (1.00)"
+51-Bangalore-3795,51,Bangalore,3795,Ginger,2,268412,"Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Manipal-1284,51,Manipal,1284,Indian Tomato,1,3782,External Damage/Bruises (1.00)
+51-Pune-5733,51,Pune,5733,Premium Thai Guava,10,85416,"External Damage/Bruises (4.00), Raw (3.00), External Natural Bruises (2.00), Internal Rotten (1.00)"
+51-Chennai-38914,51,Chennai,38914,Baby Bottle Gourd,1,132555,External Damage/Bruises (1.00)
+51-Bangalore-45306,51,Bangalore,45306,Daily Pomegranate,8,268412,"Internal Rotten (2.00), External Damage/Bruises (2.00), Wrong Tagging (2.00), External Natural Bruises (1.00), Customer perception / Wrong claim (1.00)"
+51-Vizag-990,51,Vizag,990,Green Amaranthus,1,7207,Wrong Tagging (1.00)
+51-Guwahati-1068,51,Guwahati,1068,Sweet Corn,1,2629,Wrong Tagging (1.00)
+51-Chennai-1296,51,Chennai,1296,Tender Coconut,15,132555,"External Damage/Bruises (7.00), Taste / water content (5.00), Wrong Tagging (1.00), Customer perception / Wrong claim (1.00), External Rotten/ Fungal (1.00)"
+51-Pune-8689,51,Pune,8689,Hybrid Tomato,5,85416,External Damage/Bruises (5.00)
+51-Mumbai-1101,51,Mumbai,1101,Papaya,7,170780,"Raw (4.00), Wrong Tagging (2.00), Internal Rotten (1.00)"
+51-Tumakuru-52733,51,Tumakuru,52733,Flower Mix,1,3717,Shrivelled / Dry (1.00)
+51-Raipur-1121,51,Raipur,1121,Spinach,1,2410,External Damage/Bruises (1.00)
+51-Ahmedabad-358397,51,Ahmedabad,358397,Halwa Red Carrot,2,17780,Shrivelled / Dry (2.00)
+51-Chennai-993,51,Chennai,993,Red Amaranthus,1,132555,External Damage/Bruises (1.00)
+51-Ahmedabad-1051,51,Ahmedabad,1051,Coriander Leaves,1,17780,Wrong Tagging (1.00)
+51-Thiruvananthapuram-6483,51,Thiruvananthapuram,6483,Mandarin Orange,1,19402,External Damage/Bruises (1.00)
+51-Ahmedabad-15033,51,Ahmedabad,15033,Raw Turmeric,1,17780,Wrong Tagging (1.00)
+51-Mumbai-7479,51,Mumbai,7479,Figs,2,170780,External Damage/Bruises (2.00)
+51-Mumbai-6126,51,Mumbai,6126,Pluckk Mixed Sprouts,1,170780,External Damage/Bruises (1.00)
+51-Chennai-604095,51,Chennai,604095,nectr Garlic,2,132555,"Wrong Tagging (1.00), Internal Rotten (1.00)"
+51-Pune-3796,51,Pune,3796,Lemon,4,85416,"Overripe (3.00), Raw (1.00)"
+51-Noida 1-11565,51,Noida 1,11565,Baby Banana,7,24409,"Raw (4.00), Wrong Tagging (2.00), External Damage/Bruises (1.00)"
+51-Surat-7433,51,Surat,7433,Imported Avocado - Tanzania,2,4840,"Overripe (1.00), Raw (1.00)"
+51-Pune-1133,51,Pune,1133,Green Zucchini,1,85416,Underweight (packing issue) (1.00)
+51-Gurgaon-7433,51,Gurgaon,7433,Imported Avocado - Tanzania,9,55331,"Raw (6.00), Internal Rotten (2.00), Overripe (1.00)"
+51-Hyderabad-7043,51,Hyderabad,7043,Brinjal Nagpur,2,153510,External Damage/Bruises (2.00)
+51-Chennai-4599,51,Chennai,4599,Lady's Finger,1,132555,Wrong Tagging (1.00)
+51-Vellore-5933,51,Vellore,5933,Basil,1,5553,External Damage/Bruises (1.00)
+51-Vijayawada-2116,51,Vijayawada,2116,Onion,2,8590,External Damage/Bruises (2.00)
+51-Delhi-1108,51,Delhi,1108,Potato,6,52654,"External Damage/Bruises (3.00), Wrong Tagging (2.00), Underweight (packing issue) (1.00)"
+51-Coimbatore-1025,51,Coimbatore,1025,Broccoli,1,22409,Wrong Tagging (1.00)
+51-Silchar-175981,51,Silchar,175981,Minimeal Onion,1,930,External Rotten/ Fungal (1.00)
+51-Vellore-15043,51,Vellore,15043,Brahmi Leaves (Vallarai Keerai),1,5553,External Damage/Bruises (1.00)
+51-Hyderabad-1026,51,Hyderabad,1026,Cabbage,2,153510,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-4517,51,Bangalore,4517,Green Peas (Matar),16,268412,"External Damage/Bruises (12.00), Wrong Tagging (3.00), Underweight (packing issue) (1.00)"
+51-Hyderabad-1128,51,Hyderabad,1128,Sweet Potato,3,153510,"Shrivelled / Dry (1.00), External Damage/Bruises (1.00), Underweight (packing issue) (1.00)"
+51-Gurgaon-1116,51,Gurgaon,1116,Semi ripe Chikoo,1,55331,External Damage/Bruises (1.00)
+51-Delhi-8689,51,Delhi,8689,Hybrid Tomato,2,52654,"External Damage/Bruises (1.00), Raw (1.00)"
+51-Tirupur-32330,51,Tirupur,32330,Ooty Baby Carrot,2,3662,"External Damage/Bruises (1.00), Underweight (packing issue) (1.00)"
+51-Thiruvananthapuram-11817,51,Thiruvananthapuram,11817,Longan,1,19402,Underweight (packing issue) (1.00)
+51-Noida 1-831537,51,Noida 1,831537,Sam Agri Peeled Pomegranate,1,24409,Internal Rotten (1.00)
+51-Bangalore-874167,51,Bangalore,874167,nectr Onion,3,268412,"Customer perception / Wrong claim (2.00), External Damage/Bruises (1.00)"
+51-Delhi-85194,51,Delhi,85194,Robusta Banana (Perfectly Ripened),2,52654,Raw (2.00)
+51-Hyderabad-3508,51,Hyderabad,3508,Kiran Watermelon,1,153510,Taste / water content (1.00)
+51-Hyderabad-1092,51,Hyderabad,1092,Mint Leaves,9,153510,"Shrivelled / Dry (7.00), Wrong Tagging (2.00)"
+51-Mangaluru-1036,51,Mangaluru,1036,Carrot,1,3646,Shrivelled / Dry (1.00)
+51-Bangalore-854514,51,Bangalore,854514,English Cucumber - Protected Cultivation,5,268412,"External Damage/Bruises (3.00), Shrivelled / Dry (1.00), Customer perception / Wrong claim (1.00)"
+51-Chennai-1056,51,Chennai,1056,Madras Cucumber,2,132555,"External Natural Bruises (1.00), Overripe (1.00)"
+51-Bangalore-11558,51,Bangalore,11558,Indian Blueberries,2,268412,External Damage/Bruises (2.00)
+51-Bangalore-3361,51,Bangalore,3361,Raw Totapuri Mango,2,268412,"External Damage/Bruises (1.00), Overripe (1.00)"
+51-Noida-1068,51,Noida,1068,Sweet Corn,1,8272,External Damage/Bruises (1.00)
+51-Hyderabad-3796,51,Hyderabad,3796,Lemon,2,153510,"External Damage/Bruises (1.00), Raw (1.00)"
+51-Bangalore-9497,51,Bangalore,9497,Yellow Shevanti Flowers,2,268412,Shrivelled / Dry (2.00)
+51-Bangalore-235000,51,Bangalore,235000,nectr Pineapple Family Size (From Kerala),3,268412,Internal Rotten (3.00)
+51-Bangalore-26727,51,Bangalore,26727,Muscat Green Grapes,2,268412,External Damage/Bruises (2.00)
+51-Bangalore-240205,51,Bangalore,240205,Green Grapes Sonaka (Seedless),8,268412,"External Damage/Bruises (7.00), Wrong Tagging (1.00)"
+51-Gurgaon-38914,51,Gurgaon,38914,Baby Bottle Gourd,3,55331,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00), Internal Rotten (1.00)"
+51-Delhi-14877,51,Delhi,14877,Small Cauliflower,1,52654,Underweight (packing issue) (1.00)
+51-Kochi-1092,51,Kochi,1092,Mint Leaves,2,43653,Shrivelled / Dry (2.00)
+51-Surat-5449,51,Surat,5449,Cherry Tomato,1,4840,External Damage/Bruises (1.00)
+51-Mumbai-255541,51,Mumbai,255541,Unripe Imported Avocado,1,170780,Overripe (1.00)
+51-Ongole-9497,51,Ongole,9497,Yellow Shevanti Flowers,1,,External Damage/Bruises (1.00)
+51-Kozhikode-7458,51,Kozhikode,7458,Red Banana,1,7079,Internal Rotten (1.00)
+51-Nagercoil-897435,51,Nagercoil,897435,Dilkush Grapes,1,2145,Wrong Tagging (1.00)
+51-Mumbai-15352,51,Mumbai,15352,Local Beans (Averekai),1,170780,External Damage/Bruises (1.00)
+51-Tirupati-8535,51,Tirupati,8535,Ash Gourd (Whole),1,5945,External Damage/Bruises (1.00)
+51-Varanasi-10901,51,Varanasi,10901,New Potato,1,497,External Damage/Bruises (1.00)
+51-Mumbai-1133,51,Mumbai,1133,Green Zucchini,2,170780,"Internal Rotten (1.00), Customer perception / Wrong claim (1.00)"
+51-Tirupur-5339,51,Tirupur,5339,Peeled Pineapple (Whole),1,3662,Internal Rotten (1.00)
+51-Bhubaneswar-1095,51,Bhubaneswar,1095,Button Mushroom,1,17085,External Damage/Bruises (1.00)
+51-Dehradun-1082,51,Dehradun,1082,Guava Indian,1,4661,Overripe (1.00)
+51-Bangalore-14874,51,Bangalore,14874,nectr Baby Cauliflower,1,268412,Underweight (packing issue) (1.00)
+51-Kochi-8689,51,Kochi,8689,Hybrid Tomato,2,43653,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Pune-6483,51,Pune,6483,Mandarin Orange,1,85416,Underweight (packing issue) (1.00)
+51-Mumbai-993,51,Mumbai,993,Red Amaranthus,1,170780,Wrong Tagging (1.00)
+51-Mangaluru-3967,51,Mangaluru,3967,Purple Bharta Brinjal,2,3646,"Wrong Tagging (1.00), External Natural Bruises (1.00)"
+51-Thiruvallur-5795,51,Thiruvallur,5795,Banana Stem,1,2319,External Damage/Bruises (1.00)
+51-Bangalore-228397,51,Bangalore,228397,nectr Pomegranate,2,268412,"Internal Rotten (1.00), Customer perception / Wrong claim (1.00)"
+51-Karaikkudi-32330,51,Karaikkudi,32330,Ooty Baby Carrot,1,,Underweight (packing issue) (1.00)
+51-Bhubaneswar-1100,51,Bhubaneswar,1100,Nagpur Orange,3,17085,"External Damage/Bruises (2.00), Shrivelled / Dry (1.00)"
+51-Bangalore-11054,51,Bangalore,11054,Bel Patta (Bilva Patra),1,268412,Shrivelled / Dry (1.00)
+51-Coimbatore-1068,51,Coimbatore,1068,Sweet Corn,2,22409,"Shrivelled / Dry (1.00), Customer perception / Wrong claim (1.00)"
+51-Kochi-7477,51,Kochi,7477,Tapioca,4,43653,"Internal Rotten (3.00), Wrong Tagging (1.00)"
+51-Jaipur-3943,51,Jaipur,3943,Sambar Onion,1,15965,External Damage/Bruises (1.00)
+51-Bangalore-3796,51,Bangalore,3796,Lemon,4,268412,"External Damage/Bruises (2.00), Raw (1.00), Wrong Tagging (1.00)"
+51-Coimbatore-1092,51,Coimbatore,1092,Mint Leaves,1,22409,External Damage/Bruises (1.00)
+51-Bangalore-8707,51,Bangalore,8707,Small Coconut,7,268412,"Internal Rotten (4.00), External Damage/Bruises (2.00), Customer perception / Wrong claim (1.00)"
+51-Hyderabad-1007,51,Hyderabad,1007,Yelakki Banana,3,153510,"Wrong Tagging (1.00), Damage in transit (1.00), External Natural Bruises (1.00)"
+51-Chennai-7458,51,Chennai,7458,Red Banana,5,132555,"External Damage/Bruises (2.00), External Natural Bruises (2.00), Raw (1.00)"
+51-Chennai-1108,51,Chennai,1108,Potato,27,132555,"External Damage/Bruises (21.00), Wrong Tagging (2.00), Shrivelled / Dry (2.00), External Rotten/ Fungal (1.00), Internal Rotten (1.00)"
+51-Warangal-8707,51,Warangal,8707,Small Coconut,1,6372,Internal Rotten (1.00)
+51-Bangalore-1037,51,Bangalore,1037,Cauliflower,20,268412,"External Damage/Bruises (15.00), Underweight (packing issue) (3.00), Wrong Tagging (1.00), Customer perception / Wrong claim (1.00)"
+51-Gurgaon-8962,51,Gurgaon,8962,Robusta Banana Mini Pack,9,55331,"Raw (7.00), Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Chennai-1013,51,Chennai,1013,Beetroot,5,132555,"Shrivelled / Dry (2.00), Wrong Tagging (2.00), External Damage/Bruises (1.00)"
+51-Bangalore-126272,51,Bangalore,126272,Pluckk Hybrid Tomato,1,268412,External Damage/Bruises (1.00)
+51-Ahmedabad-11485,51,Ahmedabad,11485,Persimmon,3,17780,"External Natural Bruises (2.00), External Damage/Bruises (1.00)"
+51-Surat-1069,51,Surat,1069,Garlic Peeled,1,4840,Internal Rotten (1.00)
+51-Gwalior-1041,51,Gwalior,1041,Green Chilli,1,725,External Damage/Bruises (1.00)
+51-Chennai-8687,51,Chennai,8687,Pointed Gourd,2,132555,"Overripe (1.00), Shrivelled / Dry (1.00)"
+51-Noida 1-8689,51,Noida 1,8689,Hybrid Tomato,1,24409,External Damage/Bruises (1.00)
+51-Gurgaon-146399,51,Gurgaon,146399,nectr Cauliflower,1,55331,External Damage/Bruises (1.00)
+51-Mangaluru-2613,51,Mangaluru,2613,Strawberry,1,3646,External Damage/Bruises (1.00)
+51-Bangalore-11817,51,Bangalore,11817,Longan,2,268412,"Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Bangalore-4083,51,Bangalore,4083,Moong Sprouts,1,268412,External Damage/Bruises (1.00)
+51-Hyderabad-45306,51,Hyderabad,45306,Daily Pomegranate,3,153510,"Underweight (packing issue) (1.00), External Damage/Bruises (1.00), Internal Rotten (1.00)"
+51-Bangalore-17011,51,Bangalore,17011,Red Delicious Apple,3,268412,"Underweight (packing issue) (1.00), Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Chennai-3056,51,Chennai,3056,Red Carrot,3,132555,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Delhi-38914,51,Delhi,38914,Baby Bottle Gourd,3,52654,"Internal Rotten (2.00), Damage in transit (1.00)"
+51-Hyderabad-11485,51,Hyderabad,11485,Persimmon,1,153510,External Damage/Bruises (1.00)
+51-Erode-77332,51,Erode,77332,Coconut Sprout,1,2995,Internal Rotten (1.00)
+51-Delhi-5456,51,Delhi,5456,Lettuce Green,1,52654,External Damage/Bruises (1.00)
+51-Bangalore-938324,51,Bangalore,938324,nectr Indian Tomato (Nati),4,268412,"External Damage/Bruises (2.00), Raw (1.00), Underweight (packing issue) (1.00)"
+51-Central Goa-1106,51,Central Goa,1106,Pomegranate,1,25003,Internal Rotten (1.00)
+51-Kolkata-1284,51,Kolkata,1284,Indian Tomato,8,32073,External Damage/Bruises (8.00)
+51-Bangalore-175981,51,Bangalore,175981,Minimeal Onion,2,268412,External Damage/Bruises (2.00)
+51-Guwahati-1047,51,Guwahati,1047,Coconut,1,2629,Shrivelled / Dry (1.00)
+51-Kochi-1106,51,Kochi,1106,Pomegranate,1,43653,Internal Rotten (1.00)
+51-Mangaluru-2116,51,Mangaluru,2116,Onion,2,3646,External Damage/Bruises (2.00)
+51-Pune-1100,51,Pune,1100,Nagpur Orange,2,85416,"Internal Rotten (1.00), Wrong Tagging (1.00)"
+51-Bangalore-3967,51,Bangalore,3967,Purple Bharta Brinjal,21,268412,"External Damage/Bruises (11.00), Wrong Tagging (3.00), Shrivelled / Dry (3.00), External Natural Bruises (3.00), Internal Rotten (1.00)"
+51-Bhubaneswar-38914,51,Bhubaneswar,38914,Baby Bottle Gourd,1,17085,External Damage/Bruises (1.00)
+51-Hyderabad-19027,51,Hyderabad,19027,Green Cucumber,9,153510,"Shrivelled / Dry (4.00), External Damage/Bruises (2.00), Overripe (1.00), Underweight (packing issue) (1.00), Wrong Tagging (1.00)"
+51-Delhi-96842,51,Delhi,96842,Superplum Baby Indian Shimla Apple,3,52654,"Wrong Tagging (2.00), Underweight (packing issue) (1.00)"
+51-Mumbai-1037,51,Mumbai,1037,Cauliflower,9,170780,"External Damage/Bruises (6.00), Wrong Tagging (2.00), External Rotten/ Fungal (1.00)"
+51-Delhi-956524,51,Delhi,956524,Red Bell Pepper,1,52654,Wrong Tagging (1.00)
+51-Thrissur-5795,51,Thrissur,5795,Banana Stem,1,16071,Internal Rotten (1.00)
+51-Indore-6132,51,Indore,6132,Small Green Capsicum,1,6809,External Damage/Bruises (1.00)
+51-Ahmedabad-1047,51,Ahmedabad,1047,Coconut,2,17780,"Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Chennai-12669,51,Chennai,12669,Mahabaleshwar Mulberry,4,132555,"External Damage/Bruises (3.00), External Rotten/ Fungal (1.00)"
+51-Hyderabad-8707,51,Hyderabad,8707,Small Coconut,2,153510,"External Damage/Bruises (1.00), Customer perception / Wrong claim (1.00)"
+51-Guntur-1036,51,Guntur,1036,Carrot,1,4980,External Damage/Bruises (1.00)
+51-Pune-15029,51,Pune,15029,Bathua Leaves,6,85416,"External Damage/Bruises (3.00), Shrivelled / Dry (2.00), Wrong Tagging (1.00)"
+51-Hyderabad-4517,51,Hyderabad,4517,Green Peas (Matar),15,153510,"External Damage/Bruises (8.00), Shrivelled / Dry (6.00), External Rotten/ Fungal (1.00)"
+51-Kolkata-1082,51,Kolkata,1082,Guava Indian,1,32073,External Natural Bruises (1.00)
+51-Chennai-55568,51,Chennai,55568,Baby Lady's Finger,7,132555,"External Damage/Bruises (4.00), External Natural Bruises (1.00), Overripe (1.00), Wrong Tagging (1.00)"
+51-Bangalore-746008,51,Bangalore,746008,nectr Coconut,2,268412,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Pune-27568,51,Pune,27568,Shevanti Flower Mix,1,85416,Wrong Tagging (1.00)
+51-Gurgaon-240205,51,Gurgaon,240205,Green Grapes Sonaka (Seedless),1,55331,External Damage/Bruises (1.00)
+51-Bangalore-1027,51,Bangalore,1027,Green Capsicum,9,268412,"External Damage/Bruises (6.00), Wrong Tagging (2.00), External Natural Bruises (1.00)"
+51-Faridabad-24381,51,Faridabad,24381,White Radish,1,4877,Wrong Tagging (1.00)
+51-Bangalore-1062,51,Bangalore,1062,Dill Leaves,1,268412,Shrivelled / Dry (1.00)
+51-Chandigarh-1051,51,Chandigarh,1051,Coriander Leaves,2,8615,"Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Hyderabad-1101,51,Hyderabad,1101,Papaya,4,153510,"Raw (1.00), External Damage/Bruises (1.00), Underweight (packing issue) (1.00), External Rotten/ Fungal (1.00)"
+51-Guntur-5454,51,Guntur,5454,Raw Groundnut,1,4980,External Rotten/ Fungal (1.00)
+51-Chennai-5733,51,Chennai,5733,Premium Thai Guava,10,132555,"External Damage/Bruises (4.00), External Natural Bruises (2.00), Wrong Tagging (2.00), External Rotten/ Fungal (1.00), Raw (1.00)"
+51-Patna-6331,51,Patna,6331,Fenugreek,1,3819,Shrivelled / Dry (1.00)
+51-Thiruvananthapuram-2970,51,Thiruvananthapuram,2970,Imported Plum,1,19402,External Damage/Bruises (1.00)
+51-Chandigarh-4563,51,Chandigarh,4563,Bitter Gourd,1,8615,Overripe (1.00)
+51-Chennai-1284,51,Chennai,1284,Indian Tomato,27,132555,"External Damage/Bruises (21.00), Wrong Tagging (3.00), External Natural Bruises (2.00), External Rotten/ Fungal (1.00)"
+51-Pune-38914,51,Pune,38914,Baby Bottle Gourd,2,85416,"Internal Rotten (1.00), Overripe (1.00)"
+51-Noida 1-1095,51,Noida 1,1095,Button Mushroom,2,24409,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Anantapur-1296,51,Anantapur,1296,Tender Coconut,1,,External Natural Bruises (1.00)
+51-Pune-8687,51,Pune,8687,Pointed Gourd,2,85416,Overripe (2.00)
+51-Mumbai-211229,51,Mumbai,211229,FlowerAura Single Orchid in Purple Paper Bouquet,1,170780,Shrivelled / Dry (1.00)
+51-Kochi-1096,51,Kochi,1096,Muskmelon,2,43653,"External Damage/Bruises (1.00), External Rotten/ Fungal (1.00)"
+51-Mumbai-183593,51,Mumbai,183593,Baby Bok Choy,1,170780,External Damage/Bruises (1.00)
+51-Bhubaneswar-14877,51,Bhubaneswar,14877,Small Cauliflower,5,17085,"External Damage/Bruises (4.00), Internal Rotten (1.00)"
+51-Mumbai-677523,51,Mumbai,677523,Farmerr Vibrant Table Arrangement Box Design Bouquet,2,170780,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Noida 1-772302,51,Noida 1,772302,nectr Blueberry,1,24409,Internal Rotten (1.00)
+51-Tirupati-1026,51,Tirupati,1026,Cabbage,1,5945,External Damage/Bruises (1.00)
+51-Gurgaon-5733,51,Gurgaon,5733,Premium Thai Guava,4,55331,"Taste / water content (1.00), External Damage/Bruises (1.00), Customer perception / Wrong claim (1.00), Overripe (1.00)"
+51-Coimbatore-1007,51,Coimbatore,1007,Yelakki Banana,4,22409,"External Damage/Bruises (3.00), Raw (1.00)"
+51-Lucknow-1101,51,Lucknow,1101,Papaya,1,6523,External Damage/Bruises (1.00)
+51-Mangaluru-1056,51,Mangaluru,1056,Madras Cucumber,1,3646,External Damage/Bruises (1.00)
+51-Chennai-2613,51,Chennai,2613,Strawberry,12,132555,"External Damage/Bruises (8.00), Wrong Tagging (2.00), Underweight (packing issue) (1.00), Raw (1.00)"
+51-Mysore-3967,51,Mysore,3967,Purple Bharta Brinjal,1,14557,Shrivelled / Dry (1.00)
+51-Gurgaon-1108,51,Gurgaon,1108,Potato,3,55331,"External Damage/Bruises (2.00), Customer perception / Wrong claim (1.00)"
+51-Kolkata-6331,51,Kolkata,6331,Fenugreek,2,32073,"Shrivelled / Dry (1.00), Underweight (packing issue) (1.00)"
+51-Jaipur-1108,51,Jaipur,1108,Potato,1,15965,Wrong Tagging (1.00)
+51-Rajahmundry-4223,51,Rajahmundry,4223,Fruit Chat Mix,1,5074,Wrong Tagging (1.00)
+51-Mumbai-2116,51,Mumbai,2116,Onion,6,170780,"Customer perception / Wrong claim (2.00), External Damage/Bruises (2.00), Wrong Tagging (1.00), Internal Rotten (1.00)"
+51-Mumbai-1100,51,Mumbai,1100,Nagpur Orange,2,170780,"Wrong Tagging (1.00), External Natural Bruises (1.00)"
+51-Mumbai-623987,51,Mumbai,623987,FlowerAura Three Pink Roses in Pink Paper Bouquet,1,170780,Wrong Tagging (1.00)
+51-Delhi-3056,51,Delhi,3056,Red Carrot,12,52654,"External Damage/Bruises (5.00), Shrivelled / Dry (5.00), Wrong Tagging (2.00)"
+51-Ahmedabad-2116,51,Ahmedabad,2116,Onion,2,17780,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Mumbai-2609,51,Mumbai,2609,Cowpea Beans,8,170780,"External Damage/Bruises (7.00), Wrong Tagging (1.00)"
+51-Delhi-1131,51,Delhi,1131,Kiran Watermelon,1,52654,Internal Rotten (1.00)
+51-Faridabad-6331,51,Faridabad,6331,Fenugreek,1,4877,External Damage/Bruises (1.00)
+51-Shivamogga-8707,51,Shivamogga,8707,Small Coconut,1,817,External Damage/Bruises (1.00)
+51-Lucknow-1069,51,Lucknow,1069,Garlic Peeled,1,6523,Internal Rotten (1.00)
+51-Kollam-6483,51,Kollam,6483,Mandarin Orange,1,6117,External Damage/Bruises (1.00)
+51-Hyderabad-12669,51,Hyderabad,12669,Mahabaleshwar Mulberry,5,153510,"Raw (2.00), External Damage/Bruises (2.00), Overripe (1.00)"
+51-Delhi-63716,51,Delhi,63716,Capsicum Tricolour,2,52654,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-1108,51,Bangalore,1108,Potato,18,268412,"External Damage/Bruises (15.00), Internal Rotten (2.00), Wrong Tagging (1.00)"
+51-Khammam-9497,51,Khammam,9497,Yellow Shevanti Flowers,1,2680,Shrivelled / Dry (1.00)
+51-Bangalore-6331,51,Bangalore,6331,Fenugreek,10,268412,"Shrivelled / Dry (4.00), Wrong Tagging (3.00), External Damage/Bruises (2.00), Underweight (packing issue) (1.00)"
+51-Delhi-14589,51,Delhi,14589,Sun Gold Kiwi,2,52654,"Overripe (1.00), External Damage/Bruises (1.00)"
+51-Vizag-27568,51,Vizag,27568,Shevanti Flower Mix,1,7207,Shrivelled / Dry (1.00)
+51-Mumbai-1075,51,Mumbai,1075,Fresh Ginger,2,170780,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Noida-3059,51,Noida,3059,Mustard Leaves,3,8272,Shrivelled / Dry (3.00)
+51-Kolkata-3967,51,Kolkata,3967,Purple Bharta Brinjal,2,32073,"Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Gurgaon-52733,51,Gurgaon,52733,Flower Mix,1,55331,Shrivelled / Dry (1.00)
+51-Gurgaon-1069,51,Gurgaon,1069,Garlic Peeled,1,55331,Internal Rotten (1.00)
+51-Guntur-4599,51,Guntur,4599,Lady's Finger,1,4980,External Damage/Bruises (1.00)
+51-Jaipur-6331,51,Jaipur,6331,Fenugreek,1,15965,Shrivelled / Dry (1.00)
+51-Delhi-1100,51,Delhi,1100,Nagpur Orange,4,52654,"External Natural Bruises (1.00), Internal Rotten (1.00), Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Thiruvananthapuram-1083,51,Thiruvananthapuram,1083,Green Kiwi,2,19402,"External Rotten/ Fungal (1.00), External Natural Bruises (1.00)"
+51-Jaipur-14877,51,Jaipur,14877,Small Cauliflower,2,15965,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-8687,51,Bangalore,8687,Pointed Gourd,4,268412,"Overripe (2.00), External Damage/Bruises (1.00), Customer perception / Wrong claim (1.00)"
+51-Mysore-19027,51,Mysore,19027,Green Cucumber,1,14557,Overripe (1.00)
+51-Jaipur-1051,51,Jaipur,1051,Coriander Leaves,1,15965,Wrong Tagging (1.00)
+51-Chennai-8689,51,Chennai,8689,Hybrid Tomato,7,132555,"External Damage/Bruises (6.00), Wrong Tagging (1.00)"
+51-Rajahmundry-45306,51,Rajahmundry,45306,Daily Pomegranate,1,5074,Internal Rotten (1.00)
+51-Ludhiana-1095,51,Ludhiana,1095,Button Mushroom,1,1551,External Damage/Bruises (1.00)
+51-Bangalore-1101,51,Bangalore,1101,Papaya,14,268412,"External Damage/Bruises (6.00), Raw (5.00), Wrong Tagging (2.00), Customer perception / Wrong claim (1.00)"
+51-Cuddalore-7458,51,Cuddalore,7458,Red Banana,1,,Underweight (packing issue) (1.00)
+51-Tirupati-1016,51,Tirupati,1016,Bottle Gourd,1,5945,External Damage/Bruises (1.00)
+51-Faridabad-1005,51,Faridabad,1005,Robusta Banana,2,4877,"Internal Rotten (1.00), Raw (1.00)"
+51-Central Goa-19027,51,Central Goa,19027,Green Cucumber,3,25003,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Bangalore-5733,51,Bangalore,5733,Premium Thai Guava,18,268412,"External Damage/Bruises (6.00), Raw (5.00), Wrong Tagging (4.00), External Natural Bruises (2.00), External Rotten/ Fungal (1.00)"
+51-Pune-4517,51,Pune,4517,Green Peas (Matar),5,85416,"Shrivelled / Dry (4.00), External Damage/Bruises (1.00)"
+51-Thiruvananthapuram-1131,51,Thiruvananthapuram,1131,Kiran Watermelon,1,19402,Wrong Tagging (1.00)
+51-Anantapur-8689,51,Anantapur,8689,Hybrid Tomato,1,,External Damage/Bruises (1.00)
+51-Pune-1005,51,Pune,1005,Robusta Banana,12,85416,"External Damage/Bruises (5.00), Internal Rotten (5.00), External Natural Bruises (2.00)"
+51-Pune-52733,51,Pune,52733,Flower Mix,1,85416,External Damage/Bruises (1.00)
+51-Hyderabad-159524,51,Hyderabad,159524,Black Jumbo Grapes Krishna (Seedless),2,153510,"Taste / water content (1.00), Wrong Tagging (1.00)"
+51-Mumbai-1284,51,Mumbai,1284,Indian Tomato,12,170780,"External Damage/Bruises (9.00), Raw (2.00), Wrong Tagging (1.00)"
+51-Ranchi-1092,51,Ranchi,1092,Mint Leaves,1,2676,Shrivelled / Dry (1.00)
+51-Gurgaon-3967,51,Gurgaon,3967,Purple Bharta Brinjal,1,55331,External Natural Bruises (1.00)
+51-Chennai-45306,51,Chennai,45306,Daily Pomegranate,5,132555,"External Damage/Bruises (3.00), Wrong Tagging (2.00)"
+51-Rajahmundry-3941,51,Rajahmundry,3941,Haricot Beans,3,5074,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Ahmedabad-1037,51,Ahmedabad,1037,Cauliflower,2,17780,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Rajkot-1296,51,Rajkot,1296,Tender Coconut,1,2103,External Rotten/ Fungal (1.00)
+51-Delhi-1128,51,Delhi,1128,Sweet Potato,4,52654,"External Damage/Bruises (3.00), Wrong Tagging (1.00)"
+51-Vadodara-4517,51,Vadodara,4517,Green Peas (Matar),1,4840,External Damage/Bruises (1.00)
+51-Guntur-5798,51,Guntur,5798,Gongura Leaves,1,4980,Shrivelled / Dry (1.00)
+51-Pune-3797,51,Pune,3797,Red & Yellow Bell Peppers,4,85416,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00), Internal Rotten (1.00), Raw (1.00)"
+51-Chennai-20422,51,Chennai,20422,Daily Apple,3,132555,External Damage/Bruises (3.00)
+51-Meerut-38914,51,Meerut,38914,Baby Bottle Gourd,1,2549,External Damage/Bruises (1.00)
+51-Hyderabad-1290,51,Hyderabad,1290,Daily Apple,3,153510,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Bangalore-5933,51,Bangalore,5933,Basil,4,268412,"Shrivelled / Dry (2.00), External Damage/Bruises (2.00)"
+51-Delhi-876558,51,Delhi,876558,Superplum Banana,1,52654,External Natural Bruises (1.00)
+51-Kolkata-1051,51,Kolkata,1051,Coriander Leaves,1,32073,Wrong Tagging (1.00)
+51-Bangalore-108950,51,Bangalore,108950,nectr Black Grapes,2,268412,External Damage/Bruises (2.00)
+51-Delhi-1005,51,Delhi,1005,Robusta Banana,13,52654,"Raw (9.00), External Natural Bruises (2.00), External Damage/Bruises (2.00)"
+51-Gwalior-989502,51,Gwalior,989502,Strawberry,1,725,Wrong Tagging (1.00)
+51-Bhubaneswar-1108,51,Bhubaneswar,1108,Potato,4,17085,"Internal Rotten (2.00), External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Pune-24381,51,Pune,24381,White Radish,1,85416,External Damage/Bruises (1.00)
+51-Hyderabad-99610,51,Hyderabad,99610,Small Cabbage,2,153510,"Customer perception / Wrong claim (1.00), Shrivelled / Dry (1.00)"
+51-Pune-2609,51,Pune,2609,Cowpea Beans,1,85416,External Damage/Bruises (1.00)
+51-Kochi-1047,51,Kochi,1047,Coconut,2,43653,"Customer perception / Wrong claim (1.00), Incorrect size (sourcing issue) (1.00)"
+51-Thiruvananthapuram-3942,51,Thiruvananthapuram,3942,Snake Gourd,1,19402,External Damage/Bruises (1.00)
+51-Bangalore-16377,51,Bangalore,16377,Sweet Lime,2,268412,"Underweight (packing issue) (1.00), Wrong Tagging (1.00)"
+51-Vijayawada-4597,51,Vijayawada,4597,Coccinia,2,8590,Overripe (2.00)
+51-Bangalore-4601,51,Bangalore,4601,Ooty Carrot (Carrot),2,268412,"Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Bangalore-99610,51,Bangalore,99610,Small Cabbage,5,268412,"External Damage/Bruises (4.00), External Rotten/ Fungal (1.00)"
+51-Hyderabad-806641,51,Hyderabad,806641,Imported Cherry,2,153510,"External Damage/Bruises (1.00), Underweight (packing issue) (1.00)"
+51-Delhi-1082,51,Delhi,1082,Guava Indian,1,52654,External Natural Bruises (1.00)
+51-Noida-7470,51,Noida,7470,Betel Leaf (Fresh),1,8272,Shrivelled / Dry (1.00)
+51-Karaikkudi-240205,51,Karaikkudi,240205,Green Grapes Sonaka (Seedless),1,,External Damage/Bruises (1.00)
+51-Hyderabad-1047,51,Hyderabad,1047,Coconut,4,153510,"External Damage/Bruises (2.00), Wrong Tagging (1.00), Internal Rotten (1.00)"
+51-Thiruvananthapuram-4070,51,Thiruvananthapuram,4070,Pineapple Slices,1,19402,Wrong Tagging (1.00)
+51-Tirupati-1294,51,Tirupati,1294,Gooseberry,2,5945,"External Damage/Bruises (1.00), Customer perception / Wrong claim (1.00)"
+51-Mumbai-4209,51,Mumbai,4209,Coconut Grated,1,170780,Internal Rotten (1.00)
+51-Hyderabad-1075,51,Hyderabad,1075,Fresh Ginger,3,153510,"Shrivelled / Dry (2.00), External Damage/Bruises (1.00)"
+51-Noida-3056,51,Noida,3056,Red Carrot,1,8272,Wrong Tagging (1.00)
+51-Mumbai-1082,51,Mumbai,1082,Guava Indian,5,170780,"External Damage/Bruises (4.00), Wrong Tagging (1.00)"
+51-Hyderabad-44026,51,Hyderabad,44026,Thai Bird Chilli,1,153510,Underweight (packing issue) (1.00)
+51-Nagpur-1095,51,Nagpur,1095,Button Mushroom,1,5313,External Damage/Bruises (1.00)
+51-Central Goa-16377,51,Central Goa,16377,Sweet Lime,1,25003,External Damage/Bruises (1.00)
+51-Bhubaneswar-1025,51,Bhubaneswar,1025,Broccoli,1,17085,Underweight (packing issue) (1.00)
+51-Ambala-11565,51,Ambala,11565,Baby Banana,1,634,Raw (1.00)
+51-Mumbai-11054,51,Mumbai,11054,Bel Patta (Bilva Patra),1,170780,Shrivelled / Dry (1.00)
+51-Noida 1-5132,51,Noida 1,5132,Curry Leaves,1,24409,External Damage/Bruises (1.00)
+51-Vijayawada-1284,51,Vijayawada,1284,Indian Tomato,1,8590,External Damage/Bruises (1.00)
+51-Tirupur-15221,51,Tirupur,15221,Black Grapes Sharad (Seedless),1,3662,Internal Rotten (1.00)
+51-Chennai-4597,51,Chennai,4597,Coccinia,1,132555,Wrong Tagging (1.00)
+51-Pune-1026,51,Pune,1026,Cabbage,2,85416,"Underweight (packing issue) (1.00), Wrong Tagging (1.00)"
+51-Mumbai-159524,51,Mumbai,159524,Black Jumbo Grapes Krishna (Seedless),2,170780,"Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Bangalore-749522,51,Bangalore,749522,nectr Sweet Corn,1,268412,External Damage/Bruises (1.00)
+51-Bangalore-1079,51,Bangalore,1079,Imported Red Globe Grapes,1,268412,External Damage/Bruises (1.00)
+51-Tirupur-3941,51,Tirupur,3941,Haricot Beans,1,3662,External Damage/Bruises (1.00)
+51-Mumbai-10417,51,Mumbai,10417,Water Chestnut,1,170780,External Damage/Bruises (1.00)
+51-Mumbai-4597,51,Mumbai,4597,Coccinia,2,170780,"External Damage/Bruises (1.00), Overripe (1.00)"
+51-Kanpur-5132,51,Kanpur,5132,Curry Leaves,1,598,Shrivelled / Dry (1.00)
+51-Vijayawada-1005,51,Vijayawada,1005,Robusta Banana,3,8590,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Chennai-956524,51,Chennai,956524,Red Bell Pepper,2,132555,"External Damage/Bruises (1.00), Raw (1.00)"
+51-Bangalore-20763,51,Bangalore,20763,Small Bitter Gourd,1,268412,Overripe (1.00)
+51-Bangalore-8354,51,Bangalore,8354,Baby Spinach (Hydroponically Grown),1,268412,Shrivelled / Dry (1.00)
+51-Kanchipuram-17011,51,Kanchipuram,17011,Red Delicious Apple,1,4121,External Damage/Bruises (1.00)
+51-Vizag-5456,51,Vizag,5456,Lettuce Green,2,7207,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Jaipur-26727,51,Jaipur,26727,Muscat Green Grapes,1,15965,External Damage/Bruises (1.00)
+51-Mumbai-1106,51,Mumbai,1106,Pomegranate,1,170780,Wrong Tagging (1.00)
+51-Bangalore-128584,51,Bangalore,128584,nectr Baby Lady's Finger,5,268412,"Wrong Tagging (2.00), External Damage/Bruises (2.00), Underweight (packing issue) (1.00)"
+51-Hyderabad-2116,51,Hyderabad,2116,Onion,10,153510,"External Damage/Bruises (6.00), Customer perception / Wrong claim (3.00), Internal Rotten (1.00)"
+51-Bangalore-615615,51,Bangalore,615615,Snacky Indian Apple Mini Pack,9,268412,"External Damage/Bruises (5.00), Internal Rotten (2.00), Underweight (packing issue) (1.00), Wrong Tagging (1.00)"
+51-Noida 1-9499,51,Noida 1,9499,Mixed Marigold Flowers,1,24409,Wrong Tagging (1.00)
+51-Chandigarh-1284,51,Chandigarh,1284,Indian Tomato,7,8615,"External Damage/Bruises (3.00), Raw (2.00), Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Nagercoil-1108,51,Nagercoil,1108,Potato,1,2145,External Damage/Bruises (1.00)
+51-Chennai-1106,51,Chennai,1106,Pomegranate,3,132555,"External Damage/Bruises (2.00), External Natural Bruises (1.00)"
+51-Mumbai-3056,51,Mumbai,3056,Red Carrot,8,170780,"External Damage/Bruises (4.00), Shrivelled / Dry (4.00)"
+51-Bangalore-3056,51,Bangalore,3056,Red Carrot,17,268412,"External Damage/Bruises (11.00), Shrivelled / Dry (5.00), Underweight (packing issue) (1.00)"
+51-Patna-3967,51,Patna,3967,Purple Bharta Brinjal,1,3819,External Damage/Bruises (1.00)
+51-Bangalore-416163,51,Bangalore,416163,nectr Lady Red Papaya (Serves Two),5,268412,"External Damage/Bruises (2.00), Raw (2.00), Wrong Tagging (1.00)"
+51-Nagpur-1096,51,Nagpur,1096,Muskmelon,1,5313,Internal Rotten (1.00)
+51-Gurgaon-1095,51,Gurgaon,1095,Button Mushroom,4,55331,"External Rotten/ Fungal (2.00), Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Bhubaneswar-8689,51,Bhubaneswar,8689,Hybrid Tomato,10,17085,"External Damage/Bruises (7.00), Customer perception / Wrong claim (1.00), External Natural Bruises (1.00), Wrong Tagging (1.00)"
+51-Coimbatore-1296,51,Coimbatore,1296,Tender Coconut,3,22409,"External Damage/Bruises (1.00), Taste / water content (1.00), Wrong Tagging (1.00)"
+51-Chennai-1047,51,Chennai,1047,Coconut,5,132555,"Underweight (packing issue) (2.00), Internal Rotten (1.00), External Damage/Bruises (1.00), External Rotten/ Fungal (1.00)"
+51-Ludhiana-15029,51,Ludhiana,15029,Bathua Leaves,1,1551,Shrivelled / Dry (1.00)
+51-Vellore-5797,51,Vellore,5797,Avarekai Peeled,1,5553,Internal Rotten (1.00)
+51-Hyderabad-14877,51,Hyderabad,14877,Small Cauliflower,2,153510,"Customer perception / Wrong claim (1.00), External Rotten/ Fungal (1.00)"
+51-Delhi-20422,51,Delhi,20422,Daily Apple,1,52654,Underweight (packing issue) (1.00)
+51-Chennai-997,51,Chennai,997,Royal Gala Apple,5,132555,"External Damage/Bruises (4.00), Wrong Tagging (1.00)"
+51-Vizag-1113,51,Vizag,1113,Ridge Gourd,1,7207,External Damage/Bruises (1.00)
+51-Chennai-51935,51,Chennai,51935,Baby Yelakki Banana,12,132555,"Raw (6.00), External Damage/Bruises (4.00), Wrong Tagging (1.00), External Natural Bruises (1.00)"
+51-Noida 1-59626,51,Noida 1,59626,Garlic Premium,1,24409,Shrivelled / Dry (1.00)
+51-Ahmedabad-5933,51,Ahmedabad,5933,Basil,1,17780,Shrivelled / Dry (1.00)
+51-Mumbai-736728,51,Mumbai,736728,Bobby Muskmelon (White Flesh),1,170780,Raw (1.00)
+51-Faridabad-1121,51,Faridabad,1121,Spinach,1,4877,Wrong Tagging (1.00)
+51-Delhi-3796,51,Delhi,3796,Lemon,1,52654,Wrong Tagging (1.00)
+51-Mysore-1131,51,Mysore,1131,Kiran Watermelon,3,14557,"Customer perception / Wrong claim (2.00), Internal Rotten (1.00)"
+51-Chennai-3941,51,Chennai,3941,Haricot Beans,3,132555,"External Damage/Bruises (1.00), Underweight (packing issue) (1.00), External Rotten/ Fungal (1.00)"
+51-Mangaluru-1025,51,Mangaluru,1025,Broccoli,2,3646,Wrong Tagging (2.00)
+51-Patna-5454,51,Patna,5454,Raw Groundnut,1,3819,External Damage/Bruises (1.00)
+51-Erode-1047,51,Erode,1047,Coconut,1,2995,External Damage/Bruises (1.00)
+51-Kochi-7044,51,Kochi,7044,Peeled Sambhar Onion,3,43653,Internal Rotten (3.00)
+51-Chandigarh-1027,51,Chandigarh,1027,Green Capsicum,2,8615,"External Rotten/ Fungal (1.00), External Damage/Bruises (1.00)"
+51-Ajmer-1288,51,Ajmer,1288,Spring Onion,1,773,Wrong Tagging (1.00)
+51-Chennai-3796,51,Chennai,3796,Lemon,4,132555,"Raw (2.00), External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Mumbai-11565,51,Mumbai,11565,Baby Banana,4,170780,"External Damage/Bruises (2.00), Raw (2.00)"
+51-Bangalore-21211,51,Bangalore,21211,Papaya,6,268412,"External Damage/Bruises (5.00), Customer perception / Wrong claim (1.00)"
+51-Pune-4599,51,Pune,4599,Lady's Finger,9,85416,"Wrong Tagging (3.00), External Damage/Bruises (3.00), External Natural Bruises (1.00), Overripe (1.00), External Rotten/ Fungal (1.00)"
+51-Coimbatore-1041,51,Coimbatore,1041,Green Chilli,1,22409,Wrong Tagging (1.00)
+51-Gurgaon-85194,51,Gurgaon,85194,Robusta Banana (Perfectly Ripened),3,55331,"External Damage/Bruises (2.00), Raw (1.00)"
+51-Kanchipuram-11817,51,Kanchipuram,11817,Longan,1,4121,Customer perception / Wrong claim (1.00)
+51-Gurgaon-6688,51,Gurgaon,6688,Seedless Cucumber,1,55331,Shrivelled / Dry (1.00)
+51-Bangalore-91485,51,Bangalore,91485,Westfalia Premium Tanzania Avocado,1,268412,Wrong Tagging (1.00)
+51-Thiruvananthapuram-3797,51,Thiruvananthapuram,3797,Red & Yellow Bell Peppers,1,19402,External Damage/Bruises (1.00)
+51-Chennai-11817,51,Chennai,11817,Longan,2,132555,"Underweight (packing issue) (1.00), External Rotten/ Fungal (1.00)"
+51-Bangalore-252106,51,Bangalore,252106,nectr Bottle Gourd,3,268412,"Customer perception / Wrong claim (1.00), Underweight (packing issue) (1.00), Wrong Tagging (1.00)"
+51-Vizag-1095,51,Vizag,1095,Button Mushroom,2,7207,External Damage/Bruises (2.00)
+51-Bangalore-19027,51,Bangalore,19027,Green Cucumber,18,268412,"External Damage/Bruises (8.00), Shrivelled / Dry (5.00), Wrong Tagging (2.00), Overripe (1.00), Internal Rotten (1.00), Underweight (packing issue) (1.00)"
+51-Hyderabad-1066,51,Hyderabad,1066,Drumstick,8,153510,"Overripe (3.00), Shrivelled / Dry (2.00), External Damage/Bruises (1.00), Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Mysore-27568,51,Mysore,27568,Shevanti Flower Mix,1,14557,External Damage/Bruises (1.00)
+51-Noida-1294,51,Noida,1294,Gooseberry,1,8272,External Damage/Bruises (1.00)
+51-Thrissur-11558,51,Thrissur,11558,Indian Blueberries,1,16071,External Damage/Bruises (1.00)
+51-Bangalore-311745,51,Bangalore,311745,nectr Asparagus,1,268412,External Damage/Bruises (1.00)
+51-Warangal-4599,51,Warangal,4599,Lady's Finger,2,6372,"Shrivelled / Dry (1.00), External Natural Bruises (1.00)"
+51-Bangalore-892446,51,Bangalore,892446,nectr Royal Gala Apple Large,4,268412,"Internal Rotten (1.00), Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00), Underweight (packing issue) (1.00)"
+51-Guwahati-3059,51,Guwahati,3059,Mustard Leaves,1,2629,Shrivelled / Dry (1.00)
+51-Pune-3387,51,Pune,3387,Coconut Chunks,1,85416,Wrong Tagging (1.00)
+51-Moradabad-9125,51,Moradabad,9125,Garlic,1,240,Internal Rotten (1.00)
+51-Lucknow-1066,51,Lucknow,1066,Drumstick,1,6523,Shrivelled / Dry (1.00)
+51-Pune-5997,51,Pune,5997,Pumpkin Portion Cut,1,85416,External Damage/Bruises (1.00)
+51-Jaipur-1121,51,Jaipur,1121,Spinach,1,15965,Wrong Tagging (1.00)
+51-Mumbai-14589,51,Mumbai,14589,Sun Gold Kiwi,2,170780,"Overripe (1.00), External Damage/Bruises (1.00)"
+51-Hyderabad-1106,51,Hyderabad,1106,Pomegranate,2,153510,"External Damage/Bruises (1.00), External Natural Bruises (1.00)"
+51-Vijayawada-5733,51,Vijayawada,5733,Premium Thai Guava,1,8590,Customer perception / Wrong claim (1.00)
+51-Gurgaon-9418,51,Gurgaon,9418,Indian Snacky Apple,2,55331,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Pondicherry-5005,51,Pondicherry,5005,Sweet Beauty Red Pear,1,12369,Internal Rotten (1.00)
+51-Hyderabad-5733,51,Hyderabad,5733,Premium Thai Guava,11,153510,"Raw (7.00), Damage in transit (1.00), External Damage/Bruises (1.00), Wrong Tagging (1.00), Taste / water content (1.00)"
+51-Hyderabad-3940,51,Hyderabad,3940,Ooty Carrot (Gajar),2,153510,"Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Nellore-2116,51,Nellore,2116,Onion,1,,External Damage/Bruises (1.00)
+51-Mumbai-6483,51,Mumbai,6483,Mandarin Orange,2,170780,"Wrong Tagging (1.00), Customer perception / Wrong claim (1.00)"
+51-Bangalore-716849,51,Bangalore,716849,nectr Snacky Cucumber,2,268412,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Vizag-5733,51,Vizag,5733,Premium Thai Guava,1,7207,Overripe (1.00)
+51-Pune-97639,51,Pune,97639,Green Bharata Brinjal,1,85416,Wrong Tagging (1.00)
+51-Bangalore-3384,51,Bangalore,3384,Diced Muskmelon,2,268412,"Taste / water content (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-1096,51,Bangalore,1096,Muskmelon,1,268412,External Damage/Bruises (1.00)
+51-Faridabad-3056,51,Faridabad,3056,Red Carrot,2,4877,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Bangalore-4599,51,Bangalore,4599,Lady's Finger,8,268412,"External Damage/Bruises (7.00), Wrong Tagging (1.00)"
+51-Bangalore-1095,51,Bangalore,1095,Button Mushroom,13,268412,"External Rotten/ Fungal (7.00), External Damage/Bruises (4.00), Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Hyderabad-1041,51,Hyderabad,1041,Green Chilli,10,153510,"Overripe (6.00), Wrong Tagging (3.00), External Damage/Bruises (1.00)"
+51-Hyderabad-1096,51,Hyderabad,1096,Muskmelon,2,153510,"External Damage/Bruises (1.00), External Natural Bruises (1.00)"
+51-Noida-1131,51,Noida,1131,Kiran Watermelon,1,8272,Internal Rotten (1.00)
+51-Hyderabad-1133,51,Hyderabad,1133,Green Zucchini,2,153510,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Thiruvananthapuram-2116,51,Thiruvananthapuram,2116,Onion,3,19402,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Mangaluru-993186,51,Mangaluru,993186,Imported Snacky Apple,1,3646,External Damage/Bruises (1.00)
+51-Bangalore-315426,51,Bangalore,315426,nectr Green Cucumber,1,268412,External Damage/Bruises (1.00)
+51-Mumbai-9418,51,Mumbai,9418,Indian Snacky Apple,1,170780,External Damage/Bruises (1.00)
+51-Bangalore-1026,51,Bangalore,1026,Cabbage,17,268412,"External Damage/Bruises (14.00), Wrong Tagging (2.00), External Rotten/ Fungal (1.00)"
+51-Gurgaon-1026,51,Gurgaon,1026,Cabbage,6,55331,"External Damage/Bruises (4.00), Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Bangalore-505307,51,Bangalore,505307,Daily Kinnow Orange,13,268412,"External Damage/Bruises (10.00), External Rotten/ Fungal (1.00), External Natural Bruises (1.00), Wrong Tagging (1.00)"
+51-Bhubaneswar-6132,51,Bhubaneswar,6132,Small Green Capsicum,1,17085,Customer perception / Wrong claim (1.00)
+51-Nagercoil-1066,51,Nagercoil,1066,Drumstick,1,2145,External Damage/Bruises (1.00)
+51-Chennai-1037,51,Chennai,1037,Cauliflower,2,132555,"Underweight (packing issue) (1.00), Customer perception / Wrong claim (1.00)"
+51-Kurnool-1005,51,Kurnool,1005,Robusta Banana,1,4588,External Damage/Bruises (1.00)
+51-Jaipur-1116,51,Jaipur,1116,Semi ripe Chikoo,1,15965,Wrong Tagging (1.00)
+51-Lucknow-14877,51,Lucknow,14877,Small Cauliflower,1,6523,External Damage/Bruises (1.00)
+51-Hyderabad-11821,51,Hyderabad,11821,Ooty Beetroot,2,153510,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Ahmedabad-19027,51,Ahmedabad,19027,Green Cucumber,2,17780,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Anantapur-9497,51,Anantapur,9497,Yellow Shevanti Flowers,1,,Shrivelled / Dry (1.00)
+51-Gurgaon-1051,51,Gurgaon,1051,Coriander Leaves,2,55331,Shrivelled / Dry (2.00)
+51-Gurgaon-1005,51,Gurgaon,1005,Robusta Banana,17,55331,"Raw (15.00), External Damage/Bruises (1.00), Internal Rotten (1.00)"
+51-Noida-837212,51,Noida,837212,Basil,1,8272,External Rotten/ Fungal (1.00)
+51-Bangalore-7478,51,Bangalore,7478,Broad Beans,15,268412,"External Damage/Bruises (13.00), Customer perception / Wrong claim (1.00), Underweight (packing issue) (1.00)"
+51-Kochi-5733,51,Kochi,5733,Premium Thai Guava,3,43653,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00), Overripe (1.00)"
+51-Bangalore-15041,51,Bangalore,15041,nectr Spleen Amaranthus without Roots (Arai Keerai),1,268412,Wrong Tagging (1.00)
+51-Kollam-8688,51,Kollam,8688,Daily Juice Sweet Lime,1,6117,External Damage/Bruises (1.00)
+51-Mumbai-9499,51,Mumbai,9499,Mixed Marigold Flowers,1,170780,Shrivelled / Dry (1.00)
+51-Vadodara-99610,51,Vadodara,99610,Small Cabbage,1,4840,Underweight (packing issue) (1.00)
+51-Hyderabad-4079,51,Hyderabad,4079,Baby Corn,1,153510,Wrong Tagging (1.00)
+51-Mumbai-5933,51,Mumbai,5933,Basil,3,170780,"Shrivelled / Dry (2.00), Wrong Tagging (1.00)"
+51-Thiruvananthapuram-1294,51,Thiruvananthapuram,1294,Gooseberry,2,19402,External Damage/Bruises (2.00)
+51-Gwalior-1037,51,Gwalior,1037,Cauliflower,1,725,External Damage/Bruises (1.00)
+51-Guntur-8689,51,Guntur,8689,Hybrid Tomato,1,4980,External Damage/Bruises (1.00)
+51-Noida 1-9418,51,Noida 1,9418,Indian Snacky Apple,1,24409,Customer perception / Wrong claim (1.00)
+51-Ahmedabad-1092,51,Ahmedabad,1092,Mint Leaves,1,17780,Shrivelled / Dry (1.00)
+51-Mumbai-1036,51,Mumbai,1036,Carrot,18,170780,"External Damage/Bruises (8.00), Shrivelled / Dry (6.00), Wrong Tagging (3.00), Customer perception / Wrong claim (1.00)"
+51-Hyderabad-1083,51,Hyderabad,1083,Green Kiwi,1,153510,Raw (1.00)
+51-Chennai-12474,51,Chennai,12474,Rosemary,1,132555,Wrong Tagging (1.00)
+51-Pune-1108,51,Pune,1108,Potato,9,85416,"External Damage/Bruises (5.00), Wrong Tagging (3.00), Shrivelled / Dry (1.00)"
+51-Mangaluru-11559,51,Mangaluru,11559,Baby Green Kiwi,1,3646,Customer perception / Wrong claim (1.00)
+51-Aurangabad-1292,51,Aurangabad,1292,Lettuce Iceberg,1,568,Internal Rotten (1.00)
+51-Rajahmundry-15353,51,Rajahmundry,15353,Button Roses,1,5074,Shrivelled / Dry (1.00)
+51-Kolkata-45306,51,Kolkata,45306,Daily Pomegranate,1,32073,Wrong Tagging (1.00)
+51-Vizag-3967,51,Vizag,3967,Purple Bharta Brinjal,1,7207,External Natural Bruises (1.00)
+51-Faridabad-1025,51,Faridabad,1025,Broccoli,2,4877,"Wrong Tagging (1.00), Customer perception / Wrong claim (1.00)"
+51-Mumbai-7465,51,Mumbai,7465,Grape Fruit,1,170780,External Damage/Bruises (1.00)
+51-Hyderabad-1095,51,Hyderabad,1095,Button Mushroom,6,153510,"External Damage/Bruises (5.00), External Rotten/ Fungal (1.00)"
+51-Khammam-1106,51,Khammam,1106,Pomegranate,1,2680,Wrong Tagging (1.00)
+51-Surat-1095,51,Surat,1095,Button Mushroom,2,4840,External Damage/Bruises (2.00)
+51-Pune-1082,51,Pune,1082,Guava Indian,4,85416,"External Natural Bruises (1.00), Raw (1.00), Overripe (1.00), Wrong Tagging (1.00)"
+51-Mangaluru-3384,51,Mangaluru,3384,Diced Muskmelon,1,3646,Wrong Tagging (1.00)
+51-Delhi-1025,51,Delhi,1025,Broccoli,11,52654,"Overripe (6.00), Shrivelled / Dry (3.00), External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Bangalore-1128,51,Bangalore,1128,Sweet Potato,12,268412,"External Damage/Bruises (7.00), Wrong Tagging (2.00), Underweight (packing issue) (2.00), Customer perception / Wrong claim (1.00)"
+51-Chennai-11594,51,Chennai,11594,Golden Custard Apple (Semi Ripe),1,132555,Internal Rotten (1.00)
+51-Pune-5795,51,Pune,5795,Banana Stem,1,85416,Internal Rotten (1.00)
+51-Rajkot-8687,51,Rajkot,8687,Pointed Gourd,1,2103,Shrivelled / Dry (1.00)
+51-Vizag-1036,51,Vizag,1036,Carrot,3,7207,"External Damage/Bruises (2.00), External Rotten/ Fungal (1.00)"
+51-Central Goa-1100,51,Central Goa,1100,Nagpur Orange,3,25003,"External Damage/Bruises (1.00), Internal Rotten (1.00), Shrivelled / Dry (1.00)"
+51-Central Goa-1113,51,Central Goa,1113,Ridge Gourd,1,25003,External Natural Bruises (1.00)
+51-Chennai-8688,51,Chennai,8688,Daily Juice Sweet Lime,1,132555,External Damage/Bruises (1.00)
+51-Noida-15029,51,Noida,15029,Bathua Leaves,3,8272,"Wrong Tagging (1.00), Shrivelled / Dry (1.00), External Damage/Bruises (1.00)"
+51-Nashik-1036,51,Nashik,1036,Carrot,1,4939,Shrivelled / Dry (1.00)
+51-Bangalore-180860,51,Bangalore,180860,nectr Baby Spinach,4,268412,"External Damage/Bruises (2.00), Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Trichy-197437,51,Trichy,197437,Karpooravalli Banana,1,5411,Underweight (packing issue) (1.00)
+51-Hyderabad-1056,51,Hyderabad,1056,Madras Cucumber,1,153510,Wrong Tagging (1.00)
+51-Meerut-211260,51,Meerut,211260,Peeled Sweet Corn,1,2549,Internal Rotten (1.00)
+51-Vijayawada-4070,51,Vijayawada,4070,Pineapple Slices,1,8590,Internal Rotten (1.00)
+51-Coimbatore-15353,51,Coimbatore,15353,Button Roses,1,22409,Wrong Tagging (1.00)
+51-Kottayam-1005,51,Kottayam,1005,Robusta Banana,1,1821,External Damage/Bruises (1.00)
+51-Delhi-913501,51,Delhi,913501,The Flora Single Sunflower Bouquet,1,52654,Shrivelled / Dry (1.00)
+51-Madurai-32330,51,Madurai,32330,Ooty Baby Carrot,1,6693,External Damage/Bruises (1.00)
+51-Vapi-4517,51,Vapi,4517,Green Peas (Matar),1,4869,External Rotten/ Fungal (1.00)
+51-Hyderabad-7460,51,Hyderabad,7460,Malabar Spinach (Basale),1,153510,External Damage/Bruises (1.00)
+51-Gurgaon-1115,51,Gurgaon,1115,Chikoo,1,55331,External Damage/Bruises (1.00)
+51-Mumbai-1288,51,Mumbai,1288,Spring Onion,7,170780,"Shrivelled / Dry (4.00), Wrong Tagging (2.00), External Damage/Bruises (1.00)"
+51-Bangalore-1100,51,Bangalore,1100,Nagpur Orange,38,268412,"External Damage/Bruises (27.00), Wrong Tagging (6.00), Internal Rotten (4.00), Raw (1.00)"
+51-Thiruvananthapuram-1051,51,Thiruvananthapuram,1051,Coriander Leaves,2,19402,Shrivelled / Dry (2.00)
+51-Erode-505307,51,Erode,505307,Daily Kinnow Orange,1,2995,External Damage/Bruises (1.00)
+51-Delhi-8707,51,Delhi,8707,Small Coconut,1,52654,External Damage/Bruises (1.00)
+51-Ahmedabad-52733,51,Ahmedabad,52733,Flower Mix,1,17780,Shrivelled / Dry (1.00)
+51-Vizag-8535,51,Vizag,8535,Ash Gourd (Whole),1,7207,External Damage/Bruises (1.00)
+51-Bangalore-20422,51,Bangalore,20422,Daily Apple,5,268412,"External Damage/Bruises (3.00), Internal Rotten (2.00)"
+51-Delhi-380604,51,Delhi,380604,Radish with Leaves,1,52654,Shrivelled / Dry (1.00)
+51-Noida-2116,51,Noida,2116,Onion,2,8272,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-5803,51,Bangalore,5803,Banana Leaves,2,268412,Shrivelled / Dry (2.00)
+51-Udaipur-1128,51,Udaipur,1128,Sweet Potato,1,1120,External Damage/Bruises (1.00)
+51-Delhi-963138,51,Delhi,963138,nectr Robusta Banana,2,52654,Raw (2.00)
+51-Bangalore-9009,51,Bangalore,9009,Ash Gourd (Cut Portion),1,268412,External Damage/Bruises (1.00)
+51-Jaipur-240205,51,Jaipur,240205,Green Grapes Sonaka (Seedless),1,15965,External Damage/Bruises (1.00)
+51-Gurgaon-7387,51,Gurgaon,7387,Raw Papaya,2,55331,External Damage/Bruises (2.00)
+51-Pune-1049,51,Pune,1049,Colocasia (Arbi),3,85416,"External Damage/Bruises (2.00), Shrivelled / Dry (1.00)"
+51-Bangalore-11230,51,Bangalore,11230,Mixed Marigold Garland (1.7 - 2 ft),1,268412,Shrivelled / Dry (1.00)
+51-Hyderabad-14589,51,Hyderabad,14589,Sun Gold Kiwi,7,153510,"Wrong Tagging (2.00), Overripe (2.00), Shrivelled / Dry (1.00), Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-990,51,Bangalore,990,Green Amaranthus,6,268412,"Shrivelled / Dry (3.00), Wrong Tagging (2.00), External Damage/Bruises (1.00)"
+51-Bangalore-670683,51,Bangalore,670683,nectr Mandarin Orange,4,268412,"External Damage/Bruises (2.00), Wrong Tagging (1.00), External Rotten/ Fungal (1.00)"
+51-Dehradun-38914,51,Dehradun,38914,Baby Bottle Gourd,1,4661,Internal Rotten (1.00)
+51-Bhubaneswar-1007,51,Bhubaneswar,1007,Yelakki Banana,2,17085,"External Natural Bruises (1.00), External Damage/Bruises (1.00)"
+51-Mumbai-1128,51,Mumbai,1128,Sweet Potato,5,170780,"External Damage/Bruises (4.00), Underweight (packing issue) (1.00)"
+51-Mangaluru-19027,51,Mangaluru,19027,Green Cucumber,2,3646,External Damage/Bruises (2.00)
+51-Kanchipuram-1068,51,Kanchipuram,1068,Sweet Corn,1,4121,External Damage/Bruises (1.00)
+51-Bangalore-4209,51,Bangalore,4209,Coconut Grated,2,268412,"Wrong Tagging (1.00), Internal Rotten (1.00)"
+51-Vapi-5733,51,Vapi,5733,Premium Thai Guava,1,4869,External Damage/Bruises (1.00)
+51-Vijayawada-1128,51,Vijayawada,1128,Sweet Potato,1,8590,External Damage/Bruises (1.00)
+51-Ahmedabad-1100,51,Ahmedabad,1100,Nagpur Orange,3,17780,"Shrivelled / Dry (2.00), External Damage/Bruises (1.00)"
+51-Delhi-1121,51,Delhi,1121,Spinach,10,52654,"Wrong Tagging (5.00), External Damage/Bruises (4.00), Shrivelled / Dry (1.00)"
+51-Pune-7821,51,Pune,7821,English Cucumber,2,85416,"Shrivelled / Dry (1.00), External Damage/Bruises (1.00)"
+51-Noida 1-1083,51,Noida 1,1083,Green Kiwi,1,24409,External Damage/Bruises (1.00)
+51-Hyderabad-2613,51,Hyderabad,2613,Strawberry,25,153510,"External Damage/Bruises (11.00), Wrong Tagging (6.00), Raw (5.00), Underweight (packing issue) (2.00), External Rotten/ Fungal (1.00)"
+51-Kolhapur-1026,51,Kolhapur,1026,Cabbage,1,589,Internal Rotten (1.00)
+51-Trichy-4517,51,Trichy,4517,Green Peas (Matar),1,5411,External Damage/Bruises (1.00)
+51-Bangalore-963138,51,Bangalore,963138,nectr Robusta Banana,25,268412,"External Damage/Bruises (12.00), Wrong Tagging (5.00), External Natural Bruises (3.00), Customer perception / Wrong claim (3.00), Raw (1.00), Internal Rotten (1.00)"
+51-Bangalore-1051,51,Bangalore,1051,Coriander Leaves,6,268412,"Wrong Tagging (4.00), Shrivelled / Dry (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-34585,51,Bangalore,34585,Ooty Chow Chow,1,268412,External Damage/Bruises (1.00)
+51-Bangalore-1036,51,Bangalore,1036,Carrot,7,268412,"External Damage/Bruises (3.00), Wrong Tagging (2.00), Shrivelled / Dry (2.00)"
+51-Central Goa-1116,51,Central Goa,1116,Semi ripe Chikoo,1,25003,Overripe (1.00)
+51-Hosur-1069,51,Hosur,1069,Garlic Peeled,1,,Internal Rotten (1.00)
+51-Kochi-16377,51,Kochi,16377,Sweet Lime,1,43653,External Natural Bruises (1.00)
+51-Patna-1092,51,Patna,1092,Mint Leaves,1,3819,Shrivelled / Dry (1.00)
+51-Bangalore-718001,51,Bangalore,718001,nectr Papaya Single Serve,3,268412,"Wrong Tagging (1.00), Customer perception / Wrong claim (1.00), Raw (1.00)"
+51-Delhi-7811,51,Delhi,7811,Green Pumpkin,1,52654,External Damage/Bruises (1.00)
+51-Chandigarh-1108,51,Chandigarh,1108,Potato,2,8615,"External Damage/Bruises (1.00), External Rotten/ Fungal (1.00)"
+51-Kolkata-1062,51,Kolkata,1062,Dill Leaves,1,32073,Shrivelled / Dry (1.00)
+51-Vizag-1051,51,Vizag,1051,Coriander Leaves,1,7207,Shrivelled / Dry (1.00)
+51-Indore-3383,51,Indore,3383,Diced Papaya,1,6809,Raw (1.00)
+51-Guwahati-19027,51,Guwahati,19027,Green Cucumber,1,2629,External Damage/Bruises (1.00)
+51-Erode-15024,51,Erode,15024,Kateri Brinjal,1,2995,Wrong Tagging (1.00)
+51-Kozhikode-11544,51,Kozhikode,11544,Raw Nendran Banana,1,7079,Customer perception / Wrong claim (1.00)
+51-Kolhapur-1047,51,Kolhapur,1047,Coconut,1,589,Internal Rotten (1.00)
+51-Bangalore-146399,51,Bangalore,146399,nectr Cauliflower,2,268412,"Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Mumbai-5456,51,Mumbai,5456,Lettuce Green,2,170780,External Damage/Bruises (2.00)
+51-Jaipur-1026,51,Jaipur,1026,Cabbage,1,15965,Overripe (1.00)
+51-Mumbai-1068,51,Mumbai,1068,Sweet Corn,4,170780,"Wrong Tagging (2.00), External Damage/Bruises (2.00)"
+51-Jaipur-4599,51,Jaipur,4599,Lady's Finger,1,15965,Wrong Tagging (1.00)
+51-Mumbai-14877,51,Mumbai,14877,Small Cauliflower,1,170780,External Damage/Bruises (1.00)
+51-Mumbai-22920,51,Mumbai,22920,Pigeon Peas,3,170780,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Bhubaneswar-3383,51,Bhubaneswar,3383,Diced Papaya,1,17085,Wrong Tagging (1.00)
+51-Hyderabad-8688,51,Hyderabad,8688,Daily Juice Sweet Lime,2,153510,"External Damage/Bruises (1.00), Overripe (1.00)"
+51-Pune-505307,51,Pune,505307,Daily Kinnow Orange,4,85416,"External Rotten/ Fungal (1.00), Wrong Tagging (1.00), External Natural Bruises (1.00), External Damage/Bruises (1.00)"
+51-Nellore-8707,51,Nellore,8707,Small Coconut,1,,External Damage/Bruises (1.00)
+51-Mumbai-1007,51,Mumbai,1007,Yelakki Banana,4,170780,"External Damage/Bruises (2.00), Wrong Tagging (1.00), Raw (1.00)"
+51-Faridabad-3059,51,Faridabad,3059,Mustard Leaves,1,4877,Shrivelled / Dry (1.00)
+51-Coimbatore-38914,51,Coimbatore,38914,Baby Bottle Gourd,1,22409,Underweight (packing issue) (1.00)
+51-Tirupati-1121,51,Tirupati,1121,Spinach,1,5945,External Damage/Bruises (1.00)
+51-Pune-1009,51,Pune,1009,Cluster Beans - Gawar Phali,1,85416,Overripe (1.00)
+51-Mumbai-135817,51,Mumbai,135817,Farmerr Two Orchids Bouquet,3,170780,"Shrivelled / Dry (2.00), External Damage/Bruises (1.00)"
+51-Vizag-1284,51,Vizag,1284,Indian Tomato,4,7207,"External Damage/Bruises (2.00), External Natural Bruises (1.00), Internal Rotten (1.00)"
+51-Mumbai-1108,51,Mumbai,1108,Potato,21,170780,"External Damage/Bruises (10.00), Wrong Tagging (6.00), Internal Rotten (4.00), Customer perception / Wrong claim (1.00)"
+51-Bangalore-1016,51,Bangalore,1016,Bottle Gourd,3,268412,"External Damage/Bruises (2.00), Customer perception / Wrong claim (1.00)"
+51-Lucknow-2116,51,Lucknow,2116,Onion,1,6523,External Damage/Bruises (1.00)
+51-Bangalore-760880,51,Bangalore,760880,Superplum Papaya Small,5,268412,"Raw (2.00), Customer perception / Wrong claim (2.00), External Damage/Bruises (1.00)"
+51-Bangalore-667319,51,Bangalore,667319,California Hass Medium Avocado,3,268412,"External Damage/Bruises (1.00), Overripe (1.00), Wrong Tagging (1.00)"
+51-Anantapur-3056,51,Anantapur,3056,Red Carrot,1,,Wrong Tagging (1.00)
+51-Kolkata-16377,51,Kolkata,16377,Sweet Lime,2,32073,"Overripe (1.00), Wrong Tagging (1.00)"
+51-Amritsar-1051,51,Amritsar,1051,Coriander Leaves,1,275,Shrivelled / Dry (1.00)
+51-Hyderabad-17011,51,Hyderabad,17011,Red Delicious Apple,2,153510,Internal Rotten (2.00)
+51-Central Goa-11054,51,Central Goa,11054,Bel Patta (Bilva Patra),1,25003,Shrivelled / Dry (1.00)
+51-Gurgaon-1025,51,Gurgaon,1025,Broccoli,4,55331,"External Rotten/ Fungal (3.00), External Damage/Bruises (1.00)"
+51-Bangalore-6746,51,Bangalore,6746,Raw Mango,2,268412,"Wrong Tagging (1.00), Customer perception / Wrong claim (1.00)"
+51-Madurai-4601,51,Madurai,4601,Ooty Carrot (Carrot),1,6693,External Damage/Bruises (1.00)
+51-Indore-2116,51,Indore,2116,Onion,1,6809,External Damage/Bruises (1.00)
+51-Mumbai-8707,51,Mumbai,8707,Small Coconut,4,170780,"External Damage/Bruises (3.00), Wrong Tagging (1.00)"
+51-Chennai-1131,51,Chennai,1131,Kiran Watermelon,13,132555,"Internal Rotten (6.00), External Damage/Bruises (3.00), External Natural Bruises (2.00), Raw (1.00), Customer perception / Wrong claim (1.00)"
+51-Manipal-1100,51,Manipal,1100,Nagpur Orange,1,3782,External Damage/Bruises (1.00)
+51-Mangaluru-63716,51,Mangaluru,63716,Capsicum Tricolour,1,3646,Wrong Tagging (1.00)
+51-Chennai-11581,51,Chennai,11581,Papaya,4,132555,"Raw (3.00), External Rotten/ Fungal (1.00)"
+51-Bangalore-1106,51,Bangalore,1106,Pomegranate,3,268412,"External Damage/Bruises (2.00), Internal Rotten (1.00)"
+51-Pune-2116,51,Pune,2116,Onion,6,85416,"Wrong Tagging (3.00), External Damage/Bruises (2.00), Customer perception / Wrong claim (1.00)"
+51-Noida 1-1121,51,Noida 1,1121,Spinach,3,24409,"Wrong Tagging (2.00), External Damage/Bruises (1.00)"
+51-Ahmedabad-1284,51,Ahmedabad,1284,Indian Tomato,5,17780,"External Damage/Bruises (4.00), Raw (1.00)"
+51-Delhi-15029,51,Delhi,15029,Bathua Leaves,1,52654,Wrong Tagging (1.00)
+51-Chennai-1294,51,Chennai,1294,Gooseberry,3,132555,External Damage/Bruises (3.00)
+51-Nellore-1005,51,Nellore,1005,Robusta Banana,1,,External Damage/Bruises (1.00)
+51-Chennai-5948,51,Chennai,5948,Yam (Cut Portion),1,132555,Internal Rotten (1.00)
+51-Kolkata-1133,51,Kolkata,1133,Green Zucchini,2,32073,External Damage/Bruises (2.00)
+51-Mumbai-17040,51,Mumbai,17040,Durva (Doop) Grass,1,170780,Shrivelled / Dry (1.00)
+51-Bangalore-1007,51,Bangalore,1007,Yelakki Banana,16,268412,"External Damage/Bruises (9.00), Wrong Tagging (3.00), Raw (2.00), Internal Rotten (1.00), External Natural Bruises (1.00)"
+51-Pune-1051,51,Pune,1051,Coriander Leaves,12,85416,"Wrong Tagging (5.00), Shrivelled / Dry (5.00), External Damage/Bruises (2.00)"
+51-Bangalore-159524,51,Bangalore,159524,Black Jumbo Grapes Krishna (Seedless),9,268412,"External Damage/Bruises (5.00), Wrong Tagging (2.00), Underweight (packing issue) (1.00), Taste / water content (1.00)"
+51-Vizag-1100,51,Vizag,1100,Nagpur Orange,4,7207,"External Damage/Bruises (2.00), Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Anantapur-1005,51,Anantapur,1005,Robusta Banana,1,,External Damage/Bruises (1.00)
+51-Bangalore-1284,51,Bangalore,1284,Indian Tomato,40,268412,"External Damage/Bruises (26.00), Raw (5.00), Wrong Tagging (5.00), Internal Rotten (4.00)"
+51-Faridabad-1296,51,Faridabad,1296,Tender Coconut,1,4877,Wrong Tagging (1.00)
+51-Trichy-2116,51,Trichy,2116,Onion,2,5411,"Wrong Tagging (1.00), Customer perception / Wrong claim (1.00)"
+51-Erode-990,51,Erode,990,Green Amaranthus,1,2995,External Damage/Bruises (1.00)
+51-Pune-1037,51,Pune,1037,Cauliflower,2,85416,"Underweight (packing issue) (1.00), Wrong Tagging (1.00)"
+51-Thiruvananthapuram-1005,51,Thiruvananthapuram,1005,Robusta Banana,1,19402,Raw (1.00)
+51-Pune-1025,51,Pune,1025,Broccoli,2,85416,"Shrivelled / Dry (1.00), External Damage/Bruises (1.00)"
+51-Mysore-1296,51,Mysore,1296,Tender Coconut,2,14557,Wrong Tagging (2.00)
+51-Palakkad-1041,51,Palakkad,1041,Green Chilli,1,2133,Wrong Tagging (1.00)
+51-Vizag-1128,51,Vizag,1128,Sweet Potato,1,7207,Wrong Tagging (1.00)
+51-Delhi-2610,51,Delhi,2610,French Beans,1,52654,External Rotten/ Fungal (1.00)
+51-Gurgaon-680979,51,Gurgaon,680979,nectr Avocado,1,55331,Internal Rotten (1.00)
+51-Aurangabad-3057,51,Aurangabad,3057,Kashmir Delicious Apple,1,568,External Damage/Bruises (1.00)
+51-Chennai-1068,51,Chennai,1068,Sweet Corn,2,132555,"External Damage/Bruises (1.00), External Rotten/ Fungal (1.00)"
+51-Bhubaneswar-1131,51,Bhubaneswar,1131,Kiran Watermelon,1,17085,Internal Rotten (1.00)
+51-Bangalore-607909,51,Bangalore,607909,nectr Pineapple Serves Two,3,268412,"Underweight (packing issue) (1.00), Raw (1.00), Wrong Tagging (1.00)"
+51-Chandigarh-6688,51,Chandigarh,6688,Seedless Cucumber,2,8615,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Varanasi-1005,51,Varanasi,1005,Robusta Banana,1,497,External Damage/Bruises (1.00)
+51-Bangalore-14589,51,Bangalore,14589,Sun Gold Kiwi,2,268412,Overripe (2.00)
+51-Ahmedabad-1288,51,Ahmedabad,1288,Spring Onion,1,17780,Shrivelled / Dry (1.00)
+51-Chennai-1050,51,Chennai,1050,Colocasia (Man Kochu),1,132555,External Rotten/ Fungal (1.00)
+51-Hyderabad-3943,51,Hyderabad,3943,Sambar Onion,1,153510,External Damage/Bruises (1.00)
+51-Mysore-1121,51,Mysore,1121,Spinach,2,14557,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Delhi-19027,51,Delhi,19027,Green Cucumber,1,52654,Internal Rotten (1.00)
+51-Vijayawada-15353,51,Vijayawada,15353,Button Roses,1,8590,External Damage/Bruises (1.00)
+51-Aurangabad-8707,51,Aurangabad,8707,Small Coconut,1,568,Customer perception / Wrong claim (1.00)
+51-Bangalore-899146,51,Bangalore,899146,nectr Green Chilli,2,268412,Wrong Tagging (2.00)
+51-Chennai-2609,51,Chennai,2609,Cowpea Beans,1,132555,External Damage/Bruises (1.00)
+51-Kochi-1069,51,Kochi,1069,Garlic Peeled,3,43653,"Internal Rotten (2.00), Wrong Tagging (1.00)"
+51-Kolkata-8962,51,Kolkata,8962,Robusta Banana Mini Pack,1,32073,Raw (1.00)
+51-Kolkata-1025,51,Kolkata,1025,Broccoli,2,32073,"Internal Rotten (1.00), Underweight (packing issue) (1.00)"
+51-Chennai-1066,51,Chennai,1066,Drumstick,1,132555,External Rotten/ Fungal (1.00)
+51-Bangalore-9125,51,Bangalore,9125,Garlic,5,268412,"Customer perception / Wrong claim (2.00), External Damage/Bruises (1.00), Underweight (packing issue) (1.00), Wrong Tagging (1.00)"
+51-Hyderabad-11581,51,Hyderabad,11581,Papaya,3,153510,"External Rotten/ Fungal (1.00), Raw (1.00), External Damage/Bruises (1.00)"
+51-Vijayawada-38914,51,Vijayawada,38914,Baby Bottle Gourd,1,8590,External Damage/Bruises (1.00)
+51-Vijayawada-175981,51,Vijayawada,175981,Minimeal Onion,2,8590,External Damage/Bruises (2.00)
+51-Pune-11485,51,Pune,11485,Persimmon,1,85416,External Damage/Bruises (1.00)
+51-Ahmedabad-45306,51,Ahmedabad,45306,Daily Pomegranate,1,17780,External Damage/Bruises (1.00)
+51-Chennai-4601,51,Chennai,4601,Ooty Carrot (Carrot),5,132555,"External Damage/Bruises (4.00), Wrong Tagging (1.00)"
+51-Gurgaon-1121,51,Gurgaon,1121,Spinach,2,55331,Wrong Tagging (2.00)
+51-Pune-3967,51,Pune,3967,Purple Bharta Brinjal,2,85416,"Shrivelled / Dry (1.00), External Damage/Bruises (1.00)"
+51-Patna-11565,51,Patna,11565,Baby Banana,2,3819,Raw (2.00)
+51-Bangalore-9499,51,Bangalore,9499,Mixed Marigold Flowers,3,268412,"Shrivelled / Dry (2.00), External Damage/Bruises (1.00)"
+51-Gurgaon-4600,51,Gurgaon,4600,Long Purple Brinjal,1,55331,External Rotten/ Fungal (1.00)
+51-Hyderabad-1100,51,Hyderabad,1100,Nagpur Orange,4,153510,"External Damage/Bruises (2.00), Wrong Tagging (1.00), External Natural Bruises (1.00)"
+51-Pune-5450,51,Pune,5450,Custard Apple,4,85416,"Internal Rotten (2.00), Wrong Tagging (1.00), Overripe (1.00)"
+51-Pune-458435,51,Pune,458435,Freshcon Classic Chaat Chutney (Sweet Corn Kernels + Taste Maker) Ready- to -Eat,1,85416,Taste / water content (1.00)
+51-Jaipur-8689,51,Jaipur,8689,Hybrid Tomato,1,15965,External Rotten/ Fungal (1.00)
+51-Vizag-9125,51,Vizag,9125,Garlic,1,7207,Wrong Tagging (1.00)
+51-Hyderabad-1121,51,Hyderabad,1121,Spinach,12,153510,"External Damage/Bruises (7.00), Wrong Tagging (5.00)"
+51-Pune-3943,51,Pune,3943,Sambar Onion,1,85416,Shrivelled / Dry (1.00)
+51-Noida-1133,51,Noida,1133,Green Zucchini,1,8272,External Damage/Bruises (1.00)
+51-Chennai-5795,51,Chennai,5795,Banana Stem,14,132555,"External Damage/Bruises (10.00), Internal Rotten (2.00), Customer perception / Wrong claim (1.00), Wrong Tagging (1.00)"
+51-Bangalore-9422,51,Bangalore,9422,Red Diamond Guava,5,268412,"External Natural Bruises (2.00), External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Gurgaon-11229,51,Gurgaon,11229,Crunchy Shimla Apple Large,4,55331,"Customer perception / Wrong claim (2.00), Underweight (packing issue) (1.00), Internal Rotten (1.00)"
+51-Bangalore-513572,51,Bangalore,513572,nectr Potato,3,268412,External Damage/Bruises (3.00)
+51-Tirupati-45306,51,Tirupati,45306,Daily Pomegranate,1,5945,Internal Rotten (1.00)
+51-Chandigarh-8533,51,Chandigarh,8533,Red Potato,1,8615,Wrong Tagging (1.00)
+51-Pune-1121,51,Pune,1121,Spinach,8,85416,"External Damage/Bruises (5.00), Wrong Tagging (2.00), Overripe (1.00)"
+51-Mysore-3943,51,Mysore,3943,Sambar Onion,2,14557,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Pune-8707,51,Pune,8707,Small Coconut,2,85416,Internal Rotten (2.00)
+51-Bangalore-6483,51,Bangalore,6483,Mandarin Orange,4,268412,"Customer perception / Wrong claim (2.00), Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Kochi-1108,51,Kochi,1108,Potato,2,43653,"External Damage/Bruises (1.00), External Natural Bruises (1.00)"
+51-Central Goa-1128,51,Central Goa,1128,Sweet Potato,3,25003,External Damage/Bruises (3.00)
+51-Bhubaneswar-6331,51,Bhubaneswar,6331,Fenugreek,1,17085,Shrivelled / Dry (1.00)
+51-Bangalore-806641,51,Bangalore,806641,Imported Cherry,1,268412,Underweight (packing issue) (1.00)
+51-Pune-1016,51,Pune,1016,Bottle Gourd,2,85416,Overripe (2.00)
+51-Faridabad-2116,51,Faridabad,2116,Onion,3,4877,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Mysore-7460,51,Mysore,7460,Malabar Spinach (Basale),1,14557,External Damage/Bruises (1.00)
+51-Kolkata-8689,51,Kolkata,8689,Hybrid Tomato,7,32073,"External Damage/Bruises (5.00), External Natural Bruises (2.00)"
+51-Bangalore-2613,51,Bangalore,2613,Strawberry,24,268412,"External Damage/Bruises (16.00), Underweight (packing issue) (5.00), Wrong Tagging (2.00), External Rotten/ Fungal (1.00)"
+51-Kolkata-1026,51,Kolkata,1026,Cabbage,6,32073,"Shrivelled / Dry (5.00), External Damage/Bruises (1.00)"
+51-Bangalore-12677,51,Bangalore,12677,Oyster Mushroom Fresh,5,268412,External Rotten/ Fungal (5.00)
+51-Mumbai-182087,51,Mumbai,182087,Farmerr Five Red Roses Bouquet,1,170780,Shrivelled / Dry (1.00)
+51-Hyderabad-1108,51,Hyderabad,1108,Potato,13,153510,"Wrong Tagging (5.00), External Damage/Bruises (5.00), Internal Rotten (3.00)"
+51-Bikaner-1284,51,Bikaner,1284,Indian Tomato,1,,External Rotten/ Fungal (1.00)
+51-Chennai-99610,51,Chennai,99610,Small Cabbage,1,132555,External Damage/Bruises (1.00)
+51-Gurgaon-1133,51,Gurgaon,1133,Green Zucchini,1,55331,Customer perception / Wrong claim (1.00)
+51-Kochi-8707,51,Kochi,8707,Small Coconut,3,43653,"External Rotten/ Fungal (1.00), Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-15024,51,Bangalore,15024,Kateri Brinjal,2,268412,External Damage/Bruises (2.00)
+51-Bangalore-1066,51,Bangalore,1066,Drumstick,4,268412,"Shrivelled / Dry (3.00), Wrong Tagging (1.00)"
+51-Chennai-4362,51,Chennai,4362,Avocado Semiripe Indian (Butterfruit),2,132555,"Raw (1.00), External Damage/Bruises (1.00)"
+51-Noida 1-670683,51,Noida 1,670683,nectr Mandarin Orange,1,24409,Wrong Tagging (1.00)
+51-Kolkata-11565,51,Kolkata,11565,Baby Banana,2,32073,Raw (2.00)
+51-Bangalore-7458,51,Bangalore,7458,Red Banana,2,268412,"Raw (1.00), Wrong Tagging (1.00)"
+51-Kolkata-1100,51,Kolkata,1100,Nagpur Orange,3,32073,"External Damage/Bruises (2.00), Overripe (1.00)"
+51-Mysore-1113,51,Mysore,1113,Ridge Gourd,1,14557,Internal Rotten (1.00)
+51-Karur-12669,51,Karur,12669,Mahabaleshwar Mulberry,1,,Internal Rotten (1.00)
+51-Mysore-5450,51,Mysore,5450,Custard Apple,1,14557,Raw (1.00)
+51-Thiruvananthapuram-1101,51,Thiruvananthapuram,1101,Papaya,3,19402,"External Natural Bruises (1.00), Raw (1.00), Internal Rotten (1.00)"
+51-Gurgaon-15353,51,Gurgaon,15353,Button Roses,1,55331,Shrivelled / Dry (1.00)
+51-Central Goa-1092,51,Central Goa,1092,Mint Leaves,2,25003,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Noida-7478,51,Noida,7478,Broad Beans,1,8272,External Damage/Bruises (1.00)
+51-Hyderabad-52733,51,Hyderabad,52733,Flower Mix,2,153510,"Customer perception / Wrong claim (1.00), Shrivelled / Dry (1.00)"
+51-Mumbai-6891,51,Mumbai,6891,Ice Apple,1,170780,External Damage/Bruises (1.00)
+51-Pune-8682,51,Pune,8682,Cucumber White,5,85416,"Overripe (2.00), Wrong Tagging (1.00), External Natural Bruises (1.00), External Damage/Bruises (1.00)"
+51-Mangaluru-1294,51,Mangaluru,1294,Gooseberry,1,3646,Wrong Tagging (1.00)
+51-Mangaluru-1133,51,Mangaluru,1133,Green Zucchini,1,3646,Incorrect size (sourcing issue) (1.00)
+51-Chandigarh-1288,51,Chandigarh,1288,Spring Onion,1,8615,External Damage/Bruises (1.00)
+51-Ahmedabad-8684,51,Ahmedabad,8684,Sitara Chilli,1,17780,External Damage/Bruises (1.00)
+51-Bangalore-731859,51,Bangalore,731859,nectr Red & Yellow Bell Peppers,2,268412,"External Damage/Bruises (1.00), Internal Rotten (1.00)"
+51-Delhi-55568,51,Delhi,55568,Baby Lady's Finger,1,52654,Overripe (1.00)
+51-Rajkot-1103,51,Rajkot,1103,Pineapple,1,2103,Overripe (1.00)
+51-Pune-4363,51,Pune,4363,Valencia Orange,1,85416,Underweight (packing issue) (1.00)
+51-Mumbai-8689,51,Mumbai,8689,Hybrid Tomato,8,170780,"Wrong Tagging (2.00), Raw (2.00), External Damage/Bruises (2.00), Underweight (packing issue) (1.00), Customer perception / Wrong claim (1.00)"
+51-Cuddalore-12669,51,Cuddalore,12669,Mahabaleshwar Mulberry,1,,Internal Rotten (1.00)
+51-Vizag-3795,51,Vizag,3795,Ginger,1,7207,Wrong Tagging (1.00)
+51-Lucknow-1284,51,Lucknow,1284,Indian Tomato,1,6523,External Damage/Bruises (1.00)
+51-Bangalore-11440,51,Bangalore,11440,Bangalore Blue Grapes,8,268412,"External Damage/Bruises (7.00), Wrong Tagging (1.00)"
+51-Bangalore-51935,51,Bangalore,51935,Baby Yelakki Banana,6,268412,"External Damage/Bruises (3.00), Raw (1.00), Customer perception / Wrong claim (1.00), Underweight (packing issue) (1.00)"
+51-Mumbai-63716,51,Mumbai,63716,Capsicum Tricolour,2,170780,External Damage/Bruises (2.00)
+51-Kochi-1027,51,Kochi,1027,Green Capsicum,1,43653,Wrong Tagging (1.00)
+51-Hyderabad-27568,51,Hyderabad,27568,Shevanti Flower Mix,3,153510,"External Damage/Bruises (2.00), Shrivelled / Dry (1.00)"
+51-Delhi-1296,51,Delhi,1296,Tender Coconut,10,52654,"Taste / water content (4.00), External Damage/Bruises (3.00), Customer perception / Wrong claim (1.00), Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Bangalore-4600,51,Bangalore,4600,Long Purple Brinjal,1,268412,External Natural Bruises (1.00)
+51-Delhi-211260,51,Delhi,211260,Peeled Sweet Corn,1,52654,Underweight (packing issue) (1.00)
+51-Mumbai-15353,51,Mumbai,15353,Button Roses,7,170780,"Shrivelled / Dry (4.00), Wrong Tagging (2.00), External Damage/Bruises (1.00)"
+51-Mangaluru-1095,51,Mangaluru,1095,Button Mushroom,1,3646,Wrong Tagging (1.00)
+51-Kochi-159524,51,Kochi,159524,Black Jumbo Grapes Krishna (Seedless),2,43653,External Damage/Bruises (2.00)
+51-Nellore-8689,51,Nellore,8689,Hybrid Tomato,1,,Underweight (packing issue) (1.00)
+51-Chennai-90626,51,Chennai,90626,Chow Chow,2,132555,External Damage/Bruises (2.00)
+51-Kolkata-7455,51,Kolkata,7455,Purple Brinjal,2,32073,Internal Rotten (2.00)
+51-Bangalore-7821,51,Bangalore,7821,English Cucumber,5,268412,"Shrivelled / Dry (2.00), External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Bangalore-902508,51,Bangalore,902508,nectr Royal Gala Apple,2,268412,"Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Chandigarh-1296,51,Chandigarh,1296,Tender Coconut,3,8615,"External Damage/Bruises (2.00), Taste / water content (1.00)"
+51-Coimbatore-15035,51,Coimbatore,15035,Vari Brinjal,2,22409,"Customer perception / Wrong claim (1.00), Wrong Tagging (1.00)"
+51-Pune-1068,51,Pune,1068,Sweet Corn,4,85416,"Internal Rotten (2.00), Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Kolkata-7433,51,Kolkata,7433,Imported Avocado - Tanzania,1,32073,External Damage/Bruises (1.00)
+51-Bangalore-515988,51,Bangalore,515988,Ooty Strawberry,1,268412,Raw (1.00)
+51-Mumbai-5733,51,Mumbai,5733,Premium Thai Guava,7,170780,"External Damage/Bruises (6.00), External Rotten/ Fungal (1.00)"
+51-Chennai-111359,51,Chennai,111359,Farmerr Dried Flower Mixed Bouquet,1,132555,External Damage/Bruises (1.00)
+51-Bangalore-1113,51,Bangalore,1113,Ridge Gourd,7,268412,"External Damage/Bruises (3.00), Internal Rotten (2.00), Wrong Tagging (2.00)"
+51-Aurangabad-5733,51,Aurangabad,5733,Premium Thai Guava,1,568,Underweight (packing issue) (1.00)
+51-Delhi-1037,51,Delhi,1037,Cauliflower,7,52654,"External Damage/Bruises (3.00), Underweight (packing issue) (3.00), Wrong Tagging (1.00)"
+51-Pune-990,51,Pune,990,Green Amaranthus,2,85416,External Damage/Bruises (2.00)
+51-Khammam-11817,51,Khammam,11817,Longan,1,2680,Wrong Tagging (1.00)
+51-Pune-14589,51,Pune,14589,Sun Gold Kiwi,2,85416,"Overripe (1.00), External Damage/Bruises (1.00)"
+51-Hyderabad-4597,51,Hyderabad,4597,Coccinia,6,153510,"Wrong Tagging (3.00), Underweight (packing issue) (1.00), Customer perception / Wrong claim (1.00), Overripe (1.00)"
+51-Bangalore-9418,51,Bangalore,9418,Indian Snacky Apple,7,268412,"External Damage/Bruises (4.00), Customer perception / Wrong claim (2.00), Wrong Tagging (1.00)"
+51-Mysore-5733,51,Mysore,5733,Premium Thai Guava,1,14557,Raw (1.00)
+51-Kochi-11558,51,Kochi,11558,Indian Blueberries,1,43653,External Damage/Bruises (1.00)
+51-Mumbai-15035,51,Mumbai,15035,Vari Brinjal,1,170780,External Damage/Bruises (1.00)
+51-Mumbai-3380,51,Mumbai,3380,Peeled Pomegranate,1,170780,Internal Rotten (1.00)
+51-Mumbai-2610,51,Mumbai,2610,French Beans,4,170780,"Wrong Tagging (2.00), External Damage/Bruises (1.00), Underweight (packing issue) (1.00)"
+51-Coimbatore-5733,51,Coimbatore,5733,Premium Thai Guava,1,22409,Customer perception / Wrong claim (1.00)
+51-Kollam-4209,51,Kollam,4209,Coconut Grated,1,6117,External Damage/Bruises (1.00)
+51-Kolkata-1092,51,Kolkata,1092,Mint Leaves,2,32073,"Shrivelled / Dry (1.00), External Damage/Bruises (1.00)"
+51-Chandigarh-1037,51,Chandigarh,1037,Cauliflower,2,8615,"External Natural Bruises (1.00), Wrong Tagging (1.00)"
+51-Delhi-12677,51,Delhi,12677,Oyster Mushroom Fresh,1,52654,Wrong Tagging (1.00)
+51-Pondicherry-3795,51,Pondicherry,3795,Ginger,1,12369,Underweight (packing issue) (1.00)
+51-Ahmedabad-7478,51,Ahmedabad,7478,Broad Beans,2,17780,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Warangal-15353,51,Warangal,15353,Button Roses,1,6372,Shrivelled / Dry (1.00)
+51-Thanjavur-5948,51,Thanjavur,5948,Yam (Cut Portion),1,1700,External Rotten/ Fungal (1.00)
+51-Ahmedabad-8533,51,Ahmedabad,8533,Red Potato,1,17780,External Damage/Bruises (1.00)
+51-Gurgaon-874167,51,Gurgaon,874167,nectr Onion,2,55331,"Wrong Tagging (1.00), Customer perception / Wrong claim (1.00)"
+51-Ranchi-4600,51,Ranchi,4600,Long Purple Brinjal,1,2676,Shrivelled / Dry (1.00)
+51-Bangalore-1056,51,Bangalore,1056,Madras Cucumber,2,268412,"Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-465837,51,Bangalore,465837,nectr Baby Cabbage,1,268412,External Damage/Bruises (1.00)
+51-Mumbai-4563,51,Mumbai,4563,Bitter Gourd,1,170780,Wrong Tagging (1.00)
+51-Vadodara-1069,51,Vadodara,1069,Garlic Peeled,1,4840,External Damage/Bruises (1.00)
+51-Guwahati-1108,51,Guwahati,1108,Potato,1,2629,Internal Rotten (1.00)
+51-Vizag-7043,51,Vizag,7043,Brinjal Nagpur,2,7207,External Damage/Bruises (2.00)
+51-Mumbai-5948,51,Mumbai,5948,Yam (Cut Portion),1,170780,Customer perception / Wrong claim (1.00)
+51-Bangalore-7479,51,Bangalore,7479,Figs,3,268412,External Damage/Bruises (3.00)
+51-Surat-5456,51,Surat,5456,Lettuce Green,2,4840,"External Damage/Bruises (1.00), Internal Rotten (1.00)"
+51-Pune-6132,51,Pune,6132,Small Green Capsicum,1,85416,Shrivelled / Dry (1.00)
+51-Surat-3056,51,Surat,3056,Red Carrot,1,4840,Shrivelled / Dry (1.00)
+51-Bangalore-320031,51,Bangalore,320031,nectr Ooty Carrot With Leaves,2,268412,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Vizag-4517,51,Vizag,4517,Green Peas (Matar),2,7207,"Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Chennai-5132,51,Chennai,5132,Curry Leaves,2,132555,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Mumbai-11581,51,Mumbai,11581,Papaya,6,170780,"External Damage/Bruises (3.00), Raw (2.00), Wrong Tagging (1.00)"
+51-Thrissur-1131,51,Thrissur,1131,Kiran Watermelon,2,16071,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00)"
+51-Bhopal-3797,51,Bhopal,3797,Red & Yellow Bell Peppers,1,1918,External Damage/Bruises (1.00)
+51-Noida 1-4517,51,Noida 1,4517,Green Peas (Matar),6,24409,"External Damage/Bruises (3.00), Shrivelled / Dry (2.00), Underweight (packing issue) (1.00)"
+51-Kakinada-1079,51,Kakinada,1079,Imported Red Globe Grapes,1,1832,External Rotten/ Fungal (1.00)
+51-Chandigarh-1095,51,Chandigarh,1095,Button Mushroom,1,8615,Underweight (packing issue) (1.00)
+51-Central Goa-1025,51,Central Goa,1025,Broccoli,2,25003,"Overripe (1.00), Shrivelled / Dry (1.00)"
+51-Chennai-1051,51,Chennai,1051,Coriander Leaves,2,132555,"Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Varanasi-1082,51,Varanasi,1082,Guava Indian,1,497,Overripe (1.00)
+51-Rajahmundry-11817,51,Rajahmundry,11817,Longan,2,5074,"Customer perception / Wrong claim (1.00), Internal Rotten (1.00)"
+51-Gurgaon-481868,51,Gurgaon,481868,Cherry Tomato,1,55331,Internal Rotten (1.00)
+51-Madurai-251428,51,Madurai,251428,Farmerr Single Bold Flower Dried Flowers Bouquet,1,6693,External Damage/Bruises (1.00)
+51-Bhubaneswar-1082,51,Bhubaneswar,1082,Guava Indian,1,17085,External Natural Bruises (1.00)
+51-Chennai-9418,51,Chennai,9418,Indian Snacky Apple,3,132555,"Raw (1.00), Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Meerut-1005,51,Meerut,1005,Robusta Banana,1,2549,External Damage/Bruises (1.00)
+51-Delhi-11565,51,Delhi,11565,Baby Banana,6,52654,"Raw (4.00), External Natural Bruises (1.00), External Damage/Bruises (1.00)"
+51-Jaipur-1037,51,Jaipur,1037,Cauliflower,1,15965,Wrong Tagging (1.00)
+51-Vizag-1066,51,Vizag,1066,Drumstick,2,7207,"External Natural Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Bangalore-649693,51,Bangalore,649693,Kyari Dried Flower Gift & Decor Bouquet (4 stems),1,268412,Wrong Tagging (1.00)
+51-Karimnagar-1026,51,Karimnagar,1026,Cabbage,1,1980,External Damage/Bruises (1.00)
+51-Chennai-135817,51,Chennai,135817,Farmerr Two Orchids Bouquet,1,132555,External Damage/Bruises (1.00)
+51-Chennai-4563,51,Chennai,4563,Bitter Gourd,1,132555,External Damage/Bruises (1.00)
+51-Bangalore-590836,51,Bangalore,590836,Freshcon Boiled Kala Chana (Black Chickpeas),1,268412,External Damage/Bruises (1.00)
+51-Guwahati-3056,51,Guwahati,3056,Red Carrot,1,2629,External Damage/Bruises (1.00)
+51-Chennai-20763,51,Chennai,20763,Small Bitter Gourd,1,132555,Shrivelled / Dry (1.00)
+51-Central Goa-1108,51,Central Goa,1108,Potato,2,25003,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Gurgaon-1137,51,Gurgaon,1137,Yellow Zucchini,1,55331,External Damage/Bruises (1.00)
+51-Mumbai-702570,51,Mumbai,702570,Sponge Gourd by KisanKonnect,1,170780,External Damage/Bruises (1.00)
+51-Mumbai-1026,51,Mumbai,1026,Cabbage,2,170780,"Shrivelled / Dry (1.00), External Damage/Bruises (1.00)"
+51-Delhi-6331,51,Delhi,6331,Fenugreek,5,52654,"Shrivelled / Dry (3.00), Wrong Tagging (2.00)"
+51-Hyderabad-13208,51,Hyderabad,13208,Mango Ginger,1,153510,Shrivelled / Dry (1.00)
+51-Bangalore-2116,51,Bangalore,2116,Onion,9,268412,"Customer perception / Wrong claim (4.00), External Damage/Bruises (3.00), Wrong Tagging (2.00)"
+51-Vijayawada-1036,51,Vijayawada,1036,Carrot,3,8590,"External Damage/Bruises (2.00), Customer perception / Wrong claim (1.00)"
+51-Vapi-1131,51,Vapi,1131,Kiran Watermelon,1,4869,Customer perception / Wrong claim (1.00)
+51-Hyderabad-1005,51,Hyderabad,1005,Robusta Banana,13,153510,"External Natural Bruises (6.00), External Damage/Bruises (4.00), Wrong Tagging (2.00), Internal Rotten (1.00)"
+51-Dindigul-11821,51,Dindigul,11821,Ooty Beetroot,1,,Customer perception / Wrong claim (1.00)
+51-Ajmer-8689,51,Ajmer,8689,Hybrid Tomato,1,773,External Damage/Bruises (1.00)
+51-Noida 1-649693,51,Noida 1,649693,Kyari Dried Flower Gift & Decor Bouquet (4 stems),1,24409,External Damage/Bruises (1.00)
+51-Central Goa-1007,51,Central Goa,1007,Yelakki Banana,1,25003,External Damage/Bruises (1.00)
+51-Vijayawada-1079,51,Vijayawada,1079,Imported Red Globe Grapes,1,8590,Customer perception / Wrong claim (1.00)
+51-Hyderabad-3967,51,Hyderabad,3967,Purple Bharta Brinjal,1,153510,Wrong Tagging (1.00)
+51-Noida-1025,51,Noida,1025,Broccoli,1,8272,External Damage/Bruises (1.00)
+51-Hyderabad-1079,51,Hyderabad,1079,Imported Red Globe Grapes,1,153510,External Damage/Bruises (1.00)
+51-Bangalore-795548,51,Bangalore,795548,nectr Broccoli,5,268412,"External Rotten/ Fungal (3.00), Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Coimbatore-4599,51,Coimbatore,4599,Lady's Finger,3,22409,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Mysore-7470,51,Mysore,7470,Betel Leaf (Fresh),1,14557,External Damage/Bruises (1.00)
+51-Guwahati-1121,51,Guwahati,1121,Spinach,1,2629,External Damage/Bruises (1.00)
+51-Pune-1128,51,Pune,1128,Sweet Potato,2,85416,"Underweight (packing issue) (1.00), Wrong Tagging (1.00)"
+51-Trichy-1128,51,Trichy,1128,Sweet Potato,1,5411,Shrivelled / Dry (1.00)
+51-Pune-11054,51,Pune,11054,Bel Patta (Bilva Patra),1,85416,Shrivelled / Dry (1.00)
+51-Lucknow-1296,51,Lucknow,1296,Tender Coconut,1,6523,Wrong Tagging (1.00)
+51-Ahmedabad-3056,51,Ahmedabad,3056,Red Carrot,1,17780,Shrivelled / Dry (1.00)
+51-Gurgaon-1100,51,Gurgaon,1100,Nagpur Orange,3,55331,"External Damage/Bruises (2.00), External Natural Bruises (1.00)"
+51-Vapi-736728,51,Vapi,736728,Bobby Muskmelon (White Flesh),1,4869,Raw (1.00)
+51-Noida-1013,51,Noida,1013,Beetroot,1,8272,Wrong Tagging (1.00)
+51-Bangalore-4563,51,Bangalore,4563,Bitter Gourd,2,268412,"Overripe (1.00), External Damage/Bruises (1.00)"
+51-Thiruvananthapuram-4209,51,Thiruvananthapuram,4209,Coconut Grated,1,19402,External Damage/Bruises (1.00)
+51-Erode-32330,51,Erode,32330,Ooty Baby Carrot,1,2995,Wrong Tagging (1.00)
+51-Coimbatore-1294,51,Coimbatore,1294,Gooseberry,1,22409,Wrong Tagging (1.00)
+51-Mumbai-51935,51,Mumbai,51935,Baby Yelakki Banana,2,170780,External Natural Bruises (2.00)
+51-Chennai-1016,51,Chennai,1016,Bottle Gourd,1,132555,Wrong Tagging (1.00)
+51-Ahmedabad-1082,51,Ahmedabad,1082,Guava Indian,1,17780,Overripe (1.00)
+51-Bangalore-1047,51,Bangalore,1047,Coconut,2,268412,"Underweight (packing issue) (1.00), Internal Rotten (1.00)"
+51-Delhi-67188,51,Delhi,67188,Indian Raspberry,1,52654,Wrong Tagging (1.00)
+51-Pune-11581,51,Pune,11581,Papaya,3,85416,"Customer perception / Wrong claim (1.00), Raw (1.00), Wrong Tagging (1.00)"
+51-Thrissur-1025,51,Thrissur,1025,Broccoli,1,16071,Customer perception / Wrong claim (1.00)
+51-Belgaum-1013,51,Belgaum,1013,Beetroot,1,2348,External Damage/Bruises (1.00)
+51-Hyderabad-2610,51,Hyderabad,2610,French Beans,4,153510,"Wrong Tagging (2.00), Internal Rotten (1.00), Overripe (1.00)"
+51-Pune-45306,51,Pune,45306,Daily Pomegranate,3,85416,"External Damage/Bruises (2.00), Underweight (packing issue) (1.00)"
+51-Indore-1026,51,Indore,1026,Cabbage,1,6809,Wrong Tagging (1.00)
+51-Rajahmundry-1113,51,Rajahmundry,1113,Ridge Gourd,3,5074,"External Damage/Bruises (1.00), Internal Rotten (1.00), External Rotten/ Fungal (1.00)"
+51-Hyderabad-736728,51,Hyderabad,736728,Bobby Muskmelon (White Flesh),1,153510,External Rotten/ Fungal (1.00)
+51-Bangalore-2609,51,Bangalore,2609,Cowpea Beans,4,268412,External Damage/Bruises (4.00)
+51-Thrissur-240205,51,Thrissur,240205,Green Grapes Sonaka (Seedless),1,16071,External Damage/Bruises (1.00)
+51-Pune-1079,51,Pune,1079,Imported Red Globe Grapes,1,85416,Wrong Tagging (1.00)
+51-Mumbai-1047,51,Mumbai,1047,Coconut,4,170780,"Customer perception / Wrong claim (2.00), Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Mumbai-7433,51,Mumbai,7433,Imported Avocado - Tanzania,14,170780,"Raw (6.00), Overripe (3.00), Customer perception / Wrong claim (1.00), Internal Rotten (1.00), Underweight (packing issue) (1.00), Taste / water content (1.00), Wrong Tagging (1.00)"
+51-Vellore-9418,51,Vellore,9418,Indian Snacky Apple,1,5553,External Damage/Bruises (1.00)
+51-Bangalore-680979,51,Bangalore,680979,nectr Avocado,7,268412,"Wrong Tagging (3.00), Internal Rotten (1.00), Raw (1.00), Overripe (1.00), External Damage/Bruises (1.00)"
+51-Pune-5132,51,Pune,5132,Curry Leaves,2,85416,"Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Bhubaneswar-10417,51,Bhubaneswar,10417,Water Chestnut,2,17085,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00)"
+51-Tirupati-2116,51,Tirupati,2116,Onion,1,5945,Customer perception / Wrong claim (1.00)
+51-Mumbai-812053,51,Mumbai,812053,The Flora Three Purple chrysanthemum,1,170780,Shrivelled / Dry (1.00)
+51-Mumbai-5796,51,Mumbai,5796,Banana Flower,1,170780,External Damage/Bruises (1.00)
+51-Kolkata-1121,51,Kolkata,1121,Spinach,4,32073,External Damage/Bruises (4.00)
+51-Bangalore-997,51,Bangalore,997,Royal Gala Apple,10,268412,"Internal Rotten (4.00), External Damage/Bruises (4.00), External Rotten/ Fungal (1.00), Wrong Tagging (1.00)"
+51-Bangalore-1294,51,Bangalore,1294,Gooseberry,5,268412,"External Natural Bruises (3.00), External Damage/Bruises (2.00)"
+51-Cuttack-1121,51,Cuttack,1121,Spinach,1,2192,External Rotten/ Fungal (1.00)
+51-Jodhpur-3795,51,Jodhpur,3795,Ginger,1,215,Wrong Tagging (1.00)
+51-Salem-1288,51,Salem,1288,Spring Onion,1,10101,Shrivelled / Dry (1.00)
+51-Central Goa-9418,51,Central Goa,9418,Indian Snacky Apple,2,25003,"Raw (1.00), Internal Rotten (1.00)"
+51-Ludhiana-2116,51,Ludhiana,2116,Onion,1,1551,Customer perception / Wrong claim (1.00)
+51-Nashik-17011,51,Nashik,17011,Red Delicious Apple,2,4939,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Faridabad-4564,51,Faridabad,4564,Small Brinjal,1,4877,External Damage/Bruises (1.00)
+51-Vizag-5132,51,Vizag,5132,Curry Leaves,1,7207,Wrong Tagging (1.00)
+51-Mumbai-2611,51,Mumbai,2611,Green Peas,5,170780,External Damage/Bruises (5.00)
+51-Kanpur-1095,51,Kanpur,1095,Button Mushroom,1,598,External Damage/Bruises (1.00)
+51-Hyderabad-1037,51,Hyderabad,1037,Cauliflower,9,153510,"Underweight (packing issue) (5.00), External Damage/Bruises (2.00), Wrong Tagging (1.00), Internal Rotten (1.00)"
+51-Vizag-1082,51,Vizag,1082,Guava Indian,1,7207,Wrong Tagging (1.00)
+51-Hyderabad-38914,51,Hyderabad,38914,Baby Bottle Gourd,3,153510,"Customer perception / Wrong claim (2.00), Wrong Tagging (1.00)"
+51-Noida-9366,51,Noida,9366,Organically Grown Pineapple,1,8272,Raw (1.00)
+51-Kurnool-1036,51,Kurnool,1036,Carrot,1,4588,External Damage/Bruises (1.00)
+51-Noida 1-3056,51,Noida 1,3056,Red Carrot,2,24409,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Hyderabad-255541,51,Hyderabad,255541,Unripe Imported Avocado,1,153510,External Damage/Bruises (1.00)
+51-Bangalore-1005,51,Bangalore,1005,Robusta Banana,13,268412,"External Damage/Bruises (7.00), External Natural Bruises (2.00), Raw (1.00), Wrong Tagging (1.00), Customer perception / Wrong claim (1.00), Internal Rotten (1.00)"
+51-Ahmedabad-1107,51,Ahmedabad,1107,Baby Potato,1,17780,Wrong Tagging (1.00)
+51-Vijayawada-20422,51,Vijayawada,20422,Daily Apple,1,8590,Raw (1.00)
+51-Nagpur-4212,51,Nagpur,4212,Guava Cut,1,5313,Raw (1.00)
+51-Pune-1036,51,Pune,1036,Carrot,1,85416,Shrivelled / Dry (1.00)
+51-Bangalore-11229,51,Bangalore,11229,Crunchy Shimla Apple Large,3,268412,"External Damage/Bruises (2.00), Internal Rotten (1.00)"
+51-Salem-1100,51,Salem,1100,Nagpur Orange,1,10101,External Damage/Bruises (1.00)
+51-Salem-1026,51,Salem,1026,Cabbage,1,10101,Wrong Tagging (1.00)
+51-Mumbai-45306,51,Mumbai,45306,Daily Pomegranate,2,170780,"Customer perception / Wrong claim (1.00), Internal Rotten (1.00)"
+51-Delhi-255541,51,Delhi,255541,Unripe Imported Avocado,1,52654,Customer perception / Wrong claim (1.00)
+51-Mysore-974304,51,Mysore,974304,Hybrid Curry Tomato ( Fully Ripe),1,14557,Raw (1.00)
+51-Tirunelveli-1284,51,Tirunelveli,1284,Indian Tomato,1,3374,External Damage/Bruises (1.00)
+51-Kakinada-27568,51,Kakinada,27568,Shevanti Flower Mix,2,1832,Shrivelled / Dry (2.00)
+51-Bangalore-1069,51,Bangalore,1069,Garlic Peeled,3,268412,"Internal Rotten (1.00), External Rotten/ Fungal (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-1289,51,Bangalore,1289,Raw Banana,1,268412,Customer perception / Wrong claim (1.00)
+51-Pune-1296,51,Pune,1296,Tender Coconut,3,85416,"Wrong Tagging (1.00), External Rotten/ Fungal (1.00), Taste / water content (1.00)"
+51-Surat-5933,51,Surat,5933,Basil,1,4840,Wrong Tagging (1.00)
+51-Bangalore-716369,51,Bangalore,716369,nectr Sambar Onion,2,268412,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00)"
+51-Mumbai-2969,51,Mumbai,2969,Imported Blueberry (From Peru),1,170780,External Damage/Bruises (1.00)
+51-Vijayawada-9497,51,Vijayawada,9497,Yellow Shevanti Flowers,1,8590,Shrivelled / Dry (1.00)
+51-Chennai-6483,51,Chennai,6483,Mandarin Orange,1,132555,External Damage/Bruises (1.00)
+51-Kannur-1294,51,Kannur,1294,Gooseberry,1,,Wrong Tagging (1.00)
+51-Vellore-15352,51,Vellore,15352,Local Beans (Averekai),1,5553,External Rotten/ Fungal (1.00)
+51-Gurgaon-67188,51,Gurgaon,67188,Indian Raspberry,2,55331,External Damage/Bruises (2.00)
+51-Bangalore-5132,51,Bangalore,5132,Curry Leaves,4,268412,"Wrong Tagging (3.00), Shrivelled / Dry (1.00)"
+51-Kozhikode-1082,51,Kozhikode,1082,Guava Indian,1,7079,External Damage/Bruises (1.00)
+51-Bangalore-668703,51,Bangalore,668703,nectr Purple Bharta Brinjal,2,268412,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Pune-15035,51,Pune,15035,Vari Brinjal,2,85416,"Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Vizag-1068,51,Vizag,1068,Sweet Corn,2,7207,"Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Mangaluru-11817,51,Mangaluru,11817,Longan,1,3646,Customer perception / Wrong claim (1.00)
+51-Nagpur-21211,51,Nagpur,21211,Papaya,1,5313,Underweight (packing issue) (1.00)
+51-Gwalior-1128,51,Gwalior,1128,Sweet Potato,1,725,Wrong Tagging (1.00)
+51-Hyderabad-7479,51,Hyderabad,7479,Figs,4,153510,"External Damage/Bruises (2.00), Wrong Tagging (1.00), Raw (1.00)"
+51-Kozhikode-13208,51,Kozhikode,13208,Mango Ginger,1,7079,Shrivelled / Dry (1.00)
+51-Bangalore-1092,51,Bangalore,1092,Mint Leaves,10,268412,"Shrivelled / Dry (9.00), Wrong Tagging (1.00)"
+51-Noida-9418,51,Noida,9418,Indian Snacky Apple,2,8272,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Trichy-17057,51,Trichy,17057,Mango Totapuri Ripe Supreme,1,5411,Raw (1.00)
+51-Vijayawada-4325,51,Vijayawada,4325,Crunchy Shimla Apple,1,8590,Customer perception / Wrong claim (1.00)
+51-Hyderabad-6331,51,Hyderabad,6331,Fenugreek,6,153510,"Underweight (packing issue) (3.00), Shrivelled / Dry (2.00), Wrong Tagging (1.00)"
+51-Gurgaon-6331,51,Gurgaon,6331,Fenugreek,5,55331,Shrivelled / Dry (5.00)
+51-Thiruvananthapuram-9125,51,Thiruvananthapuram,9125,Garlic,1,19402,Wrong Tagging (1.00)
+51-Hyderabad-1131,51,Hyderabad,1131,Kiran Watermelon,5,153510,"Internal Rotten (2.00), Raw (1.00), Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-5948,51,Bangalore,5948,Yam (Cut Portion),2,268412,External Damage/Bruises (2.00)
+51-Central Goa-11565,51,Central Goa,11565,Baby Banana,3,25003,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Ajmer-1009,51,Ajmer,1009,Cluster Beans - Gawar Phali,1,773,External Damage/Bruises (1.00)
+51-Pondicherry-1101,51,Pondicherry,1101,Papaya,1,12369,Raw (1.00)
+51-Surat-2116,51,Surat,2116,Onion,1,4840,External Damage/Bruises (1.00)
+51-Ahmedabad-8690,51,Ahmedabad,8690,Sweet Tamarind,1,17780,Customer perception / Wrong claim (1.00)
+51-Mysore-1007,51,Mysore,1007,Yelakki Banana,1,14557,External Damage/Bruises (1.00)
+51-Pune-12668,51,Pune,12668,Chameli Ber,1,85416,Overripe (1.00)
+51-Chennai-1025,51,Chennai,1025,Broccoli,4,132555,"Overripe (2.00), Shrivelled / Dry (1.00), External Rotten/ Fungal (1.00)"
+51-Kolkata-1101,51,Kolkata,1101,Papaya,1,32073,Raw (1.00)
+51-Hyderabad-1045,51,Hyderabad,1045,Pikador Green Chilli,1,153510,External Damage/Bruises (1.00)
+51-Hyderabad-7386,51,Hyderabad,7386,Lemongrass,1,153510,Shrivelled / Dry (1.00)
+51-Karimnagar-1016,51,Karimnagar,1016,Bottle Gourd,1,1980,External Damage/Bruises (1.00)
+51-Hyderabad-4599,51,Hyderabad,4599,Lady's Finger,11,153510,"External Natural Bruises (4.00), Overripe (3.00), Wrong Tagging (2.00), External Damage/Bruises (2.00)"
+51-Pune-1027,51,Pune,1027,Green Capsicum,2,85416,External Damage/Bruises (2.00)
+51-Jaipur-2116,51,Jaipur,2116,Onion,1,15965,External Damage/Bruises (1.00)
+51-Noida 1-1047,51,Noida 1,1047,Coconut,1,24409,Wrong Tagging (1.00)
+51-Mysore-1284,51,Mysore,1284,Indian Tomato,2,14557,"Wrong Tagging (1.00), Internal Rotten (1.00)"
+51-Thrissur-4563,51,Thrissur,4563,Bitter Gourd,2,16071,"Overripe (1.00), External Damage/Bruises (1.00)"
+51-Nashik-1128,51,Nashik,1128,Sweet Potato,1,4939,Shrivelled / Dry (1.00)
+51-Kolkata-32331,51,Kolkata,32331,Yellow Marigold Flowers,1,32073,Shrivelled / Dry (1.00)
+51-Kanchipuram-149121,51,Kanchipuram,149121,Green Locarno Lettuce Hydroponically Grown,1,4121,External Damage/Bruises (1.00)
+51-Vadodara-3059,51,Vadodara,3059,Mustard Leaves,1,4840,Shrivelled / Dry (1.00)
+51-Bangalore-55568,51,Bangalore,55568,Baby Lady's Finger,3,268412,External Damage/Bruises (3.00)
+51-Noida 1-17040,51,Noida 1,17040,Durva (Doop) Grass,1,24409,Wrong Tagging (1.00)
+51-Delhi-837212,51,Delhi,837212,Basil,1,52654,External Damage/Bruises (1.00)
+51-Dehradun-1068,51,Dehradun,1068,Sweet Corn,1,4661,External Rotten/ Fungal (1.00)
+51-Thiruvananthapuram-1284,51,Thiruvananthapuram,1284,Indian Tomato,1,19402,External Damage/Bruises (1.00)
+51-Noida 1-1101,51,Noida 1,1101,Papaya,2,24409,"External Damage/Bruises (1.00), External Rotten/ Fungal (1.00)"
+51-Thiruvananthapuram-1056,51,Thiruvananthapuram,1056,Madras Cucumber,3,19402,"Overripe (1.00), External Natural Bruises (1.00), External Damage/Bruises (1.00)"
+51-Mumbai-26727,51,Mumbai,26727,Muscat Green Grapes,1,170780,External Damage/Bruises (1.00)
+51-Noida 1-3795,51,Noida 1,3795,Ginger,1,24409,Wrong Tagging (1.00)
+51-Hyderabad-1049,51,Hyderabad,1049,Colocasia (Arbi),1,153510,Shrivelled / Dry (1.00)
+51-Vijayawada-997,51,Vijayawada,997,Royal Gala Apple,1,8590,Customer perception / Wrong claim (1.00)
+51-Trichy-1108,51,Trichy,1108,Potato,1,5411,External Damage/Bruises (1.00)
+51-Kollam-4068,51,Kollam,4068,Pumpkin Cut,1,6117,Internal Rotten (1.00)
+51-Anantapur-15024,51,Anantapur,15024,Kateri Brinjal,1,,Wrong Tagging (1.00)
+51-Varanasi-1108,51,Varanasi,1108,Potato,1,497,External Damage/Bruises (1.00)
+51-Hyderabad-2168,51,Hyderabad,2168,Premium Kinnow Orange,3,153510,"External Damage/Bruises (1.00), Wrong Tagging (1.00), External Rotten/ Fungal (1.00)"
+51-Noida-26690,51,Noida,26690,nectr gooseberry,1,8272,External Damage/Bruises (1.00)
+51-Bangalore-794731,51,Bangalore,794731,nectr Unchopped Red Tender Coconut,1,268412,Customer perception / Wrong claim (1.00)
+51-Delhi-146399,51,Delhi,146399,nectr Cauliflower,2,52654,"External Damage/Bruises (1.00), Internal Rotten (1.00)"
+51-Nellore-5005,51,Nellore,5005,Sweet Beauty Red Pear,1,,Internal Rotten (1.00)
+51-Hyderabad-997,51,Hyderabad,997,Royal Gala Apple,1,153510,External Damage/Bruises (1.00)
+51-Surat-1037,51,Surat,1037,Cauliflower,1,4840,Wrong Tagging (1.00)
+51-Trichy-5733,51,Trichy,5733,Premium Thai Guava,1,5411,External Damage/Bruises (1.00)
+51-Mumbai-15221,51,Mumbai,15221,Black Grapes Sharad (Seedless),1,170780,External Damage/Bruises (1.00)
+51-Noida-625882,51,Noida,625882,nectr Yellow Zucchini,1,8272,External Rotten/ Fungal (1.00)
+51-Ranchi-2116,51,Ranchi,2116,Onion,1,2676,Wrong Tagging (1.00)
+51-Gurgaon-45306,51,Gurgaon,45306,Daily Pomegranate,1,55331,External Natural Bruises (1.00)
+51-Nellore-175981,51,Nellore,175981,Minimeal Onion,1,,Customer perception / Wrong claim (1.00)
+51-Kollam-7433,51,Kollam,7433,Imported Avocado - Tanzania,1,6117,Internal Rotten (1.00)
+51-Silchar-4600,51,Silchar,4600,Long Purple Brinjal,1,930,Internal Rotten (1.00)
+51-Ahmedabad-1026,51,Ahmedabad,1026,Cabbage,1,17780,External Damage/Bruises (1.00)
+51-Bangalore-5450,51,Bangalore,5450,Custard Apple,8,268412,"External Damage/Bruises (4.00), Raw (3.00), Internal Rotten (1.00)"
+51-Kolkata-505307,51,Kolkata,505307,Daily Kinnow Orange,2,32073,"Taste / water content (1.00), External Natural Bruises (1.00)"
+51-Chennai-15221,51,Chennai,15221,Black Grapes Sharad (Seedless),2,132555,"External Damage/Bruises (1.00), Customer perception / Wrong claim (1.00)"
+51-Hyderabad-5798,51,Hyderabad,5798,Gongura Leaves,7,153510,"Shrivelled / Dry (3.00), External Damage/Bruises (2.00), Incorrect size (sourcing issue) (1.00), Underweight (packing issue) (1.00)"
+51-Salem-11440,51,Salem,11440,Bangalore Blue Grapes,1,10101,External Damage/Bruises (1.00)
+51-Chennai-4517,51,Chennai,4517,Green Peas (Matar),8,132555,"Shrivelled / Dry (5.00), Wrong Tagging (2.00), External Rotten/ Fungal (1.00)"
+51-Thoothukudi-17052,51,Thoothukudi,17052,Mango Lalbagh Sindhura (Small),1,3590,Internal Rotten (1.00)
+51-Delhi-1294,51,Delhi,1294,Gooseberry,4,52654,"External Damage/Bruises (3.00), Wrong Tagging (1.00)"
+51-Mumbai-12669,51,Mumbai,12669,Mahabaleshwar Mulberry,4,170780,"External Rotten/ Fungal (3.00), Underweight (packing issue) (1.00)"
+51-Mumbai-1095,51,Mumbai,1095,Button Mushroom,4,170780,"External Rotten/ Fungal (3.00), External Damage/Bruises (1.00)"
+51-Guntur-10471,51,Guntur,10471,Tulsi Leaves,1,4980,Shrivelled / Dry (1.00)
+51-Mumbai-252835,51,Mumbai,252835,Hybrid Tomato by KisanKonnect,1,170780,External Damage/Bruises (1.00)
+51-Guntur-2609,51,Guntur,2609,Cowpea Beans,1,4980,Overripe (1.00)
+51-Faridabad-1288,51,Faridabad,1288,Spring Onion,1,4877,External Damage/Bruises (1.00)
+51-Hyderabad-9125,51,Hyderabad,9125,Garlic,1,153510,External Rotten/ Fungal (1.00)
+51-Hyderabad-913501,51,Hyderabad,913501,The Flora Single Sunflower Bouquet,1,153510,Shrivelled / Dry (1.00)
+51-Bangalore-1068,51,Bangalore,1068,Sweet Corn,14,268412,"Shrivelled / Dry (9.00), External Damage/Bruises (4.00), Wrong Tagging (1.00)"
+51-Hyderabad-1036,51,Hyderabad,1036,Carrot,17,153510,"Shrivelled / Dry (8.00), External Damage/Bruises (6.00), Wrong Tagging (3.00)"
+51-Pune-6331,51,Pune,6331,Fenugreek,5,85416,"External Damage/Bruises (4.00), Wrong Tagging (1.00)"
+51-Surat-15035,51,Surat,15035,Vari Brinjal,1,4840,Customer perception / Wrong claim (1.00)
+51-Madurai-11817,51,Madurai,11817,Longan,1,6693,Wrong Tagging (1.00)
+51-Coimbatore-14589,51,Coimbatore,14589,Sun Gold Kiwi,2,22409,External Damage/Bruises (2.00)
+51-Kanchipuram-175981,51,Kanchipuram,175981,Minimeal Onion,1,4121,External Damage/Bruises (1.00)
+51-Bangalore-241839,51,Bangalore,241839,nectr Malabar Tamarind (Kudampuli),1,268412,Customer perception / Wrong claim (1.00)
+51-Dehradun-4517,51,Dehradun,4517,Green Peas (Matar),1,4661,Wrong Tagging (1.00)
+51-Coimbatore-7458,51,Coimbatore,7458,Red Banana,1,22409,Wrong Tagging (1.00)
+51-Bangalore-12669,51,Bangalore,12669,Mahabaleshwar Mulberry,8,268412,"Wrong Tagging (3.00), External Rotten/ Fungal (3.00), External Damage/Bruises (2.00)"
+51-Hyderabad-1289,51,Hyderabad,1289,Raw Banana,1,153510,Wrong Tagging (1.00)
+51-Faridabad-1027,51,Faridabad,1027,Green Capsicum,2,4877,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Noida 1-1128,51,Noida 1,1128,Sweet Potato,1,24409,External Damage/Bruises (1.00)
+51-Trichy-4070,51,Trichy,4070,Pineapple Slices,1,5411,External Damage/Bruises (1.00)
+51-Coimbatore-11817,51,Coimbatore,11817,Longan,3,22409,"Underweight (packing issue) (2.00), Wrong Tagging (1.00)"
+51-Mumbai-941533,51,Mumbai,941533,The Flora Three Red chrysanthemum,1,170780,Shrivelled / Dry (1.00)
+51-Vijayawada-1296,51,Vijayawada,1296,Tender Coconut,1,8590,Taste / water content (1.00)
+51-Bangalore-8719,51,Bangalore,8719,Green Beauty Pear,1,268412,Internal Rotten (1.00)
+51-Central Goa-1296,51,Central Goa,1296,Tender Coconut,1,25003,Taste / water content (1.00)
+51-Vapi-8689,51,Vapi,8689,Hybrid Tomato,1,4869,Wrong Tagging (1.00)
+51-Indore-1121,51,Indore,1121,Spinach,1,6809,External Damage/Bruises (1.00)
+51-Kanchipuram-1016,51,Kanchipuram,1016,Bottle Gourd,1,4121,Internal Rotten (1.00)
+51-Vellore-1082,51,Vellore,1082,Guava Indian,1,5553,External Damage/Bruises (1.00)
+51-Noida-1288,51,Noida,1288,Spring Onion,1,8272,Shrivelled / Dry (1.00)
+51-Kozhikode-1092,51,Kozhikode,1092,Mint Leaves,1,7079,Wrong Tagging (1.00)
+51-Chennai-3943,51,Chennai,3943,Sambar Onion,6,132555,"Shrivelled / Dry (4.00), External Damage/Bruises (2.00)"
+51-Patna-2116,51,Patna,2116,Onion,1,3819,External Damage/Bruises (1.00)
+51-Pune-1092,51,Pune,1092,Mint Leaves,6,85416,"Shrivelled / Dry (5.00), Wrong Tagging (1.00)"
+51-Vadodara-3967,51,Vadodara,3967,Purple Bharta Brinjal,1,4840,External Damage/Bruises (1.00)
+51-Bangalore-4358,51,Bangalore,4358,Imported Royal Gala Apple,1,268412,External Damage/Bruises (1.00)
+51-Kolkata-1095,51,Kolkata,1095,Button Mushroom,1,32073,External Damage/Bruises (1.00)
+51-Nagpur-505307,51,Nagpur,505307,Daily Kinnow Orange,1,5313,External Damage/Bruises (1.00)
+51-Pune-17052,51,Pune,17052,Mango Lalbagh Sindhura (Small),1,85416,Wrong Tagging (1.00)
+51-Jaipur-1066,51,Jaipur,1066,Drumstick,1,15965,External Damage/Bruises (1.00)
+51-Mysore-11821,51,Mysore,11821,Ooty Beetroot,1,14557,External Damage/Bruises (1.00)
+51-Bhubaneswar-5132,51,Bhubaneswar,5132,Curry Leaves,1,17085,Shrivelled / Dry (1.00)
+51-Mumbai-1069,51,Mumbai,1069,Garlic Peeled,2,170780,External Damage/Bruises (2.00)
+51-Pune-4600,51,Pune,4600,Long Purple Brinjal,1,85416,External Damage/Bruises (1.00)
+51-Kolkata-2116,51,Kolkata,2116,Onion,3,32073,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Noida-1128,51,Noida,1128,Sweet Potato,1,8272,External Damage/Bruises (1.00)
+51-Kolkata-2613,51,Kolkata,2613,Strawberry,1,32073,Underweight (packing issue) (1.00)
+51-Mumbai-5132,51,Mumbai,5132,Curry Leaves,1,170780,Wrong Tagging (1.00)
+51-Coimbatore-5339,51,Coimbatore,5339,Peeled Pineapple (Whole),2,22409,"External Damage/Bruises (1.00), Customer perception / Wrong claim (1.00)"
+51-Jaipur-1131,51,Jaipur,1131,Kiran Watermelon,1,15965,Raw (1.00)
+51-Noida 1-1131,51,Noida 1,1131,Kiran Watermelon,1,24409,Customer perception / Wrong claim (1.00)
+51-Pune-1284,51,Pune,1284,Indian Tomato,11,85416,"External Damage/Bruises (8.00), Wrong Tagging (3.00)"
+51-Chennai-795548,51,Chennai,795548,nectr Broccoli,1,132555,Underweight (packing issue) (1.00)
+51-Bangalore-2969,51,Bangalore,2969,Imported Blueberry (From Peru),2,268412,External Damage/Bruises (2.00)
+51-Pune-2168,51,Pune,2168,Premium Kinnow Orange,4,85416,"Raw (2.00), External Natural Bruises (2.00)"
+51-Hyderabad-1027,51,Hyderabad,1027,Green Capsicum,6,153510,"External Damage/Bruises (3.00), Customer perception / Wrong claim (1.00), Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Bangalore-197437,51,Bangalore,197437,Karpooravalli Banana,1,268412,External Damage/Bruises (1.00)
+51-Chennai-1095,51,Chennai,1095,Button Mushroom,12,132555,"External Damage/Bruises (10.00), Wrong Tagging (2.00)"
+51-Coimbatore-993186,51,Coimbatore,993186,Imported Snacky Apple,1,22409,External Damage/Bruises (1.00)
+51-Ahmedabad-8689,51,Ahmedabad,8689,Hybrid Tomato,3,17780,External Damage/Bruises (3.00)
+51-Surat-4517,51,Surat,4517,Green Peas (Matar),1,4840,Shrivelled / Dry (1.00)
+51-Noida 1-1296,51,Noida 1,1296,Tender Coconut,4,24409,"External Damage/Bruises (2.00), Wrong Tagging (2.00)"
+51-Tirupati-11581,51,Tirupati,11581,Papaya,1,5945,External Natural Bruises (1.00)
+51-Delhi-1284,51,Delhi,1284,Indian Tomato,2,52654,"External Damage/Bruises (1.00), Raw (1.00)"
+51-Kozhikode-14589,51,Kozhikode,14589,Sun Gold Kiwi,1,7079,External Natural Bruises (1.00)
+51-Delhi-639210,51,Delhi,639210,Avocado Mini Gems,1,52654,Overripe (1.00)
+51-Bangalore-390308,51,Bangalore,390308,nectr Brown Button Mushroom,7,268412,"External Damage/Bruises (6.00), Wrong Tagging (1.00)"
+51-Pune-10417,51,Pune,10417,Water Chestnut,1,85416,Internal Rotten (1.00)
+51-Kochi-20422,51,Kochi,20422,Daily Apple,1,43653,External Damage/Bruises (1.00)
+51-Mumbai-4517,51,Mumbai,4517,Green Peas (Matar),6,170780,"Wrong Tagging (3.00), External Damage/Bruises (3.00)"
+51-Madurai-505307,51,Madurai,505307,Daily Kinnow Orange,1,6693,External Damage/Bruises (1.00)
+51-Chennai-4079,51,Chennai,4079,Baby Corn,1,132555,External Damage/Bruises (1.00)
+51-Bangalore-736728,51,Bangalore,736728,Bobby Muskmelon (White Flesh),2,268412,Raw (2.00)
+51-Noida-4599,51,Noida,4599,Lady's Finger,1,8272,External Natural Bruises (1.00)
+51-Mumbai-378419,51,Mumbai,378419,Farmerr Pretty In Pink Dried Flowers Bouquet,1,170780,External Damage/Bruises (1.00)
+51-Bhubaneswar-1066,51,Bhubaneswar,1066,Drumstick,1,17085,External Rotten/ Fungal (1.00)
+51-Noida 1-15029,51,Noida 1,15029,Bathua Leaves,2,24409,External Damage/Bruises (2.00)
+51-Kanpur-1116,51,Kanpur,1116,Semi ripe Chikoo,1,598,Overripe (1.00)
+51-Hyderabad-1284,51,Hyderabad,1284,Indian Tomato,12,153510,"External Damage/Bruises (7.00), Raw (3.00), Wrong Tagging (2.00)"
+51-Kochi-1288,51,Kochi,1288,Spring Onion,2,43653,Shrivelled / Dry (2.00)
+51-Kurnool-20422,51,Kurnool,20422,Daily Apple,1,4588,External Damage/Bruises (1.00)
+51-Belgaum-1296,51,Belgaum,1296,Tender Coconut,1,2348,External Damage/Bruises (1.00)
+51-Patna-1108,51,Patna,1108,Potato,2,3819,External Damage/Bruises (2.00)
+51-Kolkata-5450,51,Kolkata,5450,Custard Apple,1,32073,External Damage/Bruises (1.00)
+51-Mangaluru-1047,51,Mangaluru,1047,Coconut,1,3646,Wrong Tagging (1.00)
+51-Mumbai-1025,51,Mumbai,1025,Broccoli,1,170780,External Damage/Bruises (1.00)
+51-Delhi-2116,51,Delhi,2116,Onion,3,52654,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Vellore-5795,51,Vellore,5795,Banana Stem,1,5553,Shrivelled / Dry (1.00)
+51-Chennai-3383,51,Chennai,3383,Diced Papaya,1,132555,Wrong Tagging (1.00)
+51-Nellore-1025,51,Nellore,1025,Broccoli,1,,External Damage/Bruises (1.00)
+51-Mumbai-549810,51,Mumbai,549810,Aarohi Watermelon (Yellow Flesh),2,170780,"External Damage/Bruises (1.00), Taste / water content (1.00)"
+51-Ahmedabad-8707,51,Ahmedabad,8707,Small Coconut,1,17780,Internal Rotten (1.00)
+51-Chennai-7821,51,Chennai,7821,English Cucumber,3,132555,"Shrivelled / Dry (2.00), External Damage/Bruises (1.00)"
+51-Kochi-990,51,Kochi,990,Green Amaranthus,1,43653,Shrivelled / Dry (1.00)
+51-Chandigarh-1100,51,Chandigarh,1100,Nagpur Orange,2,8615,"Raw (1.00), Taste / water content (1.00)"
+51-Jaipur-3795,51,Jaipur,3795,Ginger,2,15965,External Damage/Bruises (2.00)
+51-Central Goa-1036,51,Central Goa,1036,Carrot,1,25003,External Damage/Bruises (1.00)
+51-Bhubaneswar-6483,51,Bhubaneswar,6483,Mandarin Orange,1,17085,Shrivelled / Dry (1.00)
+51-Nashik-1075,51,Nashik,1075,Fresh Ginger,1,4939,External Damage/Bruises (1.00)
+51-Chennai-1133,51,Chennai,1133,Green Zucchini,1,132555,Underweight (packing issue) (1.00)
+51-Bangalore-910223,51,Bangalore,910223,Desi Curry Tomato (Fully Ripe),2,268412,External Damage/Bruises (2.00)
+51-Jaipur-1041,51,Jaipur,1041,Green Chilli,1,15965,Wrong Tagging (1.00)
+51-Vizag-5454,51,Vizag,5454,Raw Groundnut,1,7207,External Rotten/ Fungal (1.00)
+51-Surat-1294,51,Surat,1294,Gooseberry,1,4840,Wrong Tagging (1.00)
+51-Noida 1-7433,51,Noida 1,7433,Imported Avocado - Tanzania,1,24409,Overripe (1.00)
+51-Palakkad-5795,51,Palakkad,5795,Banana Stem,1,2133,External Damage/Bruises (1.00)
+51-Kochi-1025,51,Kochi,1025,Broccoli,1,43653,Customer perception / Wrong claim (1.00)
+51-Vellore-1108,51,Vellore,1108,Potato,3,5553,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Pune-1288,51,Pune,1288,Spring Onion,1,85416,Shrivelled / Dry (1.00)
+51-Gurgaon-1294,51,Gurgaon,1294,Gooseberry,1,55331,External Damage/Bruises (1.00)
+51-Delhi-1095,51,Delhi,1095,Button Mushroom,3,52654,External Damage/Bruises (3.00)
+51-Faridabad-989502,51,Faridabad,989502,Strawberry,1,4877,Wrong Tagging (1.00)
+51-Guwahati-1069,51,Guwahati,1069,Garlic Peeled,2,2629,Internal Rotten (2.00)
+51-Patna-1095,51,Patna,1095,Button Mushroom,2,3819,External Damage/Bruises (2.00)
+51-Mangaluru-1083,51,Mangaluru,1083,Green Kiwi,1,3646,External Damage/Bruises (1.00)
+51-Lucknow-1049,51,Lucknow,1049,Colocasia (Arbi),1,6523,Shrivelled / Dry (1.00)
+51-Kochi-1131,51,Kochi,1131,Kiran Watermelon,2,43653,"Customer perception / Wrong claim (1.00), Raw (1.00)"
+51-Bangalore-443670,51,Bangalore,443670,nectr Green Capsicum,1,268412,Internal Rotten (1.00)
+51-Hyderabad-3383,51,Hyderabad,3383,Diced Papaya,5,153510,"Raw (4.00), Wrong Tagging (1.00)"
+51-Bangalore-1115,51,Bangalore,1115,Chikoo,4,268412,"Raw (3.00), External Damage/Bruises (1.00)"
+51-Jaipur-7821,51,Jaipur,7821,English Cucumber,2,15965,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00)"
+51-Ahmedabad-1121,51,Ahmedabad,1121,Spinach,3,17780,Shrivelled / Dry (3.00)
+51-Tirunelveli-7044,51,Tirunelveli,7044,Peeled Sambhar Onion,1,3374,Wrong Tagging (1.00)
+51-Tumakuru-3941,51,Tumakuru,3941,Haricot Beans,1,3717,Wrong Tagging (1.00)
+51-Chennai-1092,51,Chennai,1092,Mint Leaves,5,132555,"Shrivelled / Dry (4.00), External Damage/Bruises (1.00)"
+51-Pune-1103,51,Pune,1103,Pineapple,1,85416,Wrong Tagging (1.00)
+51-Mumbai-1290,51,Mumbai,1290,Daily Apple,1,170780,Wrong Tagging (1.00)
+51-Delhi-5932,51,Delhi,5932,Apple Ber,1,52654,External Damage/Bruises (1.00)
+51-Vapi-1108,51,Vapi,1108,Potato,1,4869,Wrong Tagging (1.00)
+51-Central Goa-1115,51,Central Goa,1115,Chikoo,1,25003,External Damage/Bruises (1.00)
+51-Vizag-11565,51,Vizag,11565,Baby Banana,1,7207,External Natural Bruises (1.00)
+51-Ahmedabad-2613,51,Ahmedabad,2613,Strawberry,1,17780,Raw (1.00)
+51-Central Goa-1294,51,Central Goa,1294,Gooseberry,1,25003,External Damage/Bruises (1.00)
+51-Bangalore-135817,51,Bangalore,135817,Farmerr Two Orchids Bouquet,1,268412,External Damage/Bruises (1.00)
+51-Hyderabad-3361,51,Hyderabad,3361,Raw Totapuri Mango,1,153510,Overripe (1.00)
+51-Mumbai-1066,51,Mumbai,1066,Drumstick,4,170780,"Shrivelled / Dry (3.00), Wrong Tagging (1.00)"
+51-Surat-1128,51,Surat,1128,Sweet Potato,1,4840,Wrong Tagging (1.00)
+51-Noida-1121,51,Noida,1121,Spinach,3,8272,"Wrong Tagging (1.00), External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Mumbai-380396,51,Mumbai,380396,The Flora Single Sweet Avalanche (Pink) Rose Bouquet,1,170780,Shrivelled / Dry (1.00)
+51-Vellore-1284,51,Vellore,1284,Indian Tomato,1,5553,External Damage/Bruises (1.00)
+51-Lucknow-6132,51,Lucknow,6132,Small Green Capsicum,2,6523,"Internal Rotten (1.00), Wrong Tagging (1.00)"
+51-Guntur-7040,51,Guntur,7040,Chukkakura Leaves,2,4980,"Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Bhopal-1005,51,Bhopal,1005,Robusta Banana,1,1918,Wrong Tagging (1.00)
+51-Gurgaon-8688,51,Gurgaon,8688,Daily Juice Sweet Lime,3,55331,"Raw (2.00), Internal Rotten (1.00)"
+51-Chennai-505307,51,Chennai,505307,Daily Kinnow Orange,7,132555,"External Natural Bruises (3.00), External Damage/Bruises (1.00), Customer perception / Wrong claim (1.00), Wrong Tagging (1.00), External Rotten/ Fungal (1.00)"
+51-Pune-1083,51,Pune,1083,Green Kiwi,1,85416,External Damage/Bruises (1.00)
+51-Nellore-1037,51,Nellore,1037,Cauliflower,1,,External Damage/Bruises (1.00)
+51-Vadodara-358397,51,Vadodara,358397,Halwa Red Carrot,1,4840,External Damage/Bruises (1.00)
+51-Delhi-760880,51,Delhi,760880,Superplum Papaya Small,1,52654,Internal Rotten (1.00)
+51-Guntur-11817,51,Guntur,11817,Longan,2,4980,"Underweight (packing issue) (1.00), External Rotten/ Fungal (1.00)"
+51-Pune-99610,51,Pune,99610,Small Cabbage,1,85416,Internal Rotten (1.00)
+51-Kochi-344914,51,Kochi,344914,Green Robusta Banana (Nadan),1,43653,Raw (1.00)
+51-Pune-1013,51,Pune,1013,Beetroot,2,85416,"Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Cuttack-6331,51,Cuttack,6331,Fenugreek,1,2192,Shrivelled / Dry (1.00)
+51-Mysore-4213,51,Mysore,4213,Mixed Sprouts,1,14557,Customer perception / Wrong claim (1.00)
+51-Pondicherry-1007,51,Pondicherry,1007,Yelakki Banana,1,12369,Raw (1.00)
+51-Dehradun-1069,51,Dehradun,1069,Garlic Peeled,1,4661,Internal Rotten (1.00)
+51-Delhi-5454,51,Delhi,5454,Raw Groundnut,1,52654,Shrivelled / Dry (1.00)
+51-Siliguri-7433,51,Siliguri,7433,Imported Avocado - Tanzania,1,641,Overripe (1.00)
+51-Bangalore-15023,51,Bangalore,15023,nectr Red Amaranthus without Roots,1,268412,Shrivelled / Dry (1.00)
+51-Vizag-8689,51,Vizag,8689,Hybrid Tomato,1,7207,Wrong Tagging (1.00)
+51-Bhubaneswar-8687,51,Bhubaneswar,8687,Pointed Gourd,1,17085,External Damage/Bruises (1.00)
+51-Lucknow-7433,51,Lucknow,7433,Imported Avocado - Tanzania,1,6523,External Damage/Bruises (1.00)
+51-Nashik-240205,51,Nashik,240205,Green Grapes Sonaka (Seedless),1,4939,External Damage/Bruises (1.00)
+51-Dibrugarh-1128,51,Dibrugarh,1128,Sweet Potato,1,711,Shrivelled / Dry (1.00)
+51-Bangalore-1292,51,Bangalore,1292,Lettuce Iceberg,1,268412,External Damage/Bruises (1.00)
+51-Kochi-279630,51,Kochi,279630,The Flora Three Sweet Avalanche Rose Bouquet,1,43653,External Damage/Bruises (1.00)
+51-Chandigarh-7433,51,Chandigarh,7433,Imported Avocado - Tanzania,1,8615,Raw (1.00)
+51-Anantapur-4599,51,Anantapur,4599,Lady's Finger,1,,External Natural Bruises (1.00)
+51-Gurgaon-1037,51,Gurgaon,1037,Cauliflower,2,55331,External Damage/Bruises (2.00)
+51-Bangalore-4079,51,Bangalore,4079,Baby Corn,3,268412,External Damage/Bruises (3.00)
+51-Mangaluru-4360,51,Mangaluru,4360,Crispy Green Apple,1,3646,Wrong Tagging (1.00)
+51-Kolkata-1128,51,Kolkata,1128,Sweet Potato,2,32073,External Damage/Bruises (2.00)
+51-Mumbai-7811,51,Mumbai,7811,Green Pumpkin,1,170780,Internal Rotten (1.00)
+51-Kochi-760086,51,Kochi,760086,The Flora Classic Red And White Carnation Bouquet,1,43653,Shrivelled / Dry (1.00)
+51-Vellore-3943,51,Vellore,3943,Sambar Onion,1,5553,External Damage/Bruises (1.00)
+51-Bangalore-52733,51,Bangalore,52733,Flower Mix,8,268412,Shrivelled / Dry (8.00)
+51-Chandigarh-8962,51,Chandigarh,8962,Robusta Banana Mini Pack,1,8615,External Damage/Bruises (1.00)
+51-Chennai-1128,51,Chennai,1128,Sweet Potato,9,132555,"External Damage/Bruises (7.00), Underweight (packing issue) (1.00), External Rotten/ Fungal (1.00)"
+51-Bangalore-408986,51,Bangalore,408986,nectr Shevanti Mix,2,268412,"Underweight (packing issue) (1.00), Shrivelled / Dry (1.00)"
+51-Vadodara-1108,51,Vadodara,1108,Potato,2,4840,External Damage/Bruises (2.00)
+51-Delhi-8688,51,Delhi,8688,Daily Juice Sweet Lime,3,52654,"Raw (2.00), Wrong Tagging (1.00)"
+51-Guntur-38914,51,Guntur,38914,Baby Bottle Gourd,2,4980,"Underweight (packing issue) (1.00), Customer perception / Wrong claim (1.00)"
+51-Dehradun-1047,51,Dehradun,1047,Coconut,1,4661,Wrong Tagging (1.00)
+51-Thiruvananthapuram-7477,51,Thiruvananthapuram,7477,Tapioca,1,19402,Internal Rotten (1.00)
+51-Madanapalle-1100,51,Madanapalle,1100,Nagpur Orange,1,,External Damage/Bruises (1.00)
+51-Chennai-159524,51,Chennai,159524,Black Jumbo Grapes Krishna (Seedless),1,132555,External Damage/Bruises (1.00)
+51-Kanchipuram-6483,51,Kanchipuram,6483,Mandarin Orange,1,4121,External Damage/Bruises (1.00)
+51-Mysore-1005,51,Mysore,1005,Robusta Banana,1,14557,Wrong Tagging (1.00)
+51-Bhubaneswar-20763,51,Bhubaneswar,20763,Small Bitter Gourd,1,17085,Overripe (1.00)
+51-Shivamogga-1068,51,Shivamogga,1068,Sweet Corn,1,817,Shrivelled / Dry (1.00)
+51-Vapi-1037,51,Vapi,1037,Cauliflower,1,4869,External Damage/Bruises (1.00)
+51-Bangalore-666820,51,Bangalore,666820,nectr Hill Garlic (Himachal),2,268412,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-1083,51,Bangalore,1083,Green Kiwi,3,268412,"External Damage/Bruises (2.00), Internal Rotten (1.00)"
+51-Ahmedabad-1066,51,Ahmedabad,1066,Drumstick,2,17780,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Manipal-1068,51,Manipal,1068,Sweet Corn,1,3782,External Damage/Bruises (1.00)
+51-Chennai-902508,51,Chennai,902508,nectr Royal Gala Apple,2,132555,External Damage/Bruises (2.00)
+51-Bangalore-605538,51,Bangalore,605538,nectr Cherry Tomato,2,268412,External Damage/Bruises (2.00)
+51-Kolkata-175981,51,Kolkata,175981,Minimeal Onion,5,32073,"External Damage/Bruises (3.00), External Natural Bruises (1.00), Underweight (packing issue) (1.00)"
+51-Noida 1-798681,51,Noida 1,798681,The Flora Three Purple Roses,1,24409,Shrivelled / Dry (1.00)
+51-Mumbai-597752,51,Mumbai,597752,Organically Grown Onion by Fresh Organics,1,170780,Customer perception / Wrong claim (1.00)
+51-Chennai-4325,51,Chennai,4325,Crunchy Shimla Apple,2,132555,"Raw (1.00), Internal Rotten (1.00)"
+51-Mysore-15024,51,Mysore,15024,Kateri Brinjal,1,14557,External Damage/Bruises (1.00)
+51-Lucknow-7478,51,Lucknow,7478,Broad Beans,1,6523,External Rotten/ Fungal (1.00)
+51-Mumbai-126272,51,Mumbai,126272,Pluckk Hybrid Tomato,1,170780,Internal Rotten (1.00)
+51-Hyderabad-12670,51,Hyderabad,12670,Cape Gooseberry,2,153510,"Raw (1.00), Underweight (packing issue) (1.00)"
+51-Gurgaon-4517,51,Gurgaon,4517,Green Peas (Matar),1,55331,Wrong Tagging (1.00)
+51-Rajahmundry-5005,51,Rajahmundry,5005,Sweet Beauty Red Pear,1,5074,External Damage/Bruises (1.00)
+51-Patna-8687,51,Patna,8687,Pointed Gourd,3,3819,"Shrivelled / Dry (2.00), External Damage/Bruises (1.00)"
+51-Guntur-1131,51,Guntur,1131,Kiran Watermelon,1,4980,External Damage/Bruises (1.00)
+51-Meerut-7433,51,Meerut,7433,Imported Avocado - Tanzania,1,2549,External Rotten/ Fungal (1.00)
+51-Thiruvananthapuram-7044,51,Thiruvananthapuram,7044,Peeled Sambhar Onion,1,19402,Internal Rotten (1.00)
+51-Rajahmundry-4563,51,Rajahmundry,4563,Bitter Gourd,1,5074,Overripe (1.00)
+51-Mysore-1047,51,Mysore,1047,Coconut,1,14557,Customer perception / Wrong claim (1.00)
+51-Bhubaneswar-806641,51,Bhubaneswar,806641,Imported Cherry,1,17085,External Damage/Bruises (1.00)
+51-Hyderabad-1113,51,Hyderabad,1113,Ridge Gourd,2,153510,"Wrong Tagging (1.00), Internal Rotten (1.00)"
+51-Salem-974304,51,Salem,974304,Hybrid Curry Tomato ( Fully Ripe),1,10101,Wrong Tagging (1.00)
+51-Gurgaon-1083,51,Gurgaon,1083,Green Kiwi,2,55331,"Raw (1.00), Internal Rotten (1.00)"
+51-Ahmedabad-1294,51,Ahmedabad,1294,Gooseberry,1,17780,External Damage/Bruises (1.00)
+51-Muzaffarpur-19027,51,Muzaffarpur,19027,Green Cucumber,1,,External Natural Bruises (1.00)
+51-Mangaluru-11565,51,Mangaluru,11565,Baby Banana,1,3646,Wrong Tagging (1.00)
+51-Pune-9498,51,Pune,9498,White Shevanti Flowers,1,85416,Shrivelled / Dry (1.00)
+51-Kozhikode-2613,51,Kozhikode,2613,Strawberry,1,7079,External Damage/Bruises (1.00)
+51-Vizianagaram-1037,51,Vizianagaram,1037,Cauliflower,1,574,Wrong Tagging (1.00)
+51-Bangalore-8688,51,Bangalore,8688,Daily Juice Sweet Lime,2,268412,External Damage/Bruises (2.00)
+51-Ludhiana-1079,51,Ludhiana,1079,Imported Red Globe Grapes,1,1551,External Damage/Bruises (1.00)
+51-Central Goa-3797,51,Central Goa,3797,Red & Yellow Bell Peppers,1,25003,External Damage/Bruises (1.00)
+51-Vadodara-11485,51,Vadodara,11485,Persimmon,1,4840,Internal Rotten (1.00)
+51-Ahmedabad-1025,51,Ahmedabad,1025,Broccoli,1,17780,Customer perception / Wrong claim (1.00)
+51-Guntur-4597,51,Guntur,4597,Coccinia,1,4980,Overripe (1.00)
+51-Lucknow-15029,51,Lucknow,15029,Bathua Leaves,1,6523,External Damage/Bruises (1.00)
+51-Indore-1108,51,Indore,1108,Potato,2,6809,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Kochi-240205,51,Kochi,240205,Green Grapes Sonaka (Seedless),2,43653,External Damage/Bruises (2.00)
+51-Coimbatore-1284,51,Coimbatore,1284,Indian Tomato,5,22409,"External Damage/Bruises (3.00), Wrong Tagging (2.00)"
+51-Madurai-5796,51,Madurai,5796,Banana Flower,1,6693,External Damage/Bruises (1.00)
+51-Mumbai-19027,51,Mumbai,19027,Green Cucumber,4,170780,"External Damage/Bruises (2.00), Overripe (1.00), Wrong Tagging (1.00)"
+51-Anantapur-1113,51,Anantapur,1113,Ridge Gourd,1,,External Damage/Bruises (1.00)
+51-Bangalore-11485,51,Bangalore,11485,Persimmon,7,268412,"External Damage/Bruises (6.00), Internal Rotten (1.00)"
+51-Delhi-989502,51,Delhi,989502,Strawberry,1,52654,External Damage/Bruises (1.00)
+51-Central Goa-8689,51,Central Goa,8689,Hybrid Tomato,6,25003,"External Damage/Bruises (3.00), Raw (3.00)"
+51-Hyderabad-2969,51,Hyderabad,2969,Imported Blueberry (From Peru),3,153510,"External Damage/Bruises (1.00), External Rotten/ Fungal (1.00), Underweight (packing issue) (1.00)"
+51-Thoothukudi-1284,51,Thoothukudi,1284,Indian Tomato,1,3590,Raw (1.00)
+51-Delhi-1026,51,Delhi,1026,Cabbage,3,52654,"Wrong Tagging (2.00), Internal Rotten (1.00)"
+51-Mangaluru-893512,51,Mangaluru,893512,Mangalore Spinach,1,3646,External Damage/Bruises (1.00)
+51-Central Goa-240205,51,Central Goa,240205,Green Grapes Sonaka (Seedless),2,25003,External Damage/Bruises (2.00)
+51-Kolkata-5931,51,Kolkata,5931,Fresh Thyme,1,32073,Wrong Tagging (1.00)
+51-Hyderabad-1043,51,Hyderabad,1043,Dark Green chilli,1,153510,Wrong Tagging (1.00)
+51-Bangalore-975324,51,Bangalore,975324,Freshcon Boiled Rajma (Kidney Beans),1,268412,External Damage/Bruises (1.00)
+51-Salem-3508,51,Salem,3508,Kiran Watermelon,1,10101,Underweight (packing issue) (1.00)
+51-Coimbatore-1013,51,Coimbatore,1013,Beetroot,2,22409,"External Damage/Bruises (1.00), Customer perception / Wrong claim (1.00)"
+51-Vizag-4597,51,Vizag,4597,Coccinia,1,7207,Overripe (1.00)
+51-Ahmedabad-4597,51,Ahmedabad,4597,Coccinia,1,17780,Wrong Tagging (1.00)
+51-Aurangabad-20422,51,Aurangabad,20422,Daily Apple,1,568,External Damage/Bruises (1.00)
+51-Mumbai-9498,51,Mumbai,9498,White Shevanti Flowers,2,170780,Shrivelled / Dry (2.00)
+51-Warangal-997,51,Warangal,997,Royal Gala Apple,1,6372,Wrong Tagging (1.00)
+51-Indore-3380,51,Indore,3380,Peeled Pomegranate,1,6809,Internal Rotten (1.00)
+51-Chennai-749522,51,Chennai,749522,nectr Sweet Corn,1,132555,Taste / water content (1.00)
+51-Noida 1-916262,51,Noida 1,916262,Farmerr Four Stem Table Arrangement Bag Design Bouquet,1,24409,External Damage/Bruises (1.00)
+51-Delhi-2969,51,Delhi,2969,Imported Blueberry (From Peru),1,52654,Underweight (packing issue) (1.00)
+51-Mumbai-358397,51,Mumbai,358397,Halwa Red Carrot,1,170780,Shrivelled / Dry (1.00)
+51-Pune-19027,51,Pune,19027,Green Cucumber,3,85416,"Shrivelled / Dry (2.00), Wrong Tagging (1.00)"
+51-Mumbai-8688,51,Mumbai,8688,Daily Juice Sweet Lime,2,170780,External Damage/Bruises (2.00)
+51-Ahmedabad-1068,51,Ahmedabad,1068,Sweet Corn,2,17780,"Shrivelled / Dry (1.00), External Damage/Bruises (1.00)"
+51-Chennai-3380,51,Chennai,3380,Peeled Pomegranate,1,132555,Internal Rotten (1.00)
+51-Ahmedabad-3795,51,Ahmedabad,3795,Ginger,1,17780,Shrivelled / Dry (1.00)
+51-Bhubaneswar-7478,51,Bhubaneswar,7478,Broad Beans,2,17085,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Delhi-59626,51,Delhi,59626,Garlic Premium,1,52654,Incorrect size (sourcing issue) (1.00)
+51-Erode-1013,51,Erode,1013,Beetroot,2,2995,External Damage/Bruises (2.00)
+51-Central Goa-3795,51,Central Goa,3795,Ginger,2,25003,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Vapi-1095,51,Vapi,1095,Button Mushroom,1,4869,Internal Rotten (1.00)
+51-Noida 1-2116,51,Noida 1,2116,Onion,1,24409,Wrong Tagging (1.00)
+51-Hyderabad-7433,51,Hyderabad,7433,Imported Avocado - Tanzania,4,153510,"Raw (3.00), Internal Rotten (1.00)"
+51-Vijayawada-99610,51,Vijayawada,99610,Small Cabbage,1,8590,External Damage/Bruises (1.00)
+51-Kurnool-1131,51,Kurnool,1131,Kiran Watermelon,1,4588,Internal Rotten (1.00)
+51-Indore-7433,51,Indore,7433,Imported Avocado - Tanzania,1,6809,Internal Rotten (1.00)
+51-Chennai-2969,51,Chennai,2969,Imported Blueberry (From Peru),1,132555,External Damage/Bruises (1.00)
+51-Bangalore-11565,51,Bangalore,11565,Baby Banana,7,268412,"Raw (3.00), External Damage/Bruises (2.00), Internal Rotten (1.00), Wrong Tagging (1.00)"
+51-Bangalore-5456,51,Bangalore,5456,Lettuce Green,4,268412,"External Damage/Bruises (2.00), Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Kolkata-8687,51,Kolkata,8687,Pointed Gourd,4,32073,"Wrong Tagging (3.00), Overripe (1.00)"
+51-Mumbai-8676,51,Mumbai,8676,Matki Sprouts,1,170780,External Damage/Bruises (1.00)
+51-Kolkata-993,51,Kolkata,993,Red Amaranthus,1,32073,External Damage/Bruises (1.00)
+51-Kochi-1026,51,Kochi,1026,Cabbage,1,43653,External Damage/Bruises (1.00)
+51-Erode-1068,51,Erode,1068,Sweet Corn,2,2995,"Underweight (packing issue) (1.00), Customer perception / Wrong claim (1.00)"
+51-Kolkata-5948,51,Kolkata,5948,Yam (Cut Portion),1,32073,Internal Rotten (1.00)
+51-Hyderabad-3056,51,Hyderabad,3056,Red Carrot,5,153510,"Shrivelled / Dry (3.00), External Damage/Bruises (2.00)"
+51-Bangalore-2611,51,Bangalore,2611,Green Peas,1,268412,External Damage/Bruises (1.00)
+51-Kolkata-67188,51,Kolkata,67188,Indian Raspberry,5,32073,"Raw (2.00), External Damage/Bruises (2.00), Overripe (1.00)"
+51-Mumbai-145279,51,Mumbai,145279,Sweet Corn by KisanKonnect,1,170780,Wrong Tagging (1.00)
+51-Mumbai-3796,51,Mumbai,3796,Lemon,4,170780,External Damage/Bruises (4.00)
+51-Chennai-14589,51,Chennai,14589,Sun Gold Kiwi,1,132555,Internal Rotten (1.00)
+51-Gurgaon-1284,51,Gurgaon,1284,Indian Tomato,3,55331,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Shivamogga-9418,51,Shivamogga,9418,Indian Snacky Apple,1,817,External Damage/Bruises (1.00)
+51-Ahmedabad-5450,51,Ahmedabad,5450,Custard Apple,1,17780,Wrong Tagging (1.00)
+51-Faridabad-1108,51,Faridabad,1108,Potato,1,4877,External Damage/Bruises (1.00)
+51-Mumbai-64087,51,Mumbai,64087,Thai Pink Guava by KisanKonnect,1,170780,Taste / water content (1.00)
+51-Mumbai-59626,51,Mumbai,59626,Garlic Premium,1,170780,Customer perception / Wrong claim (1.00)
+51-Central Goa-1062,51,Central Goa,1062,Dill Leaves,1,25003,External Damage/Bruises (1.00)
+51-Vadodara-1128,51,Vadodara,1128,Sweet Potato,1,4840,Shrivelled / Dry (1.00)
+51-Kolkata-1108,51,Kolkata,1108,Potato,1,32073,Internal Rotten (1.00)
+51-Mumbai-15113,51,Mumbai,15113,Tomato Green,1,170780,Overripe (1.00)
+51-Kolkata-1107,51,Kolkata,1107,Baby Potato,2,32073,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Mumbai-11485,51,Mumbai,11485,Persimmon,2,170780,External Damage/Bruises (2.00)
+51-Bangalore-7808,51,Bangalore,7808,Poovan Banana,3,268412,"Wrong Tagging (2.00), Internal Rotten (1.00)"
+51-Bangalore-974304,51,Bangalore,974304,Hybrid Curry Tomato ( Fully Ripe),2,268412,"Raw (1.00), External Damage/Bruises (1.00)"
+51-Chennai-4600,51,Chennai,4600,Long Purple Brinjal,2,132555,"External Damage/Bruises (1.00), External Rotten/ Fungal (1.00)"
+51-Coimbatore-7809,51,Coimbatore,7809,Banana Hill,2,22409,External Damage/Bruises (2.00)
+51-Cuttack-5132,51,Cuttack,5132,Curry Leaves,1,2192,External Damage/Bruises (1.00)
+51-Bhubaneswar-1128,51,Bhubaneswar,1128,Sweet Potato,1,17085,Shrivelled / Dry (1.00)
+51-Kolkata-1005,51,Kolkata,1005,Robusta Banana,2,32073,Wrong Tagging (2.00)
+51-Thiruvalla-3943,51,Thiruvalla,3943,Sambar Onion,1,3746,Shrivelled / Dry (1.00)
+51-Bangalore-594675,51,Bangalore,594675,nectr Papaya Family Size,1,268412,External Damage/Bruises (1.00)
+51-Jaipur-1069,51,Jaipur,1069,Garlic Peeled,1,15965,Internal Rotten (1.00)
+51-Hyderabad-9422,51,Hyderabad,9422,Red Diamond Guava,3,153510,"Wrong Tagging (1.00), Raw (1.00), Overripe (1.00)"
+51-Central Goa-1096,51,Central Goa,1096,Muskmelon,1,25003,Internal Rotten (1.00)
+51-Pune-1113,51,Pune,1113,Ridge Gourd,1,85416,Wrong Tagging (1.00)
+51-Palakkad-11544,51,Palakkad,11544,Raw Nendran Banana,1,2133,Overripe (1.00)
+51-Hyderabad-1068,51,Hyderabad,1068,Sweet Corn,1,153510,Shrivelled / Dry (1.00)
+51-Gurgaon-3902,51,Gurgaon,3902,Round Gourd,2,55331,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Jaipur-1284,51,Jaipur,1284,Indian Tomato,1,15965,Raw (1.00)
+51-Mumbai-20422,51,Mumbai,20422,Daily Apple,3,170780,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Hosur-1016,51,Hosur,1016,Bottle Gourd,1,,Underweight (packing issue) (1.00)
+51-Mysore-240205,51,Mysore,240205,Green Grapes Sonaka (Seedless),1,14557,Raw (1.00)
+51-Noida 1-1294,51,Noida 1,1294,Gooseberry,2,24409,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Ahmedabad-11581,51,Ahmedabad,11581,Papaya,1,17780,Wrong Tagging (1.00)
+51-Tirupur-14589,51,Tirupur,14589,Sun Gold Kiwi,1,3662,External Damage/Bruises (1.00)
+51-Bangalore-32331,51,Bangalore,32331,Yellow Marigold Flowers,1,268412,Shrivelled / Dry (1.00)
+51-Mumbai-5450,51,Mumbai,5450,Custard Apple,4,170780,"Raw (2.00), Internal Rotten (2.00)"
+51-Kolkata-7386,51,Kolkata,7386,Lemongrass,1,32073,Wrong Tagging (1.00)
+51-Amritsar-1296,51,Amritsar,1296,Tender Coconut,1,275,External Damage/Bruises (1.00)
+51-Kochi-5949,51,Kochi,5949,Ash Gourd Portion,3,43653,Internal Rotten (3.00)
+51-Bangalore-5795,51,Bangalore,5795,Banana Stem,2,268412,"External Damage/Bruises (1.00), Internal Rotten (1.00)"
+51-Patna-989502,51,Patna,989502,Strawberry,1,3819,External Damage/Bruises (1.00)
+51-Bangalore-8535,51,Bangalore,8535,Ash Gourd (Whole),2,268412,"External Damage/Bruises (1.00), External Natural Bruises (1.00)"
+51-Kochi-505307,51,Kochi,505307,Daily Kinnow Orange,5,43653,"External Damage/Bruises (4.00), Taste / water content (1.00)"
+51-Palakkad-4601,51,Palakkad,4601,Ooty Carrot (Carrot),1,2133,Wrong Tagging (1.00)
+51-Bangalore-19421,51,Bangalore,19421,Imported Crimson Red Grapes (Seedless),2,268412,External Damage/Bruises (2.00)
+51-Ajmer-4599,51,Ajmer,4599,Lady's Finger,1,773,External Damage/Bruises (1.00)
+51-Mumbai-1121,51,Mumbai,1121,Spinach,5,170780,"Shrivelled / Dry (4.00), External Damage/Bruises (1.00)"
+51-Delhi-6483,51,Delhi,6483,Mandarin Orange,1,52654,External Rotten/ Fungal (1.00)
+51-Noida 1-3943,51,Noida 1,3943,Sambar Onion,1,24409,Customer perception / Wrong claim (1.00)
+51-Bangalore-869253,51,Bangalore,869253,nectr English Cucumber,11,268412,"External Damage/Bruises (9.00), Underweight (packing issue) (1.00), Shrivelled / Dry (1.00)"
+51-Bhubaneswar-1296,51,Bhubaneswar,1296,Tender Coconut,1,17085,External Damage/Bruises (1.00)
+51-Mumbai-55568,51,Mumbai,55568,Baby Lady's Finger,1,170780,External Damage/Bruises (1.00)
+51-Bangalore-5005,51,Bangalore,5005,Sweet Beauty Red Pear,2,268412,Internal Rotten (2.00)
+51-Vizag-1121,51,Vizag,1121,Spinach,1,7207,External Rotten/ Fungal (1.00)
+51-Mysore-993,51,Mysore,993,Red Amaranthus,1,14557,Shrivelled / Dry (1.00)
+51-Gwalior-7433,51,Gwalior,7433,Imported Avocado - Tanzania,1,725,Internal Rotten (1.00)
+51-Chennai-7809,51,Chennai,7809,Banana Hill,1,132555,Overripe (1.00)
+51-Pune-12669,51,Pune,12669,Mahabaleshwar Mulberry,3,85416,"External Damage/Bruises (2.00), Underweight (packing issue) (1.00)"
+51-Kochi-5449,51,Kochi,5449,Cherry Tomato,1,43653,Shrivelled / Dry (1.00)
+51-Noida-1016,51,Noida,1016,Bottle Gourd,1,8272,Wrong Tagging (1.00)
+51-Mysore-1051,51,Mysore,1051,Coriander Leaves,1,14557,Shrivelled / Dry (1.00)
+51-Mumbai-2613,51,Mumbai,2613,Strawberry,11,170780,"External Damage/Bruises (10.00), Wrong Tagging (1.00)"
+51-Pune-11565,51,Pune,11565,Baby Banana,9,85416,"External Damage/Bruises (5.00), Internal Rotten (4.00)"
+51-Coimbatore-7478,51,Coimbatore,7478,Broad Beans,1,22409,External Damage/Bruises (1.00)
+51-Jamshedpur-1106,51,Jamshedpur,1106,Pomegranate,1,1484,Raw (1.00)
+51-Kozhikode-1131,51,Kozhikode,1131,Kiran Watermelon,1,7079,Raw (1.00)
+51-Pune-7433,51,Pune,7433,Imported Avocado - Tanzania,2,85416,"Customer perception / Wrong claim (1.00), Internal Rotten (1.00)"
+51-Jaipur-5733,51,Jaipur,5733,Premium Thai Guava,1,15965,External Damage/Bruises (1.00)
+51-Mangaluru-1007,51,Mangaluru,1007,Yelakki Banana,1,3646,External Damage/Bruises (1.00)
+51-Mumbai-15029,51,Mumbai,15029,Bathua Leaves,1,170780,Shrivelled / Dry (1.00)
+51-Patna-10901,51,Patna,10901,New Potato,4,3819,"External Damage/Bruises (3.00), Wrong Tagging (1.00)"
+51-Kolkata-1288,51,Kolkata,1288,Spring Onion,1,32073,Shrivelled / Dry (1.00)
+51-Mumbai-32331,51,Mumbai,32331,Yellow Marigold Flowers,1,170780,Shrivelled / Dry (1.00)
+51-Bangalore-7460,51,Bangalore,7460,Malabar Spinach (Basale),1,268412,External Damage/Bruises (1.00)
+51-Palakkad-1108,51,Palakkad,1108,Potato,1,2133,Wrong Tagging (1.00)
+51-Thiruvananthapuram-19027,51,Thiruvananthapuram,19027,Green Cucumber,1,19402,Wrong Tagging (1.00)
+51-Khammam-8707,51,Khammam,8707,Small Coconut,1,2680,Overripe (1.00)
+51-Patna-1069,51,Patna,1069,Garlic Peeled,1,3819,Internal Rotten (1.00)
+51-Coimbatore-9497,51,Coimbatore,9497,Yellow Shevanti Flowers,1,22409,External Damage/Bruises (1.00)
+51-Kolkata-59626,51,Kolkata,59626,Garlic Premium,2,32073,"Internal Rotten (1.00), Shrivelled / Dry (1.00)"
+51-Pune-3056,51,Pune,3056,Red Carrot,1,85416,External Damage/Bruises (1.00)
+51-Bangalore-5932,51,Bangalore,5932,Apple Ber,1,268412,Wrong Tagging (1.00)
+51-Bangalore-3383,51,Bangalore,3383,Diced Papaya,1,268412,External Damage/Bruises (1.00)
+51-Bhubaneswar-1051,51,Bhubaneswar,1051,Coriander Leaves,1,17085,External Damage/Bruises (1.00)
+51-Guwahati-1131,51,Guwahati,1131,Kiran Watermelon,1,2629,External Damage/Bruises (1.00)
+51-Chennai-2970,51,Chennai,2970,Imported Plum,2,132555,"Internal Rotten (1.00), Taste / water content (1.00)"
+51-Kollam-1095,51,Kollam,1095,Button Mushroom,1,6117,External Damage/Bruises (1.00)
+51-Chennai-5932,51,Chennai,5932,Apple Ber,3,132555,"External Damage/Bruises (2.00), Internal Rotten (1.00)"
+51-Vadodara-1121,51,Vadodara,1121,Spinach,2,4840,External Damage/Bruises (2.00)
+51-Kochi-3795,51,Kochi,3795,Ginger,1,43653,Shrivelled / Dry (1.00)
+51-Hyderabad-7821,51,Hyderabad,7821,English Cucumber,3,153510,"Shrivelled / Dry (2.00), External Damage/Bruises (1.00)"
+51-Noida-4563,51,Noida,4563,Bitter Gourd,1,8272,External Rotten/ Fungal (1.00)
+51-Noida 1-680979,51,Noida 1,680979,nectr Avocado,1,24409,Internal Rotten (1.00)
+51-Bangalore-10417,51,Bangalore,10417,Water Chestnut,1,268412,Internal Rotten (1.00)
+51-Mumbai-13525,51,Mumbai,13525,Thai Ginger (Galangal),1,170780,Wrong Tagging (1.00)
+51-Kolkata-1037,51,Kolkata,1037,Cauliflower,1,32073,Wrong Tagging (1.00)
+51-Cuttack-1128,51,Cuttack,1128,Sweet Potato,1,2192,Wrong Tagging (1.00)
+51-Chandigarh-11565,51,Chandigarh,11565,Baby Banana,2,8615,"Internal Rotten (1.00), Raw (1.00)"
+51-Raipur-9125,51,Raipur,9125,Garlic,1,2410,Shrivelled / Dry (1.00)
+51-Bangalore-4597,51,Bangalore,4597,Coccinia,3,268412,"Overripe (2.00), External Damage/Bruises (1.00)"
+51-Patna-1296,51,Patna,1296,Tender Coconut,3,3819,"Taste / water content (2.00), External Damage/Bruises (1.00)"
+51-Kochi-939251,51,Kochi,939251,Kyari Dried Flower Gift & Decor Bouquet (5 stems),1,43653,External Damage/Bruises (1.00)
+51-Mumbai-872827,51,Mumbai,872827,Cluster Beans by KisanKonnect,1,170780,External Damage/Bruises (1.00)
+51-Hyderabad-9499,51,Hyderabad,9499,Mixed Marigold Flowers,1,153510,Underweight (packing issue) (1.00)
+51-Tirupati-1005,51,Tirupati,1005,Robusta Banana,1,5945,External Damage/Bruises (1.00)
+51-Vizag-21211,51,Vizag,21211,Papaya,2,7207,External Damage/Bruises (2.00)
+51-Meerut-240205,51,Meerut,240205,Green Grapes Sonaka (Seedless),1,2549,External Damage/Bruises (1.00)
+51-Bhubaneswar-1294,51,Bhubaneswar,1294,Gooseberry,1,17085,External Damage/Bruises (1.00)
+51-Kozhikode-1005,51,Kozhikode,1005,Robusta Banana,1,7079,External Damage/Bruises (1.00)
+51-Thiruvananthapuram-3796,51,Thiruvananthapuram,3796,Lemon,1,19402,External Natural Bruises (1.00)
+51-Jodhpur-3056,51,Jodhpur,3056,Red Carrot,1,215,External Damage/Bruises (1.00)
+51-Pune-1101,51,Pune,1101,Papaya,1,85416,External Rotten/ Fungal (1.00)
+51-Bhopal-7433,51,Bhopal,7433,Imported Avocado - Tanzania,1,1918,Internal Rotten (1.00)
+51-Faridabad-1133,51,Faridabad,1133,Green Zucchini,1,4877,Wrong Tagging (1.00)
+51-Gurgaon-4597,51,Gurgaon,4597,Coccinia,1,55331,Underweight (packing issue) (1.00)
+51-Mangaluru-5733,51,Mangaluru,5733,Premium Thai Guava,1,3646,Raw (1.00)
+51-Thrissur-7433,51,Thrissur,7433,Imported Avocado - Tanzania,2,16071,Internal Rotten (2.00)
+51-Guwahati-7455,51,Guwahati,7455,Purple Brinjal,1,2629,Internal Rotten (1.00)
+51-Chennai-1049,51,Chennai,1049,Colocasia (Arbi),2,132555,"Underweight (packing issue) (1.00), Wrong Tagging (1.00)"
+51-Vijayawada-1041,51,Vijayawada,1041,Green Chilli,1,8590,Customer perception / Wrong claim (1.00)
+51-Pune-8540,51,Pune,8540,White Parwal,1,85416,Overripe (1.00)
+51-Cuttack-2168,51,Cuttack,2168,Premium Kinnow Orange,1,2192,External Damage/Bruises (1.00)
+51-Noida-11230,51,Noida,11230,Mixed Marigold Garland (1.7 - 2 ft),1,8272,Shrivelled / Dry (1.00)
+51-Patiala-1103,51,Patiala,1103,Pineapple,1,1388,Internal Rotten (1.00)
+51-Ahmedabad-1005,51,Ahmedabad,1005,Robusta Banana,2,17780,External Damage/Bruises (2.00)
+51-Bhubaneswar-1036,51,Bhubaneswar,1036,Carrot,1,17085,External Rotten/ Fungal (1.00)
+51-Delhi-680979,51,Delhi,680979,nectr Avocado,1,52654,Internal Rotten (1.00)
+51-Bangalore-211229,51,Bangalore,211229,FlowerAura Single Orchid in Purple Paper Bouquet,2,268412,Shrivelled / Dry (2.00)
+51-Mumbai-7462,51,Mumbai,7462,Round Green Brinjal,1,170780,External Damage/Bruises (1.00)
+51-Kochi-5450,51,Kochi,5450,Custard Apple,1,43653,External Damage/Bruises (1.00)
+51-Guntur-2969,51,Guntur,2969,Imported Blueberry (From Peru),1,4980,External Rotten/ Fungal (1.00)
+51-Thiruvananthapuram-3795,51,Thiruvananthapuram,3795,Ginger,1,19402,Wrong Tagging (1.00)
+51-Indore-5456,51,Indore,5456,Lettuce Green,1,6809,Shrivelled / Dry (1.00)
+51-Pune-1007,51,Pune,1007,Yelakki Banana,1,85416,External Damage/Bruises (1.00)
+51-Pune-7478,51,Pune,7478,Broad Beans,1,85416,Wrong Tagging (1.00)
+51-Mysore-2168,51,Mysore,2168,Premium Kinnow Orange,1,14557,External Damage/Bruises (1.00)
+51-Mysore-1041,51,Mysore,1041,Green Chilli,1,14557,Overripe (1.00)
+51-Gurgaon-963138,51,Gurgaon,963138,nectr Robusta Banana,2,55331,Raw (2.00)
+51-Mumbai-4068,51,Mumbai,4068,Pumpkin Cut,1,170780,Raw (1.00)
+51-Amritsar-1005,51,Amritsar,1005,Robusta Banana,2,275,"External Damage/Bruises (1.00), Internal Rotten (1.00)"
+51-Mangaluru-4223,51,Mangaluru,4223,Fruit Chat Mix,1,3646,Raw (1.00)
+51-Coimbatore-8334,51,Coimbatore,8334,Drumstick Leaves,1,22409,Shrivelled / Dry (1.00)
+51-Pondicherry-987741,51,Pondicherry,987741,Green Batavia Lettuce Hydroponically Grown,1,12369,External Damage/Bruises (1.00)
+51-Faridabad-1294,51,Faridabad,1294,Gooseberry,1,4877,External Damage/Bruises (1.00)
+51-Ranchi-1068,51,Ranchi,1068,Sweet Corn,1,2676,Underweight (packing issue) (1.00)
+51-Mumbai-427624,51,Mumbai,427624,Imported Avocado by KisanKonnect,1,170780,Internal Rotten (1.00)
+51-Kochi-16375,51,Kochi,16375,Sambar Pack,1,43653,Wrong Tagging (1.00)
+51-Delhi-1288,51,Delhi,1288,Spring Onion,3,52654,"External Damage/Bruises (2.00), Shrivelled / Dry (1.00)"
+51-Bangalore-26690,51,Bangalore,26690,nectr gooseberry,2,268412,"Wrong Tagging (1.00), External Natural Bruises (1.00)"
+51-Kottayam-159524,51,Kottayam,159524,Black Jumbo Grapes Krishna (Seedless),1,1821,External Damage/Bruises (1.00)
+51-Mumbai-7478,51,Mumbai,7478,Broad Beans,3,170780,External Damage/Bruises (3.00)
+51-Mumbai-11817,51,Mumbai,11817,Longan,1,170780,External Damage/Bruises (1.00)
+51-Lucknow-24381,51,Lucknow,24381,White Radish,1,6523,External Natural Bruises (1.00)
+51-Delhi-1027,51,Delhi,1027,Green Capsicum,1,52654,External Damage/Bruises (1.00)
+51-Salem-990,51,Salem,990,Green Amaranthus,1,10101,External Damage/Bruises (1.00)
+51-Gurgaon-1047,51,Gurgaon,1047,Coconut,1,55331,External Damage/Bruises (1.00)
+51-Kolkata-1069,51,Kolkata,1069,Garlic Peeled,1,32073,External Damage/Bruises (1.00)
+51-Bangalore-15038,51,Bangalore,15038,Drumstick Leaves (Moringa),2,268412,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Erode-15353,51,Erode,15353,Button Roses,1,2995,External Damage/Bruises (1.00)
+51-Chennai-736728,51,Chennai,736728,Bobby Muskmelon (White Flesh),2,132555,Wrong Tagging (2.00)
+51-Surat-1051,51,Surat,1051,Coriander Leaves,1,4840,Shrivelled / Dry (1.00)
+51-Cuttack-1005,51,Cuttack,1005,Robusta Banana,1,2192,Raw (1.00)
+51-Mysore-15353,51,Mysore,15353,Button Roses,1,14557,Shrivelled / Dry (1.00)
+51-Salem-3941,51,Salem,3941,Haricot Beans,1,10101,Wrong Tagging (1.00)
+51-Bangalore-15029,51,Bangalore,15029,Bathua Leaves,1,268412,Shrivelled / Dry (1.00)
+51-Chandigarh-5733,51,Chandigarh,5733,Premium Thai Guava,1,8615,External Damage/Bruises (1.00)
+51-Hyderabad-4070,51,Hyderabad,4070,Pineapple Slices,1,153510,Raw (1.00)
+51-Kochi-5795,51,Kochi,5795,Banana Stem,1,43653,Wrong Tagging (1.00)
+51-Hyderabad-1009,51,Hyderabad,1009,Cluster Beans - Gawar Phali,2,153510,Overripe (2.00)
+51-Kochi-1049,51,Kochi,1049,Colocasia (Arbi),1,43653,External Damage/Bruises (1.00)
+51-Jaipur-505307,51,Jaipur,505307,Daily Kinnow Orange,1,15965,External Damage/Bruises (1.00)
+51-Noida 1-610771,51,Noida 1,610771,The Flora Single Red Rose,1,24409,Shrivelled / Dry (1.00)
+51-Pune-1292,51,Pune,1292,Lettuce Iceberg,2,85416,External Damage/Bruises (2.00)
+51-Bhubaneswar-2116,51,Bhubaneswar,2116,Onion,3,17085,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Ranchi-1284,51,Ranchi,1284,Indian Tomato,1,2676,Wrong Tagging (1.00)
+51-Chennai-3795,51,Chennai,3795,Ginger,1,132555,Shrivelled / Dry (1.00)
+51-Thrissur-5132,51,Thrissur,5132,Curry Leaves,1,16071,Shrivelled / Dry (1.00)
+51-Salem-12669,51,Salem,12669,Mahabaleshwar Mulberry,1,10101,Internal Rotten (1.00)
+51-Delhi-3795,51,Delhi,3795,Ginger,2,52654,Shrivelled / Dry (2.00)
+51-Chennai-235000,51,Chennai,235000,nectr Pineapple Family Size (From Kerala),1,132555,External Rotten/ Fungal (1.00)
+51-Trichy-2613,51,Trichy,2613,Strawberry,1,5411,External Damage/Bruises (1.00)
+51-Bangalore-17057,51,Bangalore,17057,Mango Totapuri Ripe Supreme,2,268412,External Damage/Bruises (2.00)
+51-Guntur-9125,51,Guntur,9125,Garlic,1,4980,External Damage/Bruises (1.00)
+51-Vadodara-19027,51,Vadodara,19027,Green Cucumber,1,4840,Overripe (1.00)
+51-Noida 1-5733,51,Noida 1,5733,Premium Thai Guava,3,24409,"External Damage/Bruises (2.00), Internal Rotten (1.00)"
+51-Bhubaneswar-7470,51,Bhubaneswar,7470,Betel Leaf (Fresh),1,17085,External Damage/Bruises (1.00)
+51-Mumbai-5997,51,Mumbai,5997,Pumpkin Portion Cut,1,170780,Raw (1.00)
+51-Bangalore-2970,51,Bangalore,2970,Imported Plum,1,268412,Wrong Tagging (1.00)
+51-Bhimavaram-1066,51,Bhimavaram,1066,Drumstick,1,,Shrivelled / Dry (1.00)
+51-Bangalore-8689,51,Bangalore,8689,Hybrid Tomato,18,268412,"External Damage/Bruises (10.00), Raw (8.00)"
+51-Chennai-7808,51,Chennai,7808,Poovan Banana,1,132555,External Damage/Bruises (1.00)
+51-Nashik-11551,51,Nashik,11551,Radish Red,1,4939,External Damage/Bruises (1.00)
+51-Bangalore-772302,51,Bangalore,772302,nectr Blueberry,2,268412,"Wrong Tagging (1.00), Underweight (packing issue) (1.00)"
+51-Gurgaon-505307,51,Gurgaon,505307,Daily Kinnow Orange,2,55331,External Damage/Bruises (2.00)
+51-Mumbai-4599,51,Mumbai,4599,Lady's Finger,7,170780,External Damage/Bruises (7.00)
+51-Dehradun-1095,51,Dehradun,1095,Button Mushroom,2,4661,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Tirupati-5733,51,Tirupati,5733,Premium Thai Guava,1,5945,External Damage/Bruises (1.00)
+51-Patna-38914,51,Patna,38914,Baby Bottle Gourd,1,3819,Internal Rotten (1.00)
+51-Nellore-15024,51,Nellore,15024,Kateri Brinjal,1,,Underweight (packing issue) (1.00)
+51-Surat-15221,51,Surat,15221,Black Grapes Sharad (Seedless),1,4840,External Damage/Bruises (1.00)
+51-Faridabad-12687,51,Faridabad,12687,Singra Beans,1,4877,External Damage/Bruises (1.00)
+51-Hyderabad-9497,51,Hyderabad,9497,Yellow Shevanti Flowers,3,153510,External Damage/Bruises (3.00)
+51-Chennai-1009,51,Chennai,1009,Cluster Beans - Gawar Phali,1,132555,Underweight (packing issue) (1.00)
+51-Jaipur-1025,51,Jaipur,1025,Broccoli,1,15965,Wrong Tagging (1.00)
+51-Ahmedabad-11565,51,Ahmedabad,11565,Baby Banana,3,17780,"External Damage/Bruises (2.00), Internal Rotten (1.00)"
+51-Bangalore-903992,51,Bangalore,903992,nectr Desi Coriander Leaves (Nati),4,268412,"Shrivelled / Dry (3.00), External Damage/Bruises (1.00)"
+51-Hyderabad-1288,51,Hyderabad,1288,Spring Onion,2,153510,Shrivelled / Dry (2.00)
+51-Noida-1296,51,Noida,1296,Tender Coconut,2,8272,External Damage/Bruises (2.00)
+51-Vizag-11351,51,Vizag,11351,Garlic Cloves Unpeeled,1,7207,Shrivelled / Dry (1.00)
+51-Palakkad-34585,51,Palakkad,34585,Ooty Chow Chow,1,2133,Wrong Tagging (1.00)
+51-Salem-4599,51,Salem,4599,Lady's Finger,1,10101,Wrong Tagging (1.00)
+51-Guntur-2168,51,Guntur,2168,Premium Kinnow Orange,1,4980,Underweight (packing issue) (1.00)
+51-Bangalore-190473,51,Bangalore,190473,The Flora Two Blue Orchids,1,268412,External Damage/Bruises (1.00)
+51-Chennai-1027,51,Chennai,1027,Green Capsicum,3,132555,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Delhi-1051,51,Delhi,1051,Coriander Leaves,4,52654,"Shrivelled / Dry (3.00), Wrong Tagging (1.00)"
+51-Bangalore-782453,51,Bangalore,782453,California Hass Mini Avocado,4,268412,"Overripe (2.00), Wrong Tagging (1.00), Internal Rotten (1.00)"
+51-Coimbatore-251428,51,Coimbatore,251428,Farmerr Single Bold Flower Dried Flowers Bouquet,1,22409,External Damage/Bruises (1.00)
+51-Ludhiana-7433,51,Ludhiana,7433,Imported Avocado - Tanzania,1,1551,Raw (1.00)
+51-Coimbatore-11558,51,Coimbatore,11558,Indian Blueberries,2,22409,External Damage/Bruises (2.00)
+51-Patna-1055,51,Patna,1055,Cucumber (Kheera),1,3819,External Damage/Bruises (1.00)
+51-Chennai-7044,51,Chennai,7044,Peeled Sambhar Onion,1,132555,Internal Rotten (1.00)
+51-Noida 1-1284,51,Noida 1,1284,Indian Tomato,1,24409,External Damage/Bruises (1.00)
+51-Coimbatore-1128,51,Coimbatore,1128,Sweet Potato,2,22409,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Bangalore-998871,51,Bangalore,998871,Premium Thai Guava,7,268412,"External Damage/Bruises (3.00), Wrong Tagging (2.00), Raw (1.00), External Natural Bruises (1.00)"
+51-Chennai-4363,51,Chennai,4363,Valencia Orange,1,132555,Shrivelled / Dry (1.00)
+51-Pune-1294,51,Pune,1294,Gooseberry,3,85416,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Pune-1041,51,Pune,1041,Green Chilli,3,85416,"Wrong Tagging (2.00), Overripe (1.00)"
+51-Chennai-5803,51,Chennai,5803,Banana Leaves,1,132555,Shrivelled / Dry (1.00)
+51-Tirupati-8687,51,Tirupati,8687,Pointed Gourd,1,5945,Overripe (1.00)
+51-Coimbatore-8707,51,Coimbatore,8707,Small Coconut,1,22409,External Damage/Bruises (1.00)
+51-Hyderabad-4209,51,Hyderabad,4209,Coconut Grated,1,153510,Internal Rotten (1.00)
+51-Vadodara-1095,51,Vadodara,1095,Button Mushroom,1,4840,External Damage/Bruises (1.00)
+51-Shivamogga-1128,51,Shivamogga,1128,Sweet Potato,1,817,External Damage/Bruises (1.00)
+51-Meerut-380604,51,Meerut,380604,Radish with Leaves,1,2549,Wrong Tagging (1.00)
+51-Vadodara-1284,51,Vadodara,1284,Indian Tomato,1,4840,External Damage/Bruises (1.00)
+51-Guntur-1100,51,Guntur,1100,Nagpur Orange,1,4980,Shrivelled / Dry (1.00)
+51-Hyderabad-135817,51,Hyderabad,135817,Farmerr Two Orchids Bouquet,1,153510,External Damage/Bruises (1.00)
+51-Mysore-12669,51,Mysore,12669,Mahabaleshwar Mulberry,1,14557,External Rotten/ Fungal (1.00)
+51-Chennai-5223,51,Chennai,5223,Knol Khol,1,132555,External Damage/Bruises (1.00)
+51-Ahmedabad-1027,51,Ahmedabad,1027,Green Capsicum,1,17780,Wrong Tagging (1.00)
+51-Pune-1047,51,Pune,1047,Coconut,1,85416,External Damage/Bruises (1.00)
+51-Mumbai-1109,51,Mumbai,1109,Disco Pumpkin,2,170780,Internal Rotten (2.00)
+51-Kochi-993,51,Kochi,993,Red Amaranthus,2,43653,Shrivelled / Dry (2.00)
+51-Hyderabad-2611,51,Hyderabad,2611,Green Peas,1,153510,External Damage/Bruises (1.00)
+51-Bangalore-703928,51,Bangalore,703928,The Flora Two Purple Eustoma Bouquet,1,268412,Shrivelled / Dry (1.00)
+51-Rajahmundry-1036,51,Rajahmundry,1036,Carrot,1,5074,External Damage/Bruises (1.00)
+51-Mumbai-1292,51,Mumbai,1292,Lettuce Iceberg,7,170780,External Damage/Bruises (7.00)
+51-Mumbai-344816,51,Mumbai,344816,Phulwaa Fresh Bel Patta,4,170780,Shrivelled / Dry (4.00)
+51-Warangal-19027,51,Warangal,19027,Green Cucumber,1,6372,External Rotten/ Fungal (1.00)
+51-Bangalore-7044,51,Bangalore,7044,Peeled Sambhar Onion,2,268412,"External Damage/Bruises (1.00), Wrong Tagging (1.00)"
+51-Coimbatore-993,51,Coimbatore,993,Red Amaranthus,1,22409,External Damage/Bruises (1.00)
+51-Raipur-1284,51,Raipur,1284,Indian Tomato,2,2410,External Damage/Bruises (2.00)
+51-Karimnagar-99610,51,Karimnagar,99610,Small Cabbage,1,1980,External Damage/Bruises (1.00)
+51-Rajahmundry-1037,51,Rajahmundry,1037,Cauliflower,1,5074,Internal Rotten (1.00)
+51-Ajmer-7433,51,Ajmer,7433,Imported Avocado - Tanzania,1,773,Raw (1.00)
+51-Kozhikode-1095,51,Kozhikode,1095,Button Mushroom,1,7079,Wrong Tagging (1.00)
+51-Rajahmundry-3967,51,Rajahmundry,3967,Purple Bharta Brinjal,1,5074,External Natural Bruises (1.00)
+51-Mysore-1068,51,Mysore,1068,Sweet Corn,2,14557,"Shrivelled / Dry (1.00), External Damage/Bruises (1.00)"
+51-Bangalore-15022,51,Bangalore,15022,nectr Green Amaranthus without Roots,1,268412,External Damage/Bruises (1.00)
+51-Nagercoil-997,51,Nagercoil,997,Royal Gala Apple,1,2145,External Damage/Bruises (1.00)
+51-Indore-5733,51,Indore,5733,Premium Thai Guava,1,6809,Internal Rotten (1.00)
+51-Gurgaon-24381,51,Gurgaon,24381,White Radish,1,55331,External Damage/Bruises (1.00)
+51-Pune-2613,51,Pune,2613,Strawberry,3,85416,"Raw (2.00), External Damage/Bruises (1.00)"
+51-Kolkata-7821,51,Kolkata,7821,English Cucumber,2,32073,External Damage/Bruises (2.00)
+51-Indore-14877,51,Indore,14877,Small Cauliflower,2,6809,External Damage/Bruises (2.00)
+51-Vadodara-1051,51,Vadodara,1051,Coriander Leaves,1,4840,Wrong Tagging (1.00)
+51-Bangalore-458435,51,Bangalore,458435,Freshcon Classic Chaat Chutney (Sweet Corn Kernels + Taste Maker) Ready- to -Eat,1,268412,External Damage/Bruises (1.00)
+51-Vizag-21214,51,Vizag,21214,Indian Granny Apple,1,7207,Shrivelled / Dry (1.00)
+51-Jaipur-3796,51,Jaipur,3796,Lemon,1,15965,Raw (1.00)
+51-Bhubaneswar-3056,51,Bhubaneswar,3056,Red Carrot,1,17085,External Damage/Bruises (1.00)
+51-Vizag-1092,51,Vizag,1092,Mint Leaves,1,7207,Shrivelled / Dry (1.00)
+51-Noida-1027,51,Noida,1027,Green Capsicum,1,8272,Internal Rotten (1.00)
+51-Trichy-4599,51,Trichy,4599,Lady's Finger,1,5411,External Damage/Bruises (1.00)
+51-Vizag-1096,51,Vizag,1096,Muskmelon,1,7207,Overripe (1.00)
+51-Aurangabad-1079,51,Aurangabad,1079,Imported Red Globe Grapes,1,568,Underweight (packing issue) (1.00)
+51-Coimbatore-32330,51,Coimbatore,32330,Ooty Baby Carrot,3,22409,"Shrivelled / Dry (2.00), Customer perception / Wrong claim (1.00)"
+51-Mumbai-1296,51,Mumbai,1296,Tender Coconut,10,170780,"Taste / water content (8.00), External Damage/Bruises (2.00)"
+51-Kanchipuram-1005,51,Kanchipuram,1005,Robusta Banana,1,4121,Wrong Tagging (1.00)
+51-Faridabad-369634,51,Faridabad,369634,Yellow Bell Pepper,1,4877,External Damage/Bruises (1.00)
+51-Pondicherry-5733,51,Pondicherry,5733,Premium Thai Guava,1,12369,Overripe (1.00)
+51-Central Goa-8688,51,Central Goa,8688,Daily Juice Sweet Lime,1,25003,External Damage/Bruises (1.00)
+51-Bangalore-3941,51,Bangalore,3941,Haricot Beans,1,268412,External Damage/Bruises (1.00)
+51-Kolkata-1013,51,Kolkata,1013,Beetroot,2,32073,"Wrong Tagging (1.00), Shrivelled / Dry (1.00)"
+51-Delhi-1115,51,Delhi,1115,Chikoo,1,52654,Raw (1.00)
+51-Rajkot-20422,51,Rajkot,20422,Daily Apple,1,2103,Wrong Tagging (1.00)
+51-Ahmedabad-20422,51,Ahmedabad,20422,Daily Apple,1,17780,External Damage/Bruises (1.00)
+51-Gurgaon-3796,51,Gurgaon,3796,Lemon,1,55331,External Damage/Bruises (1.00)
+51-Thiruvananthapuram-1108,51,Thiruvananthapuram,1108,Potato,4,19402,"External Damage/Bruises (3.00), Wrong Tagging (1.00)"
+51-Mumbai-5005,51,Mumbai,5005,Sweet Beauty Red Pear,2,170780,Internal Rotten (2.00)
+51-Noida 1-963138,51,Noida 1,963138,nectr Robusta Banana,3,24409,"Raw (2.00), External Natural Bruises (1.00)"
+51-Indore-15029,51,Indore,15029,Bathua Leaves,1,6809,External Damage/Bruises (1.00)
+51-Indore-8707,51,Indore,8707,Small Coconut,1,6809,External Damage/Bruises (1.00)
+51-Mumbai-2970,51,Mumbai,2970,Imported Plum,1,170780,External Damage/Bruises (1.00)
+51-Bhopal-5733,51,Bhopal,5733,Premium Thai Guava,1,1918,Underweight (packing issue) (1.00)
+51-Pune-941533,51,Pune,941533,The Flora Three Red chrysanthemum,1,85416,External Damage/Bruises (1.00)
+51-Moradabad-1296,51,Moradabad,1296,Tender Coconut,1,240,Taste / water content (1.00)
+51-Coimbatore-7433,51,Coimbatore,7433,Imported Avocado - Tanzania,1,22409,Internal Rotten (1.00)
+51-Lucknow-1121,51,Lucknow,1121,Spinach,1,6523,Customer perception / Wrong claim (1.00)
+51-Mumbai-3967,51,Mumbai,3967,Purple Bharta Brinjal,3,170780,"Internal Rotten (2.00), External Damage/Bruises (1.00)"
+51-Mangaluru-1101,51,Mangaluru,1101,Papaya,1,3646,External Damage/Bruises (1.00)
+51-Hyderabad-15221,51,Hyderabad,15221,Black Grapes Sharad (Seedless),1,153510,Underweight (packing issue) (1.00)
+51-Central Goa-1082,51,Central Goa,1082,Guava Indian,1,25003,External Damage/Bruises (1.00)
+51-Chandigarh-1005,51,Chandigarh,1005,Robusta Banana,2,8615,"Underweight (packing issue) (1.00), External Damage/Bruises (1.00)"
+51-Bhubaneswar-5456,51,Bhubaneswar,5456,Lettuce Green,1,17085,Wrong Tagging (1.00)
+51-Coimbatore-1101,51,Coimbatore,1101,Papaya,1,22409,Internal Rotten (1.00)
+51-Bhubaneswar-11565,51,Bhubaneswar,11565,Baby Banana,1,17085,Wrong Tagging (1.00)
+51-Thrissur-5733,51,Thrissur,5733,Premium Thai Guava,1,16071,Wrong Tagging (1.00)
+51-Bhubaneswar-4599,51,Bhubaneswar,4599,Lady's Finger,1,17085,External Damage/Bruises (1.00)
+51-Mumbai-5795,51,Mumbai,5795,Banana Stem,1,170780,External Damage/Bruises (1.00)
+51-Pune-576929,51,Pune,576929,White Jackfruit Bulb,1,85416,Customer perception / Wrong claim (1.00)
+51-Delhi-1083,51,Delhi,1083,Green Kiwi,1,52654,Internal Rotten (1.00)
+51-Chandigarh-3059,51,Chandigarh,3059,Mustard Leaves,1,8615,Shrivelled / Dry (1.00)
+51-Madurai-7477,51,Madurai,7477,Tapioca,1,6693,External Damage/Bruises (1.00)
+51-Guntur-4563,51,Guntur,4563,Bitter Gourd,1,4980,Overripe (1.00)
+51-Mumbai-16868,51,Mumbai,16868,Kimia Dates,1,170780,External Damage/Bruises (1.00)
+51-Bangalore-63716,51,Bangalore,63716,Capsicum Tricolour,2,268412,External Damage/Bruises (2.00)
+51-Kolkata-4213,51,Kolkata,4213,Mixed Sprouts,1,32073,External Damage/Bruises (1.00)
+51-Hyderabad-1025,51,Hyderabad,1025,Broccoli,8,153510,"Underweight (packing issue) (6.00), Wrong Tagging (2.00)"
+51-Kozhikode-6483,51,Kozhikode,6483,Mandarin Orange,1,7079,Underweight (packing issue) (1.00)
+51-Bangalore-478906,51,Bangalore,478906,Lettuce Iceberg - Protected Cultivation,2,268412,External Damage/Bruises (2.00)
+51-Bangalore-9498,51,Bangalore,9498,White Shevanti Flowers,3,268412,Shrivelled / Dry (3.00)
+51-Nagpur-1288,51,Nagpur,1288,Spring Onion,2,5313,"Shrivelled / Dry (1.00), Wrong Tagging (1.00)"
+51-Coimbatore-24381,51,Coimbatore,24381,White Radish,2,22409,External Damage/Bruises (2.00)
+51-Bangalore-26728,51,Bangalore,26728,Imported Black Grapes,2,268412,External Damage/Bruises (2.00)
+51-Ranchi-1108,51,Ranchi,1108,Potato,1,2676,External Damage/Bruises (1.00)
+51-Bangalore-3508,51,Bangalore,3508,Kiran Watermelon,3,268412,"Wrong Tagging (1.00), Customer perception / Wrong claim (1.00), Underweight (packing issue) (1.00)"
+51-Cuttack-1049,51,Cuttack,1049,Colocasia (Arbi),1,2192,External Damage/Bruises (1.00)
+51-Surat-6331,51,Surat,6331,Fenugreek,1,4840,Wrong Tagging (1.00)
+51-Patna-22821,51,Patna,22821,Mini Indian Orange,1,3819,Internal Rotten (1.00)
+51-Warangal-1016,51,Warangal,1016,Bottle Gourd,1,6372,Internal Rotten (1.00)
+51-Tirupati-5795,51,Tirupati,5795,Banana Stem,1,5945,Shrivelled / Dry (1.00)
+51-Rajahmundry-975324,51,Rajahmundry,975324,Freshcon Boiled Rajma (Kidney Beans),1,5074,Internal Rotten (1.00)
+51-Karur-7458,51,Karur,7458,Red Banana,1,,External Damage/Bruises (1.00)
+51-Hyderabad-5997,51,Hyderabad,5997,Pumpkin Portion Cut,1,153510,Internal Rotten (1.00)
+51-Central Goa-7433,51,Central Goa,7433,Imported Avocado - Tanzania,1,25003,Internal Rotten (1.00)
+51-Warangal-1051,51,Warangal,1051,Coriander Leaves,1,6372,Shrivelled / Dry (1.00)
+51-Surat-529102,51,Surat,529102,Surti Beans (Papdi),1,4840,External Damage/Bruises (1.00)
+51-Nagpur-3795,51,Nagpur,3795,Ginger,1,5313,Wrong Tagging (1.00)
+51-Trichy-993186,51,Trichy,993186,Imported Snacky Apple,1,5411,External Damage/Bruises (1.00)
+51-Thiruvananthapuram-24381,51,Thiruvananthapuram,24381,White Radish,1,19402,Shrivelled / Dry (1.00)
+51-Kakinada-11817,51,Kakinada,11817,Longan,1,1832,Underweight (packing issue) (1.00)
+51-Bangalore-15221,51,Bangalore,15221,Black Grapes Sharad (Seedless),4,268412,External Damage/Bruises (4.00)
+51-Surat-1121,51,Surat,1121,Spinach,2,4840,External Damage/Bruises (2.00)
+51-Bangalore-993186,51,Bangalore,993186,Imported Snacky Apple,2,268412,"Customer perception / Wrong claim (1.00), External Damage/Bruises (1.00)"
+51-Hyderabad-4563,51,Hyderabad,4563,Bitter Gourd,1,153510,Overripe (1.00)
+51-Mangaluru-3943,51,Mangaluru,3943,Sambar Onion,1,3646,Customer perception / Wrong claim (1.00)
+51-Hyderabad-24381,51,Hyderabad,24381,White Radish,3,153510,"Wrong Tagging (2.00), External Rotten/ Fungal (1.00)"
+51-Nagpur-75309,51,Nagpur,75309,Raw Pineapple,1,5313,Overripe (1.00)
+51-Faridabad-11565,51,Faridabad,11565,Baby Banana,1,4877,External Natural Bruises (1.00)
+51-Chandigarh-1115,51,Chandigarh,1115,Chikoo,1,8615,Underweight (packing issue) (1.00)
+51-Chennai-24381,51,Chennai,24381,White Radish,1,132555,Underweight (packing issue) (1.00)
+51-Guwahati-7478,51,Guwahati,7478,Broad Beans,1,2629,External Damage/Bruises (1.00)
+51-Chennai-990,51,Chennai,990,Green Amaranthus,8,132555,"Shrivelled / Dry (7.00), Customer perception / Wrong claim (1.00)"
+51-Pondicherry-1128,51,Pondicherry,1128,Sweet Potato,1,12369,Underweight (packing issue) (1.00)
+51-Ahmedabad-7433,51,Ahmedabad,7433,Imported Avocado - Tanzania,1,17780,Internal Rotten (1.00)
+51-Delhi-9366,51,Delhi,9366,Organically Grown Pineapple,1,52654,Internal Rotten (1.00)
+51-Kochi-1068,51,Kochi,1068,Sweet Corn,2,43653,Shrivelled / Dry (2.00)
+51-Patna-1106,51,Patna,1106,Pomegranate,1,3819,External Natural Bruises (1.00)
+51-Bangalore-747852,51,Bangalore,747852,Phulwaa Fresh Shevanti Assorted,1,268412,Shrivelled / Dry (1.00)
+51-Bangalore-4213,51,Bangalore,4213,Mixed Sprouts,1,268412,Customer perception / Wrong claim (1.00)
+51-Coimbatore-1051,51,Coimbatore,1051,Coriander Leaves,1,22409,Wrong Tagging (1.00)
+51-Bangalore-678939,51,Bangalore,678939,nectr Ooty Potato,1,268412,Customer perception / Wrong claim (1.00)
+51-Mumbai-1137,51,Mumbai,1137,Yellow Zucchini,3,170780,External Damage/Bruises (3.00)
+51-Bhubaneswar-3939,51,Bhubaneswar,3939,Apple Fuji,1,17085,Underweight (packing issue) (1.00)
+51-Hyderabad-998871,51,Hyderabad,998871,Premium Thai Guava,2,153510,"Internal Rotten (1.00), External Damage/Bruises (1.00)"
+51-Ahmedabad-3383,51,Ahmedabad,3383,Diced Papaya,1,17780,Raw (1.00)
+51-Noida 1-5932,51,Noida 1,5932,Apple Ber,1,24409,Overripe (1.00)
+51-Vizag-7387,51,Vizag,7387,Raw Papaya,1,7207,External Damage/Bruises (1.00)
+51-Gurgaon-1041,51,Gurgaon,1041,Green Chilli,2,55331,External Damage/Bruises (2.00)
+51-Vellore-5223,51,Vellore,5223,Knol Khol,1,5553,External Damage/Bruises (1.00)
+51-Gurgaon-5454,51,Gurgaon,5454,Raw Groundnut,1,55331,External Damage/Bruises (1.00)
+51-Delhi-240205,51,Delhi,240205,Green Grapes Sonaka (Seedless),1,52654,External Rotten/ Fungal (1.00)
+51-Lucknow-38914,51,Lucknow,38914,Baby Bottle Gourd,1,6523,Internal Rotten (1.00)
+51-Erode-993186,51,Erode,993186,Imported Snacky Apple,1,2995,Wrong Tagging (1.00)
+51-Khammam-1128,51,Khammam,1128,Sweet Potato,1,2680,External Damage/Bruises (1.00)
+51-Hyderabad-16377,51,Hyderabad,16377,Sweet Lime,2,153510,"Overripe (1.00), Wrong Tagging (1.00)"
+51-Kolkata-997,51,Kolkata,997,Royal Gala Apple,1,32073,Wrong Tagging (1.00)
+51-Hyderabad-1294,51,Hyderabad,1294,Gooseberry,5,153510,External Damage/Bruises (5.00)
+51-Thiruvananthapuram-26265,51,Thiruvananthapuram,26265,Thai Guava Cut,1,19402,External Damage/Bruises (1.00)
+51-Bhubaneswar-1037,51,Bhubaneswar,1037,Cauliflower,1,17085,External Natural Bruises (1.00)
+51-Kolkata-99610,51,Kolkata,99610,Small Cabbage,1,32073,Shrivelled / Dry (1.00)
+51-Surat-1284,51,Surat,1284,Indian Tomato,1,4840,Raw (1.00)
+51-Salem-997,51,Salem,997,Royal Gala Apple,1,10101,Internal Rotten (1.00)
+51-Kakinada-2168,51,Kakinada,2168,Premium Kinnow Orange,1,1832,Internal Rotten (1.00)
+51-Bangalore-15039,51,Bangalore,15039,nectr Tropical Amaranthus without Roots (Siru Keerai),1,268412,Shrivelled / Dry (1.00)
+51-Vellore-7458,51,Vellore,7458,Red Banana,1,5553,Underweight (packing issue) (1.00)
+51-Vadodara-7043,51,Vadodara,7043,Brinjal Nagpur,1,4840,External Damage/Bruises (1.00)
+51-Nellore-5733,51,Nellore,5733,Premium Thai Guava,1,,External Damage/Bruises (1.00)
+51-Kozhikode-3796,51,Kozhikode,3796,Lemon,1,7079,Wrong Tagging (1.00)
+51-Bangalore-2610,51,Bangalore,2610,French Beans,1,268412,External Damage/Bruises (1.00)
+51-Coimbatore-8536,51,Coimbatore,8536,Bullet Chilli,1,22409,External Damage/Bruises (1.00)
+51-Thrissur-1121,51,Thrissur,1121,Spinach,1,16071,External Damage/Bruises (1.00)
+51-Gurgaon-140082,51,Gurgaon,140082,Farmerr Lilac Dried Flowers Bouquet,1,55331,External Damage/Bruises (1.00)
+51-Mumbai-1051,51,Mumbai,1051,Coriander Leaves,5,170780,"Wrong Tagging (3.00), Shrivelled / Dry (2.00)"
+51-Kannur-15424,51,Kannur,15424,Palayankodan Banana,2,,External Damage/Bruises (2.00)
+51-Bangalore-32330,51,Bangalore,32330,Ooty Baby Carrot,1,268412,External Damage/Bruises (1.00)
+51-Bhubaneswar-1288,51,Bhubaneswar,1288,Spring Onion,1,17085,Shrivelled / Dry (1.00)
+51-Mysore-24381,51,Mysore,24381,White Radish,1,14557,External Rotten/ Fungal (1.00)
+51-Mumbai-12474,51,Mumbai,12474,Rosemary,1,170780,Shrivelled / Dry (1.00)
+51-Vijayawada-2969,51,Vijayawada,2969,Imported Blueberry (From Peru),1,8590,External Damage/Bruises (1.00)
+51-Ludhiana-1108,51,Ludhiana,1108,Potato,1,1551,External Damage/Bruises (1.00)
+51-Mysore-159524,51,Mysore,159524,Black Jumbo Grapes Krishna (Seedless),1,14557,External Damage/Bruises (1.00)
+51-Chennai-11816,51,Chennai,11816,Panner Grapes,1,132555,External Damage/Bruises (1.00)
+51-Hyderabad-240205,51,Hyderabad,240205,Green Grapes Sonaka (Seedless),2,153510,Taste / water content (2.00)
+51-Chennai-175981,51,Chennai,175981,Minimeal Onion,1,132555,External Damage/Bruises (1.00)
+51-Mumbai-10471,51,Mumbai,10471,Tulsi Leaves,6,170780,Shrivelled / Dry (6.00)
+51-Coimbatore-1066,51,Coimbatore,1066,Drumstick,1,22409,Wrong Tagging (1.00)
+51-Mangaluru-1284,51,Mangaluru,1284,Indian Tomato,2,3646,External Damage/Bruises (2.00)
+51-Vadodara-7433,51,Vadodara,7433,Imported Avocado - Tanzania,1,4840,External Damage/Bruises (1.00)
+51-Central Goa-6132,51,Central Goa,6132,Small Green Capsicum,1,25003,External Damage/Bruises (1.00)
+51-Central Goa-1095,51,Central Goa,1095,Button Mushroom,3,25003,External Damage/Bruises (3.00)
+51-Kochi-1284,51,Kochi,1284,Indian Tomato,1,43653,External Damage/Bruises (1.00)
+51-Dehradun-7433,51,Dehradun,7433,Imported Avocado - Tanzania,1,4661,Raw (1.00)
+51-Delhi-1101,51,Delhi,1101,Papaya,2,52654,"External Damage/Bruises (1.00), Raw (1.00)"
+51-Thiruvananthapuram-4563,51,Thiruvananthapuram,4563,Bitter Gourd,1,19402,Overripe (1.00)
+51-Cuttack-1083,51,Cuttack,1083,Green Kiwi,1,2192,External Damage/Bruises (1.00)
+51-Delhi-9125,51,Delhi,9125,Garlic,1,52654,Shrivelled / Dry (1.00)
+51-Mumbai-7821,51,Mumbai,7821,English Cucumber,2,170780,External Damage/Bruises (2.00)
+51-Erode-14589,51,Erode,14589,Sun Gold Kiwi,1,2995,External Natural Bruises (1.00)
+51-Rajkot-8690,51,Rajkot,8690,Sweet Tamarind,1,2103,External Rotten/ Fungal (1.00)
+51-Kochi-4209,51,Kochi,4209,Coconut Grated,2,43653,Internal Rotten (2.00)
+51-Rajahmundry-1096,51,Rajahmundry,1096,Muskmelon,1,5074,Customer perception / Wrong claim (1.00)
+51-Vizianagaram-1284,51,Vizianagaram,1284,Indian Tomato,1,574,External Damage/Bruises (1.00)
+51-Bangalore-382095,51,Bangalore,382095,Nagpur Orange Mini Pack,2,268412,External Damage/Bruises (2.00)
+51-Bhilai-9125,51,Bhilai,9125,Garlic,1,,Shrivelled / Dry (1.00)
+51-Central Goa-8294,51,Central Goa,8294,Organically Grown Pomegranate,1,25003,Internal Rotten (1.00)
+51-Nellore-38914,51,Nellore,38914,Baby Bottle Gourd,1,,Wrong Tagging (1.00)
+51-Vizag-5798,51,Vizag,5798,Gongura Leaves,1,7207,Shrivelled / Dry (1.00)
+51-Salem-8689,51,Salem,8689,Hybrid Tomato,2,10101,Wrong Tagging (2.00)
+51-Thiruvallur-1131,51,Thiruvallur,1131,Kiran Watermelon,1,2319,External Damage/Bruises (1.00)
+51-Tirupati-997302,51,Tirupati,997302,Freshcon Unsalted Boiled Peanuts | Fasting Special | No Preservatives,1,5945,External Damage/Bruises (1.00)
+51-Ahmedabad-1131,51,Ahmedabad,1131,Kiran Watermelon,1,17780,External Damage/Bruises (1.00)
+51-Noida 1-1100,51,Noida 1,1100,Nagpur Orange,1,24409,External Damage/Bruises (1.00)
+51-Pondicherry-11565,51,Pondicherry,11565,Baby Banana,1,12369,Internal Rotten (1.00)
+51-Ludhiana-3059,51,Ludhiana,3059,Mustard Leaves,1,1551,External Damage/Bruises (1.00)
+51-Chennai-26727,51,Chennai,26727,Muscat Green Grapes,1,132555,Wrong Tagging (1.00)
+51-Mumbai-993186,51,Mumbai,993186,Imported Snacky Apple,1,170780,Customer perception / Wrong claim (1.00)
+51-Thrissur-3941,51,Thrissur,3941,Haricot Beans,1,16071,External Damage/Bruises (1.00)
+51-Noida 1-155663,51,Noida 1,155663,Green Garlic,1,24409,Shrivelled / Dry (1.00)
+51-Ongole-3796,51,Ongole,3796,Lemon,1,,Raw (1.00)
+51-Manipal-1108,51,Manipal,1108,Potato,2,3782,"Wrong Tagging (1.00), External Damage/Bruises (1.00)"
+51-Kolkata-1027,51,Kolkata,1027,Green Capsicum,2,32073,External Damage/Bruises (2.00)
+51-Kolkata-9418,51,Kolkata,9418,Indian Snacky Apple,1,32073,External Damage/Bruises (1.00)
+51-Kolkata-1296,51,Kolkata,1296,Tender Coconut,1,32073,Customer perception / Wrong claim (1.00)
+51-Mumbai-1092,51,Mumbai,1092,Mint Leaves,14,170780,"Shrivelled / Dry (13.00), Wrong Tagging (1.00)"
+51-Gurgaon-15221,51,Gurgaon,15221,Black Grapes Sharad (Seedless),1,55331,External Damage/Bruises (1.00)
+51-Chennai-7815,51,Chennai,7815,Siru Keerai,1,132555,External Damage/Bruises (1.00)
+51-Pune-21211,51,Pune,21211,Papaya,1,85416,External Damage/Bruises (1.00)
+51-Delhi-135817,51,Delhi,135817,Farmerr Two Orchids Bouquet,1,52654,External Damage/Bruises (1.00)
+51-Vapi-2609,51,Vapi,2609,Cowpea Beans,1,4869,External Damage/Bruises (1.00)
+51-Bhopal-2116,51,Bhopal,2116,Onion,1,1918,External Damage/Bruises (1.00)
+51-Nashik-1005,51,Nashik,1005,Robusta Banana,1,4939,External Damage/Bruises (1.00)
+51-Ongole-1121,51,Ongole,1121,Spinach,2,,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Thiruvananthapuram-997,51,Thiruvananthapuram,997,Royal Gala Apple,1,19402,External Damage/Bruises (1.00)
+51-Chennai-602228,51,Chennai,602228,Superplum Premium Pomegranate,1,132555,External Damage/Bruises (1.00)
+51-Pune-22920,51,Pune,22920,Pigeon Peas,1,85416,Shrivelled / Dry (1.00)
+51-Anantapur-2116,51,Anantapur,2116,Onion,1,,External Damage/Bruises (1.00)
+51-Nagpur-8688,51,Nagpur,8688,Daily Juice Sweet Lime,2,5313,External Damage/Bruises (2.00)
+51-Thiruvananthapuram-1296,51,Thiruvananthapuram,1296,Tender Coconut,1,19402,Wrong Tagging (1.00)
+51-Mysore-1037,51,Mysore,1037,Cauliflower,2,14557,External Damage/Bruises (2.00)
+51-Bhubaneswar-2609,51,Bhubaneswar,2609,Cowpea Beans,1,17085,Overripe (1.00)
+51-Jaipur-24381,51,Jaipur,24381,White Radish,1,15965,Customer perception / Wrong claim (1.00)
+51-Central Goa-3056,51,Central Goa,3056,Red Carrot,2,25003,External Damage/Bruises (2.00)
+51-Gwalior-20422,51,Gwalior,20422,Daily Apple,1,725,Internal Rotten (1.00)
+51-Vellore-4362,51,Vellore,4362,Avocado Semiripe Indian (Butterfruit),1,5553,Raw (1.00)
+51-Ajmer-3943,51,Ajmer,3943,Sambar Onion,1,773,External Damage/Bruises (1.00)
+51-Vizag-1037,51,Vizag,1037,Cauliflower,1,7207,External Damage/Bruises (1.00)
+51-Chennai-1082,51,Chennai,1082,Guava Indian,2,132555,Raw (2.00)
+51-Coimbatore-17062,51,Coimbatore,17062,Mango Lalbagh Sindhura (Big),1,22409,Internal Rotten (1.00)
+51-Noida-6331,51,Noida,6331,Fenugreek,1,8272,Shrivelled / Dry (1.00)
+51-Thiruvalla-2969,51,Thiruvalla,2969,Imported Blueberry (From Peru),1,3746,External Damage/Bruises (1.00)
+51-Mumbai-67188,51,Mumbai,67188,Indian Raspberry,1,170780,External Damage/Bruises (1.00)
+51-Nagercoil-5932,51,Nagercoil,5932,Apple Ber,1,2145,External Damage/Bruises (1.00)
+51-Coimbatore-45306,51,Coimbatore,45306,Daily Pomegranate,1,22409,Internal Rotten (1.00)
+51-Surat-262849,51,Surat,262849,Small Onion,1,4840,Underweight (packing issue) (1.00)
+51-Mangaluru-1037,51,Mangaluru,1037,Cauliflower,1,3646,Underweight (packing issue) (1.00)
+51-Delhi-3383,51,Delhi,3383,Diced Papaya,1,52654,Raw (1.00)
+51-Central Goa-1083,51,Central Goa,1083,Green Kiwi,1,25003,External Rotten/ Fungal (1.00)
+51-Chennai-227760,51,Chennai,227760,nectr Broad Beans (Flat),1,132555,External Damage/Bruises (1.00)
+51-Bangalore-11581,51,Bangalore,11581,Papaya,1,268412,External Damage/Bruises (1.00)
+51-Coimbatore-3508,51,Coimbatore,3508,Kiran Watermelon,1,22409,Internal Rotten (1.00)
+51-Delhi-505307,51,Delhi,505307,Daily Kinnow Orange,3,52654,"External Damage/Bruises (2.00), Wrong Tagging (1.00)"
+51-Erode-9497,51,Erode,9497,Yellow Shevanti Flowers,1,2995,Shrivelled / Dry (1.00)
+51-Kolkata-4517,51,Kolkata,4517,Green Peas (Matar),3,32073,External Damage/Bruises (3.00)
+51-Delhi-3967,51,Delhi,3967,Purple Bharta Brinjal,1,52654,External Natural Bruises (1.00)
+51-Mumbai-505307,51,Mumbai,505307,Daily Kinnow Orange,3,170780,External Damage/Bruises (3.00)
+51-Surat-5450,51,Surat,5450,Custard Apple,1,4840,Internal Rotten (1.00)
+51-Delhi-615615,51,Delhi,615615,Snacky Indian Apple Mini Pack,1,52654,Underweight (packing issue) (1.00)
+51-Thiruvananthapuram-17011,51,Thiruvananthapuram,17011,Red Delicious Apple,1,19402,External Damage/Bruises (1.00)
+51-Vizag-8547,51,Vizag,8547,Peeled Sweet Corn,1,7207,Internal Rotten (1.00)
+51-Noida 1-357325,51,Noida 1,357325,Small Tender Coconut,1,24409,Wrong Tagging (1.00)
+51-Bangalore-237647,51,Bangalore,237647,Gandharaj Lemon,1,268412,External Damage/Bruises (1.00)
+51-Surat-5733,51,Surat,5733,Premium Thai Guava,1,4840,External Damage/Bruises (1.00)
+51-Kollam-9018,51,Kollam,9018,Chopped - Spinach,1,6117,Wrong Tagging (1.00)
+51-Kolkata-1036,51,Kolkata,1036,Carrot,1,32073,Shrivelled / Dry (1.00)
+51-Pune-9125,51,Pune,9125,Garlic,1,85416,Internal Rotten (1.00)
+51-Guntur-990,51,Guntur,990,Green Amaranthus,1,4980,Shrivelled / Dry (1.00)
+51-Bangalore-714895,51,Bangalore,714895,nectr Coccinia,1,268412,Customer perception / Wrong claim (1.00)
+51-Mumbai-38914,51,Mumbai,38914,Baby Bottle Gourd,1,170780,Internal Rotten (1.00)
+51-Guntur-1092,51,Guntur,1092,Mint Leaves,1,4980,Shrivelled / Dry (1.00)
+51-Pune-7479,51,Pune,7479,Figs,2,85416,Raw (2.00)
+51-Bangalore-1013,51,Bangalore,1013,Beetroot,6,268412,"Shrivelled / Dry (5.00), Wrong Tagging (1.00)"
+51-Thiruvananthapuram-1128,51,Thiruvananthapuram,1128,Sweet Potato,2,19402,Shrivelled / Dry (2.00)
+51-Bangalore-11594,51,Bangalore,11594,Golden Custard Apple (Semi Ripe),3,268412,External Damage/Bruises (3.00)
+51-Ludhiana-1005,51,Ludhiana,1005,Robusta Banana,1,1551,Raw (1.00)
+51-Kolkata-8707,51,Kolkata,8707,Small Coconut,1,32073,External Damage/Bruises (1.00)
+51-Hyderabad-5456,51,Hyderabad,5456,Lettuce Green,2,153510,"External Damage/Bruises (1.00), Shrivelled / Dry (1.00)"
+51-Delhi-11229,51,Delhi,11229,Crunchy Shimla Apple Large,1,52654,Underweight (packing issue) (1.00)
+51-Kochi-2970,51,Kochi,2970,Imported Plum,1,43653,Internal Rotten (1.00)
+51-Chandigarh-1049,51,Chandigarh,1049,Colocasia (Arbi),1,8615,Customer perception / Wrong claim (1.00)
+51-Rajkot-1131,51,Rajkot,1131,Kiran Watermelon,1,2103,External Damage/Bruises (1.00)
+51-Vizag-19027,51,Vizag,19027,Green Cucumber,1,7207,External Damage/Bruises (1.00)
+51-Vapi-358397,51,Vapi,358397,Halwa Red Carrot,1,4869,Shrivelled / Dry (1.00)
+51-Delhi-45306,51,Delhi,45306,Daily Pomegranate,1,52654,Underweight (packing issue) (1.00)
+51-Nagpur-1128,51,Nagpur,1128,Sweet Potato,1,5313,Overripe (1.00)
+51-Vizag-38914,51,Vizag,38914,Baby Bottle Gourd,1,7207,Wrong Tagging (1.00)
+51-Chandigarh-1092,51,Chandigarh,1092,Mint Leaves,2,8615,Shrivelled / Dry (2.00)
+51-Ahmedabad-1128,51,Ahmedabad,1128,Sweet Potato,1,17780,Shrivelled / Dry (1.00)
+51-Lucknow-9418,51,Lucknow,9418,Indian Snacky Apple,1,6523,External Damage/Bruises (1.00)
+51-Mumbai-16374,51,Mumbai,16374,Organically Grown Pomegranate,1,170780,External Damage/Bruises (1.00)
+51-Chennai-1121,51,Chennai,1121,Spinach,1,132555,External Damage/Bruises (1.00)
+51-Noida 1-5005,51,Noida 1,5005,Sweet Beauty Red Pear,1,24409,External Damage/Bruises (1.00)
+51-Delhi-1068,51,Delhi,1068,Sweet Corn,1,52654,External Damage/Bruises (1.00)
+51-Warangal-1026,51,Warangal,1026,Cabbage,2,6372,External Damage/Bruises (2.00)
+51-Nashik-3797,51,Nashik,3797,Red & Yellow Bell Peppers,1,4939,External Damage/Bruises (1.00)
+51-Nagpur-1284,51,Nagpur,1284,Indian Tomato,1,5313,External Damage/Bruises (1.00)
+51-Mumbai-15038,51,Mumbai,15038,Drumstick Leaves (Moringa),1,170780,Shrivelled / Dry (1.00)
+51-Gurgaon-133429,51,Gurgaon,133429,Medium Pomegranate,1,55331,External Damage/Bruises (1.00)
+51-Manipal-5932,51,Manipal,5932,Apple Ber,1,3782,External Damage/Bruises (1.00)
+51-Central Goa-1051,51,Central Goa,1051,Coriander Leaves,1,25003,Shrivelled / Dry (1.00)
+51-Gurgaon-14520,51,Gurgaon,14520,Black Carrot,1,55331,Underweight (packing issue) (1.00)
+51-Rajkot-1066,51,Rajkot,1066,Drumstick,1,2103,External Damage/Bruises (1.00)
+51-Rajkot-1016,51,Rajkot,1016,Bottle Gourd,1,2103,Wrong Tagging (1.00)
+51-Bhubaneswar-1289,51,Bhubaneswar,1289,Raw Banana,1,17085,Raw (1.00)
+51-Khammam-1016,51,Khammam,1016,Bottle Gourd,1,2680,Customer perception / Wrong claim (1.00)
+51-Pune-5932,51,Pune,5932,Apple Ber,1,85416,External Natural Bruises (1.00)
+51-Kolkata-5132,51,Kolkata,5132,Curry Leaves,1,32073,External Damage/Bruises (1.00)
+51-Mysore-1107,51,Mysore,1107,Baby Potato,1,14557,Wrong Tagging (1.00)
+51-Ajmer-3056,51,Ajmer,3056,Red Carrot,1,773,Shrivelled / Dry (1.00)
+51-Kozhikode-7821,51,Kozhikode,7821,English Cucumber,1,7079,External Damage/Bruises (1.00)
+51-Kochi-3383,51,Kochi,3383,Diced Papaya,1,43653,Raw (1.00)
+51-Mumbai-99610,51,Mumbai,99610,Small Cabbage,1,170780,External Damage/Bruises (1.00)
+51-Mumbai-8682,51,Mumbai,8682,Cucumber White,1,170780,External Damage/Bruises (1.00)
+51-Surat-11054,51,Surat,11054,Bel Patta (Bilva Patra),1,4840,Wrong Tagging (1.00)
+51-Karaikkudi-1108,51,Karaikkudi,1108,Potato,1,,External Damage/Bruises (1.00)
+51-Mysore-1101,51,Mysore,1101,Papaya,1,14557,External Damage/Bruises (1.00)
+51-Noida 1-1026,51,Noida 1,1026,Cabbage,1,24409,External Damage/Bruises (1.00)
+51-Kochi-22716,51,Kochi,22716,Nendran Banana,1,43653,Wrong Tagging (1.00)
+51-Pune-993186,51,Pune,993186,Imported Snacky Apple,1,85416,Internal Rotten (1.00)
+51-Bangalore-956524,51,Bangalore,956524,Red Bell Pepper,1,268412,Underweight (packing issue) (1.00)
+51-Mysore-11440,51,Mysore,11440,Bangalore Blue Grapes,1,14557,Wrong Tagging (1.00)
+51-Bangalore-706761,51,Bangalore,706761,nectr Radish,1,268412,External Damage/Bruises (1.00)
+51-Indore-2969,51,Indore,2969,Imported Blueberry (From Peru),1,6809,External Rotten/ Fungal (1.00)
+51-Central Goa-4209,51,Central Goa,4209,Coconut Grated,1,25003,Underweight (packing issue) (1.00)
+51-Surat-11565,51,Surat,11565,Baby Banana,1,4840,Internal Rotten (1.00)
+51-Indore-4517,51,Indore,4517,Green Peas (Matar),1,6809,External Damage/Bruises (1.00)
+51-Patna-4517,51,Patna,4517,Green Peas (Matar),1,3819,Shrivelled / Dry (1.00)
+51-Vadodara-1292,51,Vadodara,1292,Lettuce Iceberg,1,4840,External Damage/Bruises (1.00)
+51-Hyderabad-993,51,Hyderabad,993,Red Amaranthus,1,153510,Shrivelled / Dry (1.00)
+51-Tirupati-15221,51,Tirupati,15221,Black Grapes Sharad (Seedless),1,5945,External Damage/Bruises (1.00)
+51-Karimnagar-993186,51,Karimnagar,993186,Imported Snacky Apple,1,1980,External Natural Bruises (1.00)
+51-Tirupati-51935,51,Tirupati,51935,Baby Yelakki Banana,1,5945,External Damage/Bruises (1.00)
+51-Noida 1-6331,51,Noida 1,6331,Fenugreek,1,24409,Shrivelled / Dry (1.00)
+51-Hyderabad-993186,51,Hyderabad,993186,Imported Snacky Apple,2,153510,External Natural Bruises (2.00)
+51-Vizag-993186,51,Vizag,993186,Imported Snacky Apple,1,7207,External Damage/Bruises (1.00)
+51-Bangalore-786606,51,Bangalore,786606,Phulwaa Fresh Lotus,1,268412,Shrivelled / Dry (1.00)
+51-Vizag-1131,51,Vizag,1131,Kiran Watermelon,1,7207,Customer perception / Wrong claim (1.00)
+51-Manipal-1007,51,Manipal,1007,Yelakki Banana,1,3782,Wrong Tagging (1.00)
+51-Faridabad-1095,51,Faridabad,1095,Button Mushroom,2,4877,External Damage/Bruises (2.00)
+51-Warangal-1066,51,Warangal,1066,Drumstick,1,6372,Wrong Tagging (1.00)
+51-Delhi-4599,51,Delhi,4599,Lady's Finger,1,52654,External Damage/Bruises (1.00)
+51-Thrissur-2116,51,Thrissur,2116,Onion,1,16071,External Damage/Bruises (1.00)
+51-Kozhikode-7477,51,Kozhikode,7477,Tapioca,1,7079,External Damage/Bruises (1.00)
+51-Bangalore-830255,51,Bangalore,830255,nectr Iceberg Lettuce,1,268412,External Damage/Bruises (1.00)
+51-Gurgaon-12474,51,Gurgaon,12474,Rosemary,1,55331,Shrivelled / Dry (1.00)
+51-Jaipur-38914,51,Jaipur,38914,Baby Bottle Gourd,1,15965,Wrong Tagging (1.00)
+51-Chennai-4213,51,Chennai,4213,Mixed Sprouts,1,132555,External Damage/Bruises (1.00)
+51-Jaipur-1005,51,Jaipur,1005,Robusta Banana,1,15965,Raw (1.00)
+51-Kochi-11817,51,Kochi,11817,Longan,1,43653,External Damage/Bruises (1.00)
+51-Rajahmundry-38914,51,Rajahmundry,38914,Baby Bottle Gourd,1,5074,Internal Rotten (1.00)
+51-Madurai-3797,51,Madurai,3797,Red & Yellow Bell Peppers,1,6693,External Damage/Bruises (1.00)
+51-Noida 1-1288,51,Noida 1,1288,Spring Onion,2,24409,External Damage/Bruises (2.00)
+51-Mysore-2613,51,Mysore,2613,Strawberry,2,14557,External Rotten/ Fungal (2.00)
+51-Noida-1284,51,Noida,1284,Indian Tomato,1,8272,External Rotten/ Fungal (1.00)
+51-Madurai-1106,51,Madurai,1106,Pomegranate,1,6693,Wrong Tagging (1.00)
+51-Tirupati-997,51,Tirupati,997,Royal Gala Apple,1,5945,Raw (1.00)
+51-Noida 1-14877,51,Noida 1,14877,Small Cauliflower,1,24409,External Damage/Bruises (1.00)
+51-Surat-1100,51,Surat,1100,Nagpur Orange,1,4840,Incorrect size (sourcing issue) (1.00)
+51-Vellore-1069,51,Vellore,1069,Garlic Peeled,1,5553,Internal Rotten (1.00)
+51-Anantapur-240205,51,Anantapur,240205,Green Grapes Sonaka (Seedless),1,,External Damage/Bruises (1.00)
+51-Pune-5456,51,Pune,5456,Lettuce Green,1,85416,Wrong Tagging (1.00)
+51-Pune-5449,51,Pune,5449,Cherry Tomato,1,85416,Overripe (1.00)
+51-Bhubaneswar-1016,51,Bhubaneswar,1016,Bottle Gourd,1,17085,External Damage/Bruises (1.00)
+51-Karimnagar-5005,51,Karimnagar,5005,Sweet Beauty Red Pear,1,1980,External Damage/Bruises (1.00)
+51-Kozhikode-7433,51,Kozhikode,7433,Imported Avocado - Tanzania,1,7079,Internal Rotten (1.00)
+51-Pune-175981,51,Pune,175981,Minimeal Onion,1,85416,Wrong Tagging (1.00)
+51-Patna-1294,51,Patna,1294,Gooseberry,1,3819,External Damage/Bruises (1.00)
+51-Patna-1013,51,Patna,1013,Beetroot,1,3819,Wrong Tagging (1.00)
+51-Khammam-1131,51,Khammam,1131,Kiran Watermelon,1,2680,Internal Rotten (1.00)
+51-Gurgaon-15029,51,Gurgaon,15029,Bathua Leaves,1,55331,Shrivelled / Dry (1.00)
+51-Hyderabad-703928,51,Hyderabad,703928,The Flora Two Purple Eustoma Bouquet,1,153510,Shrivelled / Dry (1.00)
+51-Silchar-1113,51,Silchar,1113,Ridge Gourd,1,930,External Damage/Bruises (1.00)
+51-Bangalore-5997,51,Bangalore,5997,Pumpkin Portion Cut,2,268412,External Damage/Bruises (2.00)
+51-Gurgaon-876558,51,Gurgaon,876558,Superplum Banana,1,55331,External Damage/Bruises (1.00)
+51-Madurai-27568,51,Madurai,27568,Shevanti Flower Mix,1,6693,Shrivelled / Dry (1.00)
+51-Vapi-1075,51,Vapi,1075,Fresh Ginger,1,4869,Wrong Tagging (1.00)
+51-Hosur-1128,51,Hosur,1128,Sweet Potato,1,,External Natural Bruises (1.00)
+51-Noida-19027,51,Noida,19027,Green Cucumber,1,8272,Internal Rotten (1.00)
+51-Mysore-1025,51,Mysore,1025,Broccoli,1,14557,Internal Rotten (1.00)
+51-Bangalore-3943,51,Bangalore,3943,Sambar Onion,2,268412,Customer perception / Wrong claim (2.00)
+51-Bhimavaram-4597,51,Bhimavaram,4597,Coccinia,1,,Wrong Tagging (1.00)
+51-Thiruvananthapuram-4212,51,Thiruvananthapuram,4212,Guava Cut,1,19402,Internal Rotten (1.00)
+51-Hyderabad-6483,51,Hyderabad,6483,Mandarin Orange,2,153510,External Damage/Bruises (2.00)
+51-Hyderabad-956524,51,Hyderabad,956524,Red Bell Pepper,1,153510,External Damage/Bruises (1.00)
+51-Nashik-3056,51,Nashik,3056,Red Carrot,1,4939,External Damage/Bruises (1.00)
+51-Nellore-1095,51,Nellore,1095,Button Mushroom,1,,External Damage/Bruises (1.00)
+51-Erode-1128,51,Erode,1128,Sweet Potato,1,2995,Wrong Tagging (1.00)
+51-Mumbai-916262,51,Mumbai,916262,Farmerr Four Stem Table Arrangement Bag Design Bouquet,2,170780,Shrivelled / Dry (2.00)
+51-Coimbatore-1005,51,Coimbatore,1005,Robusta Banana,1,22409,External Damage/Bruises (1.00)
+51-Chennai-8536,51,Chennai,8536,Bullet Chilli,1,132555,Underweight (packing issue) (1.00)
+51-Central Goa-4517,51,Central Goa,4517,Green Peas (Matar),1,25003,External Damage/Bruises (1.00)
+51-Nashik-997,51,Nashik,997,Royal Gala Apple,1,4939,External Damage/Bruises (1.00)
+51-Coimbatore-8689,51,Coimbatore,8689,Hybrid Tomato,1,22409,Shrivelled / Dry (1.00)
+51-Kolkata-5733,51,Kolkata,5733,Premium Thai Guava,1,32073,Raw (1.00)
+51-Noida 1-7811,51,Noida 1,7811,Green Pumpkin,1,24409,External Damage/Bruises (1.00)
+51-Rajkot-8707,51,Rajkot,8707,Small Coconut,1,2103,External Rotten/ Fungal (1.00)
+51-Noida-1037,51,Noida,1037,Cauliflower,1,8272,External Damage/Bruises (1.00)
+51-Hyderabad-1013,51,Hyderabad,1013,Beetroot,1,153510,Wrong Tagging (1.00)
+51-Kochi-7808,51,Kochi,7808,Poovan Banana,2,43653,External Damage/Bruises (2.00)
+51-Mysore-1027,51,Mysore,1027,Green Capsicum,1,14557,External Damage/Bruises (1.00)
+51-Pune-15221,51,Pune,15221,Black Grapes Sharad (Seedless),1,85416,Underweight (packing issue) (1.00)
+51-Hyderabad-3941,51,Hyderabad,3941,Haricot Beans,1,153510,External Damage/Bruises (1.00)
+51-Mumbai-17062,51,Mumbai,17062,Mango Lalbagh Sindhura (Big),1,170780,External Damage/Bruises (1.00)
+51-Bangalore-15353,51,Bangalore,15353,Button Roses,1,268412,Shrivelled / Dry (1.00)
+51-Nellore-15352,51,Nellore,15352,Local Beans (Averekai),1,,External Damage/Bruises (1.00)
+51-Karur-1025,51,Karur,1025,Broccoli,1,,Overripe (1.00)
+51-Vapi-1036,51,Vapi,1036,Carrot,1,4869,Wrong Tagging (1.00)
 50-Mumbai-540818,50,Mumbai,540818,Phulwaa Fresh Purple Shevanti,1,625085,Shrivelled / Dry (1.00)
 50-Bangalore-1296,50,Bangalore,1296,Tender Coconut,220,929763,"External Damage/Bruises (70.00), Taste / water content (53.00), Wrong Tagging (41.00), External Rotten/ Fungal (23.00), Customer perception / Wrong claim (9.00), Incorrect size (sourcing issue) (8.00), External Damage (7.00), Shrivelled / Dry (4.00), Internal Rotten (3.00), Underweight (packing issue) (2.00)"
 50-Delhi-1294,50,Delhi,1294,Gooseberry,9,188398,"External Damage/Bruises (6.00), External Natural Bruises (2.00), Underweight (packing issue) (1.00)"
